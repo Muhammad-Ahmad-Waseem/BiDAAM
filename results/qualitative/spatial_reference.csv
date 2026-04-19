@@ -1,0 +1,154 @@
+gpt_prompts,A red car parked to the left of a blue car on a street,spatial_relation,parked to the left of,"[4096] There is only one car with blue background. The left kwyword is focusing on the wall porbably linking blue color to the objetc left this time
+[2156] One red car and half red car. There is no blue one and word left i focused on areas between the cars
+[212] There is one red and one blue car, both in stright line, one can say blue is on the left of red one depending upon ho it is viewed. Neverthless, heatmpa has a high hotpsot between the cars",,,
+gpt_prompts,A dog under a table looking toward the camera,spatial_relation,under a table,"[212] There is no table and heatmap of under is focusing the paws of the dog.
+[5120] There is a dog and table in the background but dog is not exactly under the table, instead just closer to camera while table can be seen in the background. The heatmap shows that it focused the dog resion specififally paws and table
+[1199] There is no table and the under word entirely focuses the dog.
+
+The reverse analysis show that when we mark the region of dog, the highest keywrds are under, toward, in addition to the dog, almost having similar attention, which seems mysterious?",,,
+gpt_prompts,A cat sitting on top of a closed laptop,spatial_relation,sitting on top of,"[1199] There is a cat on top of the laptop and the word heatmap for top shows that it marked the region around the cat.
+[112] There is again a cat on top of the laptop. The heatmap for top covers the area of laptop, similar to before, also arund the cat
+[83] The cat is sitting on side of the laptop and the top heatmap is on the region of laptop again",,,
+gpt_prompts,A man standing to the right of a lamppost,spatial_relation,standing to the right,"[83] There is a lamppost and two person. The person a bit away has all the heat of the heatmap for word right, some areas of background also highlighted by heatmap
+[214456] There is a lampost and person is standing infornt. The heatmap is weird and shows lines on the raod and also random regions of the person etc
+[3] Person is below the lampost. The heatmaps are with lamps and person head etc",,,
+gpt_prompts,A man handing a book to a woman across the table,spatial_relation,accross the table,"[3] There is a man sitting and there visible legs of some other person, probably woman. Both seem to be holding hand whil book stays on a nearby tanble. The heatmap is on the region o holding hands, etc
+[182] There is a man and woman sitting around the table. The man is holding a book but womenis just looking at him. The eatmap is higlighting man and woman face as well as book in the hands of the person
+[78172] There are two men and a woman in the scene all sitting around a table. Man 1 is holding a book while second man and woman are sitting tgether but nut no passing of book. The heatmap shows the heat towards woman face and man face and the hands of man 1 holsding the book",,,
+gpt_prompts,Two cars with a red car to the left of a blue car on a city street,spatial_relation,left of,"[78172] There is indeed a blue and a red car with red car on the left of th blu one. The heatmap of left shows heat in the regions in between the cars, showing that probably model tries to build something else like road in that are
+[126] There are two red cars and heatmap shows random distribution
+[1177] There is red and blue car, but this time red one is to right of blue one. Heatmap although is similar that is between the cars",,,
+gpt_prompts,A red chair sitting to the right of a wooden table in a living room,spatial_relation,right of,"[1177] There is no wooden table while a red chair sits. The heatmap of the kwyword shows focus on background wall
+[9282] There is a red chair but to the right of wooden table, the heatmap shows that it again focuses the region between the two object
+[364597] There is a wooden table and the chair is placed to the left of it. The heatmap again mostly focuses on the regions between the two object",,,
+gpt_prompts,A circle of seven candles arranged evenly in a ring on a cake,spatial_relation,arranged evenly,"[364597] The evenly word focuses on all the produced candles and there are eight candles
+[192] Again multiple cup cakes and heatmap focusing on all of them
+[92] There are multiple candles and heatmap shows it focuses on all of them, previpusly it was just mostly centers, this time entire candles",,,
+gpt_prompts,A row of four identical street lamps evenly spaced along a sidewalk,spatial_relation,evenly spaced,"[92] There are three lamps in front of a wall and heatmap focuses on almost all the region inclusing the background and lamps etc
+[1129] There are multiple lamps again and the evenly word focuses on all of the lamps, probably wants to know the position by this etc
+[993] There are four lamps and heatmap focuses these lamps, mostly the region where there is light instead of entire lamp",,,
+gpt_prompts,A pink car parked between a black car (on the left) and a white car (on the right),spatial_relation,placed between,"[993] There is only a pink car and the keyword focuses just the car and also some background
+[74] There are two cars, a white and a pink. The heatmap is focusing on the pink car
+[876] There are two cars here, both facing towards each other. The heatmap also focuses these cars and also some backround is focused",,,
+gpt_prompts,A tennis racket leaning on the left side of a wooden bench,spatial_relation,leaning on the left side,"[876] There is a racket that is leaning to left. The heatmap shows that the left word is actually focusing on the racket
+[1992] There is a racket head and no bench. The heatmap shows focus towards the racket region, the area within racket mostly
+[804] There is a racket net in the image and heatmap is focusing the net and some areas around the net in the background",,,
+gpt_prompts,A man with a blue shirt standing to the left of a woman with a yellow dress,spatial_relation,standing to the left,"[804] There is a man with blue short but stands on the right of women in yellow. The heatmap to left shows it is focusing the man in blue dress
+[786] Again same, a blue shirt man on the right of yellow dress woman. The heatmap focuses man the eyes of woman and the background
+[1987] This time the person is on the left side and heatmap is again focusong the man",,,
+gpt_prompts,"A woman wearing red shoes and green scarf, sitting on the rightmost chair",spatial_relation,rightmost chair,"[1987] There is a women and she sits on multiple chairs. The right word has focuse on some parts of women and mostly background, while most word shows heatmap in region between the chair and woman and also some areas of background
+[12930] There is a women and a single chair and women is sitting on it. The heatmap for words right and most are almost randomly placed
+[9145] Again same as before, single chair, women sutting on it and heatmap do not tell anython just random high spots in the image",,,
+gpt_prompts,A plate with eight sushi pieces arranged in a straight line,spatial_relation,arranged in a straight line,"[9145] The pieces are not arranges in a line. The word stright shows a heatmap with focus on fish regions wihtin the sushi
+[339] The pieces are arranged in a circular fashion. The heatmap of stright is around the borders of the plate having si=ushi
+[10793] Again, no straight line, pieces paced in a random fashion in a plate. There are sticks for eating sushi and striaght word focuses them probably these sticks are created because of the word staright",,,
+gpt_prompts,Three children holding hands in a triangle formation at the park,spatial_relation,triangle formation,"[10793] There is no triangle formation, but three child holding hands. The triangle heatmap focuses on region between children as well as the arms, probably linking the holding with this word, but not able to match
+[7336] Two full kids with third one's just hand in thepicture. Again no triangle formation and heatmap of triangle is focused on the kids region
+[19] Three kids holding hands but not in a triangle formation. The word trainmagle is also not much focused and is just around the borders of kids, something like that",,,
+gpt_prompts,A person with their head inside a box.,spatial_relation,inside,"[19] There is box that looks like a human face, a cartoonish human face you can say. The heatmap of isnide is all over the face making it obvious that inside word created this region
+[1922] A person holding a box and his head is skeleton type. The inside heatmap is all over the head region telling this was the area focused when creating the head area.
+[9221] There is a box within which it seems i=model tried to create an human face, and isndie heatmap also shows heat to thi region telling modelk tried to create a human face for this region",,,
+gpt_prompts,Five red chairs arranged clockwise around a round table,spatial_relation,around a round table,"[113] There is a round table and four chairs and they are like arranged in a circular formation around the table. the heatmap for the word around shows that model mostly targeted it to region of table and chairs, probably knows they are linked somehow
+[8632] There are chairs around a table and heatmap of around is again focusing the chairs and the table. 
+[10092] There are chairs but not table this time and the around keyword focuses on the region of chairs",,,
+gpt_prompts,A man holding a pencil behind his left ear while reading a small book,spatial_relation,behind his ear,"[10092] There is a person reading a book but no pencil and keyword behind is focused on the region of book and some spots on mans face well
+[98210] AGain there is a person reading a book but no pencil and behind influenced mostly the book and the hands of the person after seeing heatmap
+[74] Person reading a book but keeping both hands on his ears, There is some object, definitely not pen, on both ears. The behind keyword again focused on book region along with hands of the persona s well as the object on ears. The object seems look like of books, maybe the keyword is assosiated with book rather than pend and created that object..",,,
+gpt_prompts,A person standing behind a transparent wall.,spatial_relation,behind,"[74] there is wall and lot of lines and person stands showing his back. the behind keyword focuses on the person, probably thinking that it wants to create an image of person from behind?
+[1928] Again similar observation, a girl showing her back and looking towards the wall and the behind word focuses on women region
+[110210] Similar observations, the wall color changes though but again back of women and behind oin focusing on the women region",,,
+gpt_prompts,A red bicycle leaning against a blue mailbox with a small bird on the seat,spatial_relation,bird on the seat,"[110210] There is no bird and heatmap of on is cycle seat and handle and something like that
+[881] AGain, no bird and the on keyword shows heat at random locations, not informative
+[5024] There is a bird in front of mail box but not on the road. The on keyword focuses the bird region mostl knows that it has to link it somehow, but did not links",,,
+gpt_prompts,A man wearing a suit with a red tie and a blue handkerchief in his left breast pocket,spatial_relation,left breast pocket,"[5024] There is a man with a suit but no handkerchief in any pocket, although the keywrd left is trying to focus the regions of pockets on the suit
+[7163] Similar observations, and same keyword focusing the regions of pockets etc
+[140] this time we have a blue handkerchief in correct pocket, but the heatmap is almos everywhere on the suit and not focused on the pocket. Why did it got placed correctly then? Using reverse daam, a region around the pocket with handkerchief was drawn and shows that left an pocket were the main keywords for this region. Is this enough?",,,
+"[1925] There are two dogs again. HEatmap peaks around borders of one dog and also on the borders of the genarated frsbee regions""",,,,,,,
+"gpt_prompts	Three people carrying a long plank together	counting	three people	""[1925] There are four people this time in the image. The keyword three is again noticably between object (person)'s boundary and the background",,,,,,,
+[1111] There are two persons, the heatmap not that explainable, mostly on the background and borders of hands etc,,,,,
+[122] Again two persons. This time heatmaps cover most part of person's body and also the background pixels away from the persons. So linking with nacgorund is consistent,,,,,,,
+,,,,,,,
+The reverse analysis shows that yes some keywords like people, three, long were focused when creating the background pixels, but it seems to be less influential with values around 0.3-0.25 on average, indicating that it is mostl random maybe," but still connected to some common words.""",,
+"gpt_prompts	A child holding three red balloons in his left hand	counting	three baloons	""[122] The kid has three baloons", two just randomly flying and one in his right hand. The heatmap for three isfoxused towards child;'s arms,,,,,,
+[3546] Two baloons but the keyword three is more focused towards the kid and not the baloons,,,,,,,
+[9813] Similar observations," incorrect number of baloons and three focusing child instead of baloons""",,,,,,
+"gpt_prompts	Two cars with a red car to the left of a blue car on a city street	counting	two cars	""[9813] There are two cars but the keyword is very randomly distributed attention wise. Probably does not even know what to do with it. But still one thing is common that it is at places in the background or the boundary of the cars",,,,,,,
+[1035] Similar observations, two red cars wih random kinda heatmap,,,,,,
+"[928] There is a blue and a red car and heatmap is mostly around the cars but also some places in the background""",,,,,,,
+"gpt_prompts	A circle of seven candles arranged evenly in a ring on a cake	counting	seven candles	""[928] There is a cake but no candles. The heatmap shows it is focusing the area of the cake where we usually place the candles. Probably it thinks that it has created the candles ober that region or maybe tried something",,,,,,,
+[123] Similar observation. Theere is a ring shaped cake and the keyword focused the ring area, probably it wants to create candles ovetr this region but is unable to,,,,,,
+[9220] there is a rounf=d cake on top of which we have rwhitish objects," multiple. The heatmap shows the keyword linked to creation of this whit objects. Probably model thinks they are candle?""",,,,,,
+"gpt_prompts	A row of four identical street lamps evenly spaced along a sidewalk	counting	four lamps	""[1331] The image has four lamps with heatmap targetted at pixels within the poles. There are some heat signals in the background places", especially the sidewalk region,,,,,,
+[987] Multiple lamps with heatmap targetting the lamp pixels the street sidewalks, the sky etc,,,,,,
+[1087] SImilar observation as in previous. Multiple lamps with heatmap mainly targetting the lamps but also influencing the background,,,,,,,
+,,,,,,,
+The background analysis using r-daam shows the numbers are not much," like 0.25ish and also many keyword have closer values. So background in thses cases do not seem to be influenced a lot by specific keywords""",,,,,,
+"gpt_prompts	A plate with eight sushi pieces arranged in a straight line	counting	eight sushi pieces	""[9220] The image has cirrect number of sushi pieces and heatmap is mostly withing and close t sushi regions which tells model was abe to catch the correct relationship this time",,,,,,,
+[978] Similar observation, although seven piences but heatmaps are very much targetting the sushi pieces.,,,,,,
+"[1331] A lot of suchi pieces this time but heatmap was targetted to sushi""",,,,,,,
+"gpt_prompts	Three children holding hands in a triangle formation at the park	counting	Three children	""[1087] There are three children in generated image. The heatmap shows hotspots at some keypoints such as feet arms", but mainly at border between background and object, just like we have been observing so far.,,,,,
+[77] Similar observation, though there are four children. Heatmap shows hotspots around the border of object (child) and background.,,,,,,
+[10654] Three children with similar observation. This time the phenomenon of hotspots at borders is even more prominent and there also some hotspots in the background.,,,,,,,
+,,,,,,,
+"The background was correctly linked with word park with clear distinction""",,,,,,,
+"gpt_prompts	""A soccer team of eleven players lined up in two rows (5 front"," 6 back)""	counting	eleven players	""[10654] There are more than elven players", although the heatmap is targeted towards pixels where we have people. This time the entire region where the players existeed was showing higher attention, instead of just the borders, as we have been observing so far.,,,
+[1093] Only 5 players this time and heatmap although majorly focusing the players, but also has some chunk focused towards people sitting in the stands.,,,,,,
+[171] This time nine players. The entire image seemed to have very high attention for keyword, although highest blobs were seen at the players region, ie the region we had players.,,,,,
+,,,,,,,
+All three images had a stands behind where audience was sitting and using r-daam all of the times it was connected to keyword rows," probably the rows and stands such keywords model has learnt to assosiate them and hence created a stand. Basically something we probably did not intend but model had learnt it during training.""",,,,,,
+"gpt_prompts	Five red chairs arranged clockwise around a round table	counting	Five red chairs	""[171] There are five chairs around a table but also some other chairs in the background. The heatmap shows that again there are spots around the border of object and background. There are some points that do not seem to be chair but there are hotspots o attention heatmap over those areas",,,,,,,
+[9321] SImilar observations. Five chairs can be observed clearly, although not formed completly. The heatmap has spots edges/boundaries of objects. This time though, there are some lines in the background which are influenced by the keyword.,,,,,
+[10567] This time there are three chairs, but heatmap is again showing spots at edges/borders. There is lined background heavily induced by the keyword as can be seen through heatmap.,,,,,,
+,,,,,,,
+The observations from r-daam show that although there is a bit influence of word five for background but it is not significant. There are other keyword such as clockwise, arranged that show more influence, though not with clear distinction. Even at the lines," this behavious seems consistent.""",,,,
+"gpt_prompts	A child holding two green apples in the right hand and one orange apple in the left hand	counting	""two green apples"," one orange apple""	""[10567] The image has five green apples. the heatmap of two does not show a lot of information. There is a blob in between apples", which does not tell anything. Maybe shows model was unable to connect two to any object? The heatmap for one though seems consistent to what we have been obsering, i.e., showing spots at boundary of apple and also some heat within apple, etc. Maybe model only picked the one keyword?,,
+[9116] The observation is very similar, person is holding apples and two's heatmap is focused on hands while one has hotpots on apples at similar locations that we have been observing. There are six green apples though and no orange apple,,,,,,
+[10] There are three green apples and four orange apples. The two keyword, this time has better heatmaps around the green apples as we have been observing. The one keyword this time has hotpots on orange apple as well as green apples," almost equal strength as observed.""",,,,,
+"gpt_prompts	A transparent glass with exactly three ice cubes stacked vertically	counting	three ice cubes	""[10] There is a glass and seems to have three or four cubes", however the heatmap is almost everywhere except for within the glass. Seems weird..,,,,,,
+[917] This time again, multiple cubes can be seen but it is difficult to count them. There are spots around the glass istelf, but not on the ice cubes. One thing is clear so far, that numbers/counts are somehow linked with the borders/edges of objects, somtimes the correct, sometimes, incorrect, but they do..
+[7777] There are three ice cubes," but not inside the glass. Heatmap is also no way near the cubes. It is somewhere in random place in background or a few spots on edges/borders of the glass in the image.""",,,,,,
+"gpt_prompts	""A man standing behind a podium"," with exactly two microphones in front of him""	counting	two microphones	""[7777] There are two microphones", one of them though merged into the person, incomplete microphone. The heatmap is also weird, with hotpots around the corners of the image itself.,,,
+[10192] There is one microphone this time, the hotpot some part is on the top of head of person. Some at the edges/borders of the person and background, but not in anyway near the microphone itself,,,,,
+[1] There is no microphone in the image. The heatmap for keyword is in person's tie and some random places in the background.,,,,,,,
+,,,,,,,
+The model mostly focused on phones part of the word microphones while creating microphones," just an observation.""",,,,,,
+"gpt_prompts	A cake decorated with four identical roses arranged in a square	counting	four roses	""[1] There are more than four roses around 5-6", There are some lines on the cake and heatmap shows spots over those lines, similarly some spots on the leaves generated fo roses have spots in the hetamap for keyword under study.,,,,,
+[4810] Ther are five roses and heatmap has some spots within the rose objects, some on the borders of the cake and a few spots around border of roses and cake,,,,,,
+"[18] There are around twelve flowers in the image and the heatmap shows spots in between the rose objects and some times on cake bed etc""",,,,,,,
+"gpt_prompts	""A bookshelf with seven books", each a different color," arranged left-to-right in ROYGBIV order""	counting	seven books	""[18] There are a large number of books and heatmap is everywhere in he image showing the model just tried to create a book shelf full of books and the seven keywrod almost linked to all of the generated books",,,,,
+[1129] Very simialr observation, the keyword however is very focused towrads all the books, even more than previous image, although there are a large number of books in the scene.,,,,
+[10329] Again a big book shelf with a lot of books. There are some epmty shells as well. The spots are similar to previous observation, although there are spots over areas where we do not have any books, and also spots around book edges/corners.,,,,,
+,,,,,,,
+"A reverse analysis shows that top keywords creating the books were bookshelf and arranged""",,,,,,,
+"gpt_prompts	A person juggling exactly five orange balls at a grassy field	counting	five balls	""[10329] There are more than five orange balls but heatmap is almost at all the places we have balls. This time not at borders", but the entire object is focused in heatmap.,,,,,,
+[947] There are around six balls and heatmap is similalr to previous one, focused to entire object, not the border only. There are some spots at random places in the background though.,,,,,
+"[20] A lot of eorange balls and the heatmap almost covering all of them. There is a hotspot on the head of the person which is funny""",,,,,,,
+"gpt_prompts	""A plate with six sushi rolls", alternating salmon and tuna," arranged in a circle""	counting	six sushi rolls	""[20] The image has exactly six sushi rools but the heatmap is mostly on the borders of the plat", however few lighter spots on tuna and sushi in the image,,,,
+[1032] A lot of sushi rools in the image but heatmap has a spot on almost all of them. Along woht that, spots on the plate corner or edges,,,,,,
+[3212] There are wight sushi rolls," some have hotpot within some do not. The spots again seen on the borders of the plate.""",,,,,,
+"gpt_prompts	""A row of seven candles of different heights on a mantle"," tallest in the middle""	counting	seven candles	""[3212] There are four candles. Hetmap has spot on candle head (burning area)", some spots on borders of candle and a few ones at random locations in the generated image,,,,,
+[67] Six candles and heatmap covers almost all the regions of the candles along with few spots rnadomly in the background,,,,,,,
+[169] There are five candles, but heatmap is not focused to candles only. There is some structure having lines," the heatmap has a lot of influence or heat on those regions. The candles region had a very high heat as well""",,,,,
+"gpt_prompts	""A child stacking four colored blocks into a tower (red", blue, green, yellow," bottom to top)""	counting	four blocks	""[169] More than four blocks in the image", heatmap at some borders, but not between blocks or within blocks, etc
+[876] AGain more than four blocks, heatmap showing spots on the hands of the child in the image and also along the borders of blocks and backdround,,,,,,
+[2056] Again," more than four blocks and this time there is a full child in the image and heatmap is almost all focused on childs facial region.""",,,,,,
+"gpt_prompts	""A row of five windows on a building facade", evenly spaced," with identical curtains""	counting	five windows	""[2056] A total of six windows", heatmap showing spots around the edges/lies of the windows,,,,
+[12345678] Similar observations, six windows and heatmaps on the lines most of the times,,,,,,
+[1122] Around 16-20 windows with heatmap having spots on almost all of them ," again mostly at the edges.""",,,,,,
+"gpt_prompts	A red apple cut into four slices arranged in a square on a plate	counting	four slices	""[1122] There are multiple pieces of multiple apples. The heatmap shows spots on almost all of those piced-apples", this time within the object and not around borders,,,,,,
+[614] There are five whole apples. There are spots around borders of the apple and the borders of the plate on which apples are placed. There are some high value maps between the apples as well, somewhere between the plates,,,,,,
+"[3] There are two whole apples and a sliced apple. The heatmaps are on the apple and some borders of the plate""",,,,,,,
+"gpt_prompts	A man juggling three orange balls with his left hand while balancing on one foot	counting	""three balls"," one foot""	""[3] There is a man and mutliple orange balls. The three heatmap is around the person and some of the orange balls", in the entire region, not specifally around the borders. The one keyword, shows a lot of heat towards person's legs and hip region,,,
+[67128] There is a man and can be seen juggling, but there are four balls. The one keyword and three keyword bith seem to be focusing on the man with a lot of heat within the person itself,,,,,,
+"[112] A person standing on top of an orange ball and holding two orange balls. The hetamaps again both focused for the region where we have person and not much on balls. There are some lighter spots on edges in floor and on boundary of some balls""",,,,,,,
+"gpt_prompts	A child balancing on one foot while holding two green balls in the right hand and one orange ball in the left	counting	""one foot", two green balls," one orange ball""	""[112] Theere is a kid with holding one orange ball and a portion of other other orange ball is seen. Kid is standing on two feet. The two hetamp is weird and is not giving much information as it focuses some random places within the image. The one keywords mostly both focus on the child region",,,,,
+[7456] The kids feet can be seen, one keyword focuses on them. THe two keyword is random, as in previous. The image though has three yellow and one green ball,,,,,
+[193281] There is a child holding a half green half orange ball. The two keyword is focused on the child," while one keyword is more on the legs of the child or something""",,,,,,
+"gpt_prompts	A bowl with five apples and two bananas on a wooden table	counting	""five apples"," two bananas""	""[193281] The image has more than five apples and no bananas. The keyword is focued on the boundaries of the apples and some borders of the bowls. The two keyword has some hotspots between apples", some apples.,,,,,
+[123] There are more than five apples and no bananas. The two keyword is showing a big hotpot in regions of apples. The kwyword five had hotspots similar to previous, on edges and borders of apples and bowl etc,,,,,,
+[3648] Similar observations, no banans in the image and five had heatmap with spots on boundaries while two had high spots on random area as well as some region of apples,,,,,,
+,,,,,,,
+For the same prompt," I swapped """"five apples"""" with """"two bananas"""" and all images had banans", although one had both apples and banans. The heatmap showed mixed anaysis. The word five was highliting the borders of banans, though less concrete than with normal prompt. The two keywrd instead of random, also started to show similar behavious, i..e," spots on the borders.""",
+"gemini_prompts	Five distinct golden keys arranged in a perfect circle.	counting	Five keys	""[3648] A key ring with four keys and 3 key like objects was created. The keyword was connected to the pixes of ring and keys with spots", not a concentrated one.,,,,,,
+[1039820] Three keys with hotpspots around the borders of the key.,,,,,,,
+[39] Aroung 5 complete keys and two incomplete. The heatmap again shows some spots around voundary of key and background," like the edges etc.""",,,,,,

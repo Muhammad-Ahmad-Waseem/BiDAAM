@@ -1,0 +1,2906 @@
+{
+  "metadata": {
+    "source_json": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/jsons/coco_captions_2_3_100.json",
+    "source_csv": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/labels/sdl3-5/coco_captions_2_3_100/42/labels.csv",
+    "total_images": 100,
+    "total_annotations": 244
+  },
+  "annotated_images": [
+    {
+      "caption_id": 5304,
+      "caption": "A person with a backpack on riding by on a bike.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/5304.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 334.0,
+            "x_max": 636.0,
+            "y_min": 415.0,
+            "y_max": 844.0
+          },
+          "key_token": "backpack"
+        },
+        {
+          "bounding_box": {
+            "x_min": 363.0,
+            "x_max": 804.0,
+            "y_min": 189.0,
+            "y_max": 1024.0
+          },
+          "key_token": "person"
+        }
+      ]
+    },
+    {
+      "caption_id": 16207,
+      "caption": "A laptop keyboard and mouse sitting on a desk.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/16207.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 0.0,
+            "x_max": 1013.0,
+            "y_min": 0.0,
+            "y_max": 858.0
+          },
+          "key_token": "laptop"
+        },
+        {
+          "bounding_box": {
+            "x_min": 492.0,
+            "x_max": 930.0,
+            "y_min": 504.0,
+            "y_max": 742.0
+          },
+          "key_token": "mouse"
+        }
+      ]
+    },
+    {
+      "caption_id": 28755,
+      "caption": "A teddy bear is on a table with books and vase.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/28755.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 328.0,
+            "x_max": 638.0,
+            "y_min": 327.0,
+            "y_max": 805.0
+          },
+          "key_token": "teddy bear"
+        },
+        {
+          "bounding_box": {
+            "x_min": 691.0,
+            "x_max": 900.0,
+            "y_min": 467.0,
+            "y_max": 707.0
+          },
+          "key_token": "vase"
+        },
+        {
+          "bounding_box": {
+            "x_min": 145.0,
+            "x_max": 275.0,
+            "y_min": 542.0,
+            "y_max": 693.0
+          },
+          "key_token": "vase"
+        }
+      ]
+    },
+    {
+      "caption_id": 46937,
+      "caption": "A person serving themselves a hot dog with condiments.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/46937.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 91.0,
+            "x_max": 946.0,
+            "y_min": 436.0,
+            "y_max": 718.0
+          },
+          "key_token": "hot dog"
+        },
+        {
+          "bounding_box": {
+            "x_min": 206.0,
+            "x_max": 1024.0,
+            "y_min": 10.0,
+            "y_max": 871.0
+          },
+          "key_token": "person"
+        }
+      ]
+    },
+    {
+      "caption_id": 47373,
+      "caption": "A cat sitting on a desk with two open laptop computers.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/47373.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 317.0,
+            "x_max": 717.0,
+            "y_min": 372.0,
+            "y_max": 776.0
+          },
+          "key_token": "cat"
+        },
+        {
+          "bounding_box": {
+            "x_min": 0.0,
+            "x_max": 421.0,
+            "y_min": 287.0,
+            "y_max": 786.0
+          },
+          "key_token": "laptop"
+        },
+        {
+          "bounding_box": {
+            "x_min": 509.0,
+            "x_max": 1024.0,
+            "y_min": 265.0,
+            "y_max": 843.0
+          },
+          "key_token": "laptop"
+        }
+      ]
+    },
+    {
+      "caption_id": 59659,
+      "caption": "A car is parked in front of a donut shop with a person standing by the building.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/59659.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 54.0,
+            "x_max": 1000.0,
+            "y_min": 659.0,
+            "y_max": 1024.0
+          },
+          "key_token": "car"
+        },
+        {
+          "bounding_box": {
+            "x_min": 488.0,
+            "x_max": 584.0,
+            "y_min": 569.0,
+            "y_max": 719.0
+          },
+          "key_token": "person"
+        }
+      ]
+    },
+    {
+      "caption_id": 75939,
+      "caption": "A dog laying in a doggy bed with a cat.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/75939.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 496.0,
+            "x_max": 810.0,
+            "y_min": 259.0,
+            "y_max": 676.0
+          },
+          "key_token": "dog"
+        },
+        {
+          "bounding_box": {
+            "x_min": 224.0,
+            "x_max": 488.0,
+            "y_min": 352.0,
+            "y_max": 700.0
+          },
+          "key_token": "cat"
+        },
+        {
+          "bounding_box": {
+            "x_min": 42.0,
+            "x_max": 967.0,
+            "y_min": 285.0,
+            "y_max": 827.0
+          },
+          "key_token": "doggy bed"
+        }
+      ]
+    },
+    {
+      "caption_id": 76573,
+      "caption": "A orange and blue passenger bus stopped at a bus stop.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/76573.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 335.0,
+            "x_max": 1024.0,
+            "y_min": 175.0,
+            "y_max": 950.0
+          },
+          "key_token": "bus"
+        },
+        {
+          "bounding_box": {
+            "x_min": 0.0,
+            "x_max": 376.0,
+            "y_min": 73.0,
+            "y_max": 1024.0
+          },
+          "key_token": "bus stop"
+        }
+      ]
+    },
+    {
+      "caption_id": 78582,
+      "caption": "A large black dog sits on a bench in front of a lake.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/78582.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 320.0,
+            "x_max": 680.0,
+            "y_min": 284.0,
+            "y_max": 914.0
+          },
+          "key_token": "dog"
+        },
+        {
+          "bounding_box": {
+            "x_min": 24.0,
+            "x_max": 944.0,
+            "y_min": 578.0,
+            "y_max": 1016.0
+          },
+          "key_token": "bench"
+        }
+      ]
+    },
+    {
+      "caption_id": 88173,
+      "caption": "a microwave next to a toaster oven on a table",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/88173.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 103.0,
+            "x_max": 604.0,
+            "y_min": 467.0,
+            "y_max": 780.0
+          },
+          "key_token": "microwave"
+        },
+        {
+          "bounding_box": {
+            "x_min": 657.0,
+            "x_max": 927.0,
+            "y_min": 529.0,
+            "y_max": 746.0
+          },
+          "key_token": "toaster"
+        }
+      ]
+    },
+    {
+      "caption_id": 98331,
+      "caption": "Two beautiful young ladies sitting on a motorcycle with a side car.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/98331.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 125.0,
+            "x_max": 879.0,
+            "y_min": 371.0,
+            "y_max": 998.0
+          },
+          "key_token": "motorcycle"
+        },
+        {
+          "bounding_box": {
+            "x_min": 230.0,
+            "x_max": 512.0,
+            "y_min": 139.0,
+            "y_max": 543.0
+          },
+          "key_token": "ladies"
+        },
+        {
+          "bounding_box": {
+            "x_min": 494.0,
+            "x_max": 720.0,
+            "y_min": 137.0,
+            "y_max": 628.0
+          },
+          "key_token": "ladies"
+        }
+      ]
+    },
+    {
+      "caption_id": 99370,
+      "caption": "Young man about to bite a hot dog style sandwich, very deluxe contents, hot  dog is not visible. . . ",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/99370.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 164.0,
+            "x_max": 776.0,
+            "y_min": 528.0,
+            "y_max": 755.0
+          },
+          "key_token": "hot dog"
+        },
+        {
+          "bounding_box": {
+            "x_min": 87.0,
+            "x_max": 1004.0,
+            "y_min": 126.0,
+            "y_max": 1024.0
+          },
+          "key_token": "man"
+        }
+      ]
+    },
+    {
+      "caption_id": 101779,
+      "caption": "A person flying a kite in  a large grassy field",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/101779.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 299.0,
+            "x_max": 433.0,
+            "y_min": 357.0,
+            "y_max": 430.0
+          },
+          "key_token": "kite"
+        },
+        {
+          "bounding_box": {
+            "x_min": 492.0,
+            "x_max": 597.0,
+            "y_min": 430.0,
+            "y_max": 653.0
+          },
+          "key_token": "person"
+        }
+      ]
+    },
+    {
+      "caption_id": 110732,
+      "caption": "A person holds a surfboard while riding a bus. ",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/110732.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 508.0,
+            "x_max": 696.0,
+            "y_min": 142.0,
+            "y_max": 1024.0
+          },
+          "key_token": "surfboard"
+        },
+        {
+          "bounding_box": {
+            "x_min": 183.0,
+            "x_max": 754.0,
+            "y_min": 296.0,
+            "y_max": 1024.0
+          },
+          "key_token": "person"
+        }
+      ]
+    },
+    {
+      "caption_id": 120318,
+      "caption": "The toilet and sink are close to each other.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/120318.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 192.0,
+            "x_max": 523.0,
+            "y_min": 487.0,
+            "y_max": 1017.0
+          },
+          "key_token": "sink"
+        },
+        {
+          "bounding_box": {
+            "x_min": 505.0,
+            "x_max": 873.0,
+            "y_min": 504.0,
+            "y_max": 1024.0
+          },
+          "key_token": "toilet"
+        }
+      ]
+    },
+    {
+      "caption_id": 128146,
+      "caption": "A person with blue ripped sneakers riding a skateboard",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/128146.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 131.0,
+            "x_max": 938.0,
+            "y_min": 504.0,
+            "y_max": 823.0
+          },
+          "key_token": "skateboard"
+        },
+        {
+          "bounding_box": {
+            "x_min": 134.0,
+            "x_max": 410.0,
+            "y_min": 363.0,
+            "y_max": 580.0
+          },
+          "key_token": "sneakers"
+        },
+        {
+          "bounding_box": {
+            "x_min": 491.0,
+            "x_max": 793.0,
+            "y_min": 354.0,
+            "y_max": 612.0
+          },
+          "key_token": "sneakers"
+        }
+      ]
+    },
+    {
+      "caption_id": 132150,
+      "caption": "White and black cat sitting beside the wheel of a bicycle. ",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/132150.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 340.0,
+            "x_max": 793.0,
+            "y_min": 165.0,
+            "y_max": 1009.0
+          },
+          "key_token": "cat"
+        }
+      ]
+    },
+    {
+      "caption_id": 136037,
+      "caption": "A large fluffy cat sitting on top of a remote control on the arm of a chair.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/136037.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 575.0,
+            "x_max": 899.0,
+            "y_min": 598.0,
+            "y_max": 699.0
+          },
+          "key_token": "remote"
+        },
+        {
+          "bounding_box": {
+            "x_min": 117.0,
+            "x_max": 677.0,
+            "y_min": 165.0,
+            "y_max": 711.0
+          },
+          "key_token": "cat"
+        }
+      ]
+    },
+    {
+      "caption_id": 147246,
+      "caption": "A person holding a copy of the book, \"A Good Dog.\"",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/147246.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 283.0,
+            "x_max": 683.0,
+            "y_min": 291.0,
+            "y_max": 723.0
+          },
+          "key_token": "dog"
+        },
+        {
+          "bounding_box": {
+            "x_min": 22.0,
+            "x_max": 896.0,
+            "y_min": 3.0,
+            "y_max": 1024.0
+          },
+          "key_token": "person"
+        }
+      ]
+    },
+    {
+      "caption_id": 154291,
+      "caption": "some brown butterflies and orange slices in a blue bowl",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/154291.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 53.0,
+            "x_max": 958.0,
+            "y_min": 493.0,
+            "y_max": 955.0
+          },
+          "key_token": "bowl"
+        },
+        {
+          "bounding_box": {
+            "x_min": 38.0,
+            "x_max": 433.0,
+            "y_min": 488.0,
+            "y_max": 650.0
+          },
+          "key_token": "orange"
+        },
+        {
+          "bounding_box": {
+            "x_min": 470.0,
+            "x_max": 948.0,
+            "y_min": 462.0,
+            "y_max": 653.0
+          },
+          "key_token": "orange"
+        },
+        {
+          "bounding_box": {
+            "x_min": 364.0,
+            "x_max": 630.0,
+            "y_min": 310.0,
+            "y_max": 489.0
+          },
+          "key_token": "orange"
+        },
+        {
+          "bounding_box": {
+            "x_min": 38.0,
+            "x_max": 458.0,
+            "y_min": 212.0,
+            "y_max": 523.0
+          },
+          "key_token": "sneakers"
+        },
+        {
+          "bounding_box": {
+            "x_min": 555.0,
+            "x_max": 979.0,
+            "y_min": 184.0,
+            "y_max": 553.0
+          },
+          "key_token": "sneakers"
+        }
+      ]
+    },
+    {
+      "caption_id": 157610,
+      "caption": "A heart shaped traffic light turns yellow as a bus speeds by.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/157610.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 297.0,
+            "x_max": 672.0,
+            "y_min": 179.0,
+            "y_max": 863.0
+          },
+          "key_token": "traffic light"
+        },
+        {
+          "bounding_box": {
+            "x_min": 702.0,
+            "x_max": 957.0,
+            "y_min": 479.0,
+            "y_max": 738.0
+          },
+          "key_token": "bus"
+        }
+      ]
+    },
+    {
+      "caption_id": 161713,
+      "caption": "A mouse sitting on a dusty keyboard on a desk",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/161713.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 314.0,
+            "x_max": 729.0,
+            "y_min": 357.0,
+            "y_max": 665.0
+          },
+          "key_token": "mouse"
+        },
+        {
+          "bounding_box": {
+            "x_min": 12.0,
+            "x_max": 986.0,
+            "y_min": 450.0,
+            "y_max": 931.0
+          },
+          "key_token": "keyboard"
+        }
+      ]
+    },
+    {
+      "caption_id": 167517,
+      "caption": "A dachshund dog standing on a desk next to a stuffed animal penguin and a laptop computer and keyboard.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/167517.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 134.0,
+            "x_max": 574.0,
+            "y_min": 377.0,
+            "y_max": 759.0
+          },
+          "key_token": "dog"
+        },
+        {
+          "bounding_box": {
+            "x_min": 616.0,
+            "x_max": 965.0,
+            "y_min": 691.0,
+            "y_max": 818.0
+          },
+          "key_token": "laptop"
+        }
+      ]
+    },
+    {
+      "caption_id": 178375,
+      "caption": "A black cat eats from a white bowl on the tiled kitchen floor in front of the stainless steel oven.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/178375.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 189.0,
+            "x_max": 700.0,
+            "y_min": 333.0,
+            "y_max": 832.0
+          },
+          "key_token": "cat"
+        },
+        {
+          "bounding_box": {
+            "x_min": 335.0,
+            "x_max": 688.0,
+            "y_min": 736.0,
+            "y_max": 852.0
+          },
+          "key_token": "bowl"
+        },
+        {
+          "bounding_box": {
+            "x_min": 0.0,
+            "x_max": 679.0,
+            "y_min": 41.0,
+            "y_max": 452.0
+          },
+          "key_token": "oven"
+        }
+      ]
+    },
+    {
+      "caption_id": 179740,
+      "caption": "A person cuts a banana into a bowl.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/179740.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 369.0,
+            "x_max": 573.0,
+            "y_min": 411.0,
+            "y_max": 764.0
+          },
+          "key_token": "banana"
+        },
+        {
+          "bounding_box": {
+            "x_min": 441.0,
+            "x_max": 711.0,
+            "y_min": 610.0,
+            "y_max": 773.0
+          },
+          "key_token": "banana"
+        },
+        {
+          "bounding_box": {
+            "x_min": 662.0,
+            "x_max": 914.0,
+            "y_min": 516.0,
+            "y_max": 690.0
+          },
+          "key_token": "banana"
+        },
+        {
+          "bounding_box": {
+            "x_min": 1.0,
+            "x_max": 982.0,
+            "y_min": 6.0,
+            "y_max": 603.0
+          },
+          "key_token": "person"
+        }
+      ]
+    },
+    {
+      "caption_id": 187265,
+      "caption": "A cat looking over the screen of a laptop.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/187265.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 0.0,
+            "x_max": 637.0,
+            "y_min": 252.0,
+            "y_max": 1024.0
+          },
+          "key_token": "cat"
+        },
+        {
+          "bounding_box": {
+            "x_min": 721.0,
+            "x_max": 1024.0,
+            "y_min": 262.0,
+            "y_max": 961.0
+          },
+          "key_token": "laptop"
+        }
+      ]
+    },
+    {
+      "caption_id": 192770,
+      "caption": "An orange tiger striped cat sleeping on the back of a couch.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/192770.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 109.0,
+            "x_max": 1024.0,
+            "y_min": 192.0,
+            "y_max": 793.0
+          },
+          "key_token": "cat"
+        },
+        {
+          "bounding_box": {
+            "x_min": 6.0,
+            "x_max": 1024.0,
+            "y_min": 609.0,
+            "y_max": 1024.0
+          },
+          "key_token": "couch"
+        }
+      ]
+    },
+    {
+      "caption_id": 203410,
+      "caption": "a kitchen with a refrigerator a sink and a microwave",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/203410.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 679.0,
+            "x_max": 922.0,
+            "y_min": 580.0,
+            "y_max": 717.0
+          },
+          "key_token": "microwave"
+        },
+        {
+          "bounding_box": {
+            "x_min": 39.0,
+            "x_max": 317.0,
+            "y_min": 327.0,
+            "y_max": 1024.0
+          },
+          "key_token": "refrigerator"
+        },
+        {
+          "bounding_box": {
+            "x_min": 367.0,
+            "x_max": 655.0,
+            "y_min": 572.0,
+            "y_max": 780.0
+          },
+          "key_token": "sink"
+        }
+      ]
+    },
+    {
+      "caption_id": 204774,
+      "caption": "A person is smiling while sitting on a motorcycle.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/204774.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 99.0,
+            "x_max": 899.0,
+            "y_min": 520.0,
+            "y_max": 1024.0
+          },
+          "key_token": "motorcycle"
+        },
+        {
+          "bounding_box": {
+            "x_min": 198.0,
+            "x_max": 839.0,
+            "y_min": 186.0,
+            "y_max": 1024.0
+          },
+          "key_token": "person"
+        }
+      ]
+    },
+    {
+      "caption_id": 210977,
+      "caption": "A cat is curled up next to a light teddy bear.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/210977.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 410.0,
+            "x_max": 860.0,
+            "y_min": 485.0,
+            "y_max": 943.0
+          },
+          "key_token": "teddy bear"
+        },
+        {
+          "bounding_box": {
+            "x_min": 0.0,
+            "x_max": 700.0,
+            "y_min": 288.0,
+            "y_max": 909.0
+          },
+          "key_token": "cat"
+        }
+      ]
+    },
+    {
+      "caption_id": 214591,
+      "caption": "A man holding a kite designed like a bird.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/214591.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 36.0,
+            "x_max": 958.0,
+            "y_min": 209.0,
+            "y_max": 668.0
+          },
+          "key_token": "kite"
+        },
+        {
+          "bounding_box": {
+            "x_min": 395.0,
+            "x_max": 696.0,
+            "y_min": 494.0,
+            "y_max": 1024.0
+          },
+          "key_token": "man"
+        }
+      ]
+    },
+    {
+      "caption_id": 215987,
+      "caption": "A baby girl holds a blue remote control as she lays on a bed with a white cover.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/215987.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 329.0,
+            "x_max": 538.0,
+            "y_min": 610.0,
+            "y_max": 868.0
+          },
+          "key_token": "remote"
+        },
+        {
+          "bounding_box": {
+            "x_min": 4.0,
+            "x_max": 1024.0,
+            "y_min": 333.0,
+            "y_max": 1024.0
+          },
+          "key_token": "bed"
+        },
+        {
+          "bounding_box": {
+            "x_min": 314.0,
+            "x_max": 981.0,
+            "y_min": 247.0,
+            "y_max": 773.0
+          },
+          "key_token": "baby"
+        }
+      ]
+    },
+    {
+      "caption_id": 231512,
+      "caption": "White rocking horse with stuffed teddy bear riding in saddle.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/231512.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 152.0,
+            "x_max": 851.0,
+            "y_min": 107.0,
+            "y_max": 803.0
+          },
+          "key_token": "horse"
+        },
+        {
+          "bounding_box": {
+            "x_min": 468.0,
+            "x_max": 712.0,
+            "y_min": 101.0,
+            "y_max": 421.0
+          },
+          "key_token": "teddy bear"
+        }
+      ]
+    },
+    {
+      "caption_id": 237991,
+      "caption": "A person holding a green plastic knife getting ready to cut a white cake. ",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/237991.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 161.0,
+            "x_max": 895.0,
+            "y_min": 502.0,
+            "y_max": 996.0
+          },
+          "key_token": "cake"
+        },
+        {
+          "bounding_box": {
+            "x_min": 0.0,
+            "x_max": 818.0,
+            "y_min": 201.0,
+            "y_max": 673.0
+          },
+          "key_token": "knife"
+        },
+        {
+          "bounding_box": {
+            "x_min": 7.0,
+            "x_max": 952.0,
+            "y_min": 9.0,
+            "y_max": 513.0
+          },
+          "key_token": "person"
+        }
+      ]
+    },
+    {
+      "caption_id": 243702,
+      "caption": "A person with a Frisbee in his mouth bending over to his dog who has the other end of the Frisbee in its mouth.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/243702.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 439.0,
+            "x_max": 598.0,
+            "y_min": 575.0,
+            "y_max": 715.0
+          },
+          "key_token": "frisbee"
+        },
+        {
+          "bounding_box": {
+            "x_min": 50.0,
+            "x_max": 689.0,
+            "y_min": 99.0,
+            "y_max": 980.0
+          },
+          "key_token": "person"
+        },
+        {
+          "bounding_box": {
+            "x_min": 546.0,
+            "x_max": 1021.0,
+            "y_min": 496.0,
+            "y_max": 961.0
+          },
+          "key_token": "dog"
+        }
+      ]
+    },
+    {
+      "caption_id": 245295,
+      "caption": "a close up of a person wearing a suit and tie operating a cell phone",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/245295.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 703.0,
+            "x_max": 994.0,
+            "y_min": 264.0,
+            "y_max": 646.0
+          },
+          "key_token": "cell phone"
+        },
+        {
+          "bounding_box": {
+            "x_min": 9.0,
+            "x_max": 578.0,
+            "y_min": 5.0,
+            "y_max": 1024.0
+          },
+          "key_token": "person"
+        },
+        {
+          "bounding_box": {
+            "x_min": 268.0,
+            "x_max": 469.0,
+            "y_min": 121.0,
+            "y_max": 667.0
+          },
+          "key_token": "tie"
+        }
+      ]
+    },
+    {
+      "caption_id": 249095,
+      "caption": "a cat sitting on an L shaped desk with a monitor and laptop on it.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/249095.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 44.0,
+            "x_max": 599.0,
+            "y_min": 346.0,
+            "y_max": 807.0
+          },
+          "key_token": "cat"
+        },
+        {
+          "bounding_box": {
+            "x_min": 431.0,
+            "x_max": 1009.0,
+            "y_min": 285.0,
+            "y_max": 802.0
+          },
+          "key_token": "laptop"
+        }
+      ]
+    },
+    {
+      "caption_id": 278355,
+      "caption": "A boy with a three wheeled bicycle and this dog",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/278355.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 122.0,
+            "x_max": 555.0,
+            "y_min": 467.0,
+            "y_max": 961.0
+          },
+          "key_token": "bicycle"
+        },
+        {
+          "bounding_box": {
+            "x_min": 534.0,
+            "x_max": 856.0,
+            "y_min": 574.0,
+            "y_max": 951.0
+          },
+          "key_token": "dog"
+        },
+        {
+          "bounding_box": {
+            "x_min": 248.0,
+            "x_max": 521.0,
+            "y_min": 145.0,
+            "y_max": 804.0
+          },
+          "key_token": "boy"
+        }
+      ]
+    },
+    {
+      "caption_id": 287437,
+      "caption": "A table with a bowl of food, sandwich and wine glass sitting on it in a restaurant.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/287437.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 137.0,
+            "x_max": 815.0,
+            "y_min": 552.0,
+            "y_max": 831.0
+          },
+          "key_token": "bowl"
+        },
+        {
+          "bounding_box": {
+            "x_min": 35.0,
+            "x_max": 423.0,
+            "y_min": 401.0,
+            "y_max": 601.0
+          },
+          "key_token": "sandwich"
+        }
+      ]
+    },
+    {
+      "caption_id": 297544,
+      "caption": "A cat sticks it's paw into the bowl of a toilet.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/297544.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 13.0,
+            "x_max": 468.0,
+            "y_min": 92.0,
+            "y_max": 608.0
+          },
+          "key_token": "cat"
+        },
+        {
+          "bounding_box": {
+            "x_min": 73.0,
+            "x_max": 1024.0,
+            "y_min": 8.0,
+            "y_max": 1015.0
+          },
+          "key_token": "toilet"
+        }
+      ]
+    },
+    {
+      "caption_id": 299294,
+      "caption": "A man touches a small dog's head while the dog wears a sweater and chews a frisbee on the couch.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/299294.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 280.0,
+            "x_max": 773.0,
+            "y_min": 279.0,
+            "y_max": 888.0
+          },
+          "key_token": "dog"
+        },
+        {
+          "bounding_box": {
+            "x_min": 329.0,
+            "x_max": 653.0,
+            "y_min": 743.0,
+            "y_max": 973.0
+          },
+          "key_token": "frisbee"
+        },
+        {
+          "bounding_box": {
+            "x_min": 18.0,
+            "x_max": 433.0,
+            "y_min": 12.0,
+            "y_max": 1024.0
+          },
+          "key_token": "man"
+        }
+      ]
+    },
+    {
+      "caption_id": 305908,
+      "caption": "an orange and black motorcycle is parked and some cars",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/305908.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 140.0,
+            "x_max": 920.0,
+            "y_min": 266.0,
+            "y_max": 803.0
+          },
+          "key_token": "motorcycle"
+        }
+      ]
+    },
+    {
+      "caption_id": 306017,
+      "caption": "a picture of a medical exam room with a bed and chair",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/306017.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 837.0,
+            "x_max": 1011.0,
+            "y_min": 610.0,
+            "y_max": 845.0
+          },
+          "key_token": "chair"
+        },
+        {
+          "bounding_box": {
+            "x_min": 48.0,
+            "x_max": 632.0,
+            "y_min": 607.0,
+            "y_max": 937.0
+          },
+          "key_token": "bed"
+        }
+      ]
+    },
+    {
+      "caption_id": 306427,
+      "caption": "A person with a cell phone standing next to a train.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/306427.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 201.0,
+            "x_max": 753.0,
+            "y_min": 174.0,
+            "y_max": 1024.0
+          },
+          "key_token": "person"
+        },
+        {
+          "bounding_box": {
+            "x_min": 659.0,
+            "x_max": 789.0,
+            "y_min": 636.0,
+            "y_max": 734.0
+          },
+          "key_token": "cell phone"
+        }
+      ]
+    },
+    {
+      "caption_id": 319997,
+      "caption": "a brown cat sitting on a toilet lid in the bathroom ",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/319997.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 297.0,
+            "x_max": 685.0,
+            "y_min": 252.0,
+            "y_max": 852.0
+          },
+          "key_token": "cat"
+        },
+        {
+          "bounding_box": {
+            "x_min": 38.0,
+            "x_max": 882.0,
+            "y_min": 67.0,
+            "y_max": 1024.0
+          },
+          "key_token": "toilet"
+        }
+      ]
+    },
+    {
+      "caption_id": 324891,
+      "caption": "A white cat with a small teddy bear next to it.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/324891.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 87.0,
+            "x_max": 617.0,
+            "y_min": 261.0,
+            "y_max": 948.0
+          },
+          "key_token": "cat"
+        },
+        {
+          "bounding_box": {
+            "x_min": 470.0,
+            "x_max": 789.0,
+            "y_min": 589.0,
+            "y_max": 961.0
+          },
+          "key_token": "teddy bear"
+        }
+      ]
+    },
+    {
+      "caption_id": 326534,
+      "caption": "A toilet with a black seat cover next to a sink.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/326534.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 32.0,
+            "x_max": 887.0,
+            "y_min": 66.0,
+            "y_max": 1011.0
+          },
+          "key_token": "toilet"
+        },
+        {
+          "bounding_box": {
+            "x_min": 576.0,
+            "x_max": 999.0,
+            "y_min": 12.0,
+            "y_max": 731.0
+          },
+          "key_token": "sink"
+        }
+      ]
+    },
+    {
+      "caption_id": 330483,
+      "caption": "A white keyboard and mouse near a laptop on a desk.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/330483.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 674.0,
+            "x_max": 961.0,
+            "y_min": 470.0,
+            "y_max": 728.0
+          },
+          "key_token": "mouse"
+        },
+        {
+          "bounding_box": {
+            "x_min": 108.0,
+            "x_max": 897.0,
+            "y_min": 162.0,
+            "y_max": 858.0
+          },
+          "key_token": "keyboard"
+        },
+        {
+          "bounding_box": {
+            "x_min": 0.0,
+            "x_max": 427.0,
+            "y_min": 0.0,
+            "y_max": 539.0
+          },
+          "key_token": "laptop"
+        }
+      ]
+    },
+    {
+      "caption_id": 349456,
+      "caption": "A man is riding a motorcycle with a side car.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/349456.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 222.0,
+            "x_max": 787.0,
+            "y_min": 397.0,
+            "y_max": 882.0
+          },
+          "key_token": "motorcycle"
+        },
+        {
+          "bounding_box": {
+            "x_min": 380.0,
+            "x_max": 705.0,
+            "y_min": 181.0,
+            "y_max": 733.0
+          },
+          "key_token": "man"
+        }
+      ]
+    },
+    {
+      "caption_id": 354623,
+      "caption": "a person swinging a tennis racket on a tennis court.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/354623.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 299.0,
+            "x_max": 653.0,
+            "y_min": 279.0,
+            "y_max": 610.0
+          },
+          "key_token": "person"
+        },
+        {
+          "bounding_box": {
+            "x_min": 578.0,
+            "x_max": 703.0,
+            "y_min": 298.0,
+            "y_max": 371.0
+          },
+          "key_token": "tennis racket"
+        }
+      ]
+    },
+    {
+      "caption_id": 360493,
+      "caption": "A person in ski gear skis down a snowy hill.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/360493.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 303.0,
+            "x_max": 651.0,
+            "y_min": 284.0,
+            "y_max": 875.0
+          },
+          "key_token": "person"
+        }
+      ]
+    },
+    {
+      "caption_id": 360562,
+      "caption": "A close up of a cake, bowl of sauce and a knife.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/360562.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 116.0,
+            "x_max": 934.0,
+            "y_min": 217.0,
+            "y_max": 869.0
+          },
+          "key_token": "cake"
+        },
+        {
+          "bounding_box": {
+            "x_min": 0.0,
+            "x_max": 250.0,
+            "y_min": 15.0,
+            "y_max": 287.0
+          },
+          "key_token": "bowl"
+        },
+        {
+          "bounding_box": {
+            "x_min": 357.0,
+            "x_max": 1022.0,
+            "y_min": 121.0,
+            "y_max": 382.0
+          },
+          "key_token": "knife"
+        }
+      ]
+    },
+    {
+      "caption_id": 361945,
+      "caption": "A cat resting on the keyboard of a laptop.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/361945.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 271.0,
+            "x_max": 1024.0,
+            "y_min": 191.0,
+            "y_max": 717.0
+          },
+          "key_token": "cat"
+        },
+        {
+          "bounding_box": {
+            "x_min": 119.0,
+            "x_max": 1024.0,
+            "y_min": 409.0,
+            "y_max": 983.0
+          },
+          "key_token": "keyboard"
+        },
+        {
+          "bounding_box": {
+            "x_min": 4.0,
+            "x_max": 1010.0,
+            "y_min": 3.0,
+            "y_max": 937.0
+          },
+          "key_token": "laptop"
+        }
+      ]
+    },
+    {
+      "caption_id": 368191,
+      "caption": "A orange cat laying on top of a computer keyboard.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/368191.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 138.0,
+            "x_max": 1024.0,
+            "y_min": 156.0,
+            "y_max": 870.0
+          },
+          "key_token": "cat"
+        },
+        {
+          "bounding_box": {
+            "x_min": 6.0,
+            "x_max": 923.0,
+            "y_min": 536.0,
+            "y_max": 930.0
+          },
+          "key_token": "keyboard"
+        }
+      ]
+    },
+    {
+      "caption_id": 369771,
+      "caption": "A bird perched on a woven chair facing the camera",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/369771.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 389.0,
+            "x_max": 600.0,
+            "y_min": 398.0,
+            "y_max": 737.0
+          },
+          "key_token": "bird"
+        },
+        {
+          "bounding_box": {
+            "x_min": 6.0,
+            "x_max": 732.0,
+            "y_min": 699.0,
+            "y_max": 1024.0
+          },
+          "key_token": "chair"
+        }
+      ]
+    },
+    {
+      "caption_id": 370967,
+      "caption": "In an urban eatery, a hot dog and plate of fries sit by a bottle of chocolate milk.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/370967.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 775.0,
+            "x_max": 952.0,
+            "y_min": 169.0,
+            "y_max": 749.0
+          },
+          "key_token": "bottle"
+        },
+        {
+          "bounding_box": {
+            "x_min": 172.0,
+            "x_max": 795.0,
+            "y_min": 468.0,
+            "y_max": 819.0
+          },
+          "key_token": "hot dog"
+        }
+      ]
+    },
+    {
+      "caption_id": 373505,
+      "caption": "A person at sunset catching a frisbee on a darkened beach.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/373505.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 341.0,
+            "x_max": 426.0,
+            "y_min": 351.0,
+            "y_max": 436.0
+          },
+          "key_token": "frisbee"
+        },
+        {
+          "bounding_box": {
+            "x_min": 427.0,
+            "x_max": 595.0,
+            "y_min": 432.0,
+            "y_max": 730.0
+          },
+          "key_token": "person"
+        }
+      ]
+    },
+    {
+      "caption_id": 373971,
+      "caption": "Cat and mouse riding on a dog on a busy city street.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/373971.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 396.0,
+            "x_max": 726.0,
+            "y_min": 502.0,
+            "y_max": 963.0
+          },
+          "key_token": "dog"
+        },
+        {
+          "bounding_box": {
+            "x_min": 456.0,
+            "x_max": 723.0,
+            "y_min": 226.0,
+            "y_max": 524.0
+          },
+          "key_token": "cat"
+        },
+        {
+          "bounding_box": {
+            "x_min": 238.0,
+            "x_max": 479.0,
+            "y_min": 213.0,
+            "y_max": 517.0
+          },
+          "key_token": "mouse"
+        }
+      ]
+    },
+    {
+      "caption_id": 387588,
+      "caption": "A person holding a sandwich bun with fish on it.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/387588.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 65.0,
+            "x_max": 976.0,
+            "y_min": 332.0,
+            "y_max": 677.0
+          },
+          "key_token": "sandwich"
+        },
+        {
+          "bounding_box": {
+            "x_min": 7.0,
+            "x_max": 476.0,
+            "y_min": 653.0,
+            "y_max": 886.0
+          },
+          "key_token": "person"
+        }
+      ]
+    },
+    {
+      "caption_id": 416732,
+      "caption": "A train at a train stop, where people are sitting on a bench with bags.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/416732.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 148.0,
+            "x_max": 1024.0,
+            "y_min": 226.0,
+            "y_max": 676.0
+          },
+          "key_token": "train"
+        },
+        {
+          "bounding_box": {
+            "x_min": 25.0,
+            "x_max": 788.0,
+            "y_min": 641.0,
+            "y_max": 894.0
+          },
+          "key_token": "bench"
+        }
+      ]
+    },
+    {
+      "caption_id": 426273,
+      "caption": "A genuine foot long hot dog with mustard thats ready to eat.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/426273.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 33.0,
+            "x_max": 999.0,
+            "y_min": 247.0,
+            "y_max": 859.0
+          },
+          "key_token": "hot dog"
+        }
+      ]
+    },
+    {
+      "caption_id": 433010,
+      "caption": "a person carrying a surfboard out to the water of a beach",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/433010.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 158.0,
+            "x_max": 805.0,
+            "y_min": 586.0,
+            "y_max": 768.0
+          },
+          "key_token": "surfboard"
+        },
+        {
+          "bounding_box": {
+            "x_min": 373.0,
+            "x_max": 606.0,
+            "y_min": 425.0,
+            "y_max": 994.0
+          },
+          "key_token": "person"
+        }
+      ]
+    },
+    {
+      "caption_id": 438302,
+      "caption": "A cat that is laying down in a bowl.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/438302.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 131.0,
+            "x_max": 909.0,
+            "y_min": 203.0,
+            "y_max": 701.0
+          },
+          "key_token": "cat"
+        },
+        {
+          "bounding_box": {
+            "x_min": 48.0,
+            "x_max": 956.0,
+            "y_min": 511.0,
+            "y_max": 870.0
+          },
+          "key_token": "bowl"
+        }
+      ]
+    },
+    {
+      "caption_id": 439781,
+      "caption": "A bottle of wine and vase of flowers are on a table.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/439781.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 467.0,
+            "x_max": 705.0,
+            "y_min": 100.0,
+            "y_max": 929.0
+          },
+          "key_token": "bottle"
+        },
+        {
+          "bounding_box": {
+            "x_min": 79.0,
+            "x_max": 476.0,
+            "y_min": 357.0,
+            "y_max": 882.0
+          },
+          "key_token": "vase"
+        }
+      ]
+    },
+    {
+      "caption_id": 462563,
+      "caption": "An open book in front of a keyboard and monitor ",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/462563.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 79.0,
+            "x_max": 999.0,
+            "y_min": 506.0,
+            "y_max": 831.0
+          },
+          "key_token": "book"
+        },
+        {
+          "bounding_box": {
+            "x_min": 509.0,
+            "x_max": 1024.0,
+            "y_min": 445.0,
+            "y_max": 596.0
+          },
+          "key_token": "keyboard"
+        }
+      ]
+    },
+    {
+      "caption_id": 466928,
+      "caption": "a person layign in a bed wit ha cat on top of them",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/466928.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 145.0,
+            "x_max": 653.0,
+            "y_min": 183.0,
+            "y_max": 760.0
+          },
+          "key_token": "cat"
+        },
+        {
+          "bounding_box": {
+            "x_min": 517.0,
+            "x_max": 1024.0,
+            "y_min": 248.0,
+            "y_max": 700.0
+          },
+          "key_token": "person"
+        },
+        {
+          "bounding_box": {
+            "x_min": 0.0,
+            "x_max": 1019.0,
+            "y_min": 621.0,
+            "y_max": 1019.0
+          },
+          "key_token": "bed"
+        }
+      ]
+    },
+    {
+      "caption_id": 469777,
+      "caption": "a cat on a desk with a laptop and a mouse",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/469777.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 0.0,
+            "x_max": 598.0,
+            "y_min": 293.0,
+            "y_max": 827.0
+          },
+          "key_token": "cat"
+        },
+        {
+          "bounding_box": {
+            "x_min": 402.0,
+            "x_max": 658.0,
+            "y_min": 731.0,
+            "y_max": 891.0
+          },
+          "key_token": "mouse"
+        },
+        {
+          "bounding_box": {
+            "x_min": 463.0,
+            "x_max": 1024.0,
+            "y_min": 279.0,
+            "y_max": 853.0
+          },
+          "key_token": "laptop"
+        }
+      ]
+    },
+    {
+      "caption_id": 484764,
+      "caption": "A desk has a black chair near it and a monitor and laptop on it.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/484764.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 108.0,
+            "x_max": 532.0,
+            "y_min": 371.0,
+            "y_max": 1003.0
+          },
+          "key_token": "chair"
+        },
+        {
+          "bounding_box": {
+            "x_min": 419.0,
+            "x_max": 688.0,
+            "y_min": 343.0,
+            "y_max": 523.0
+          },
+          "key_token": "laptop"
+        }
+      ]
+    },
+    {
+      "caption_id": 493551,
+      "caption": "A cat taking a nap in a computer chair. ",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/493551.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 233.0,
+            "x_max": 772.0,
+            "y_min": 242.0,
+            "y_max": 712.0
+          },
+          "key_token": "cat"
+        },
+        {
+          "bounding_box": {
+            "x_min": 27.0,
+            "x_max": 563.0,
+            "y_min": 18.0,
+            "y_max": 1013.0
+          },
+          "key_token": "chair"
+        }
+      ]
+    },
+    {
+      "caption_id": 506297,
+      "caption": "A person and a cat are watching tv together. ",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/506297.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 540.0,
+            "x_max": 775.0,
+            "y_min": 448.0,
+            "y_max": 880.0
+          },
+          "key_token": "cat"
+        },
+        {
+          "bounding_box": {
+            "x_min": 0.0,
+            "x_max": 503.0,
+            "y_min": 4.0,
+            "y_max": 889.0
+          },
+          "key_token": "person"
+        },
+        {
+          "bounding_box": {
+            "x_min": 210.0,
+            "x_max": 1007.0,
+            "y_min": 23.0,
+            "y_max": 487.0
+          },
+          "key_token": "tv"
+        }
+      ]
+    },
+    {
+      "caption_id": 524014,
+      "caption": "A lady and a man with an umbrella sitting on a bench with a dog laying on the ground in front of them.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/524014.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 122.0,
+            "x_max": 388.0,
+            "y_min": 744.0,
+            "y_max": 974.0
+          },
+          "key_token": "dog"
+        },
+        {
+          "bounding_box": {
+            "x_min": 141.0,
+            "x_max": 918.0,
+            "y_min": 474.0,
+            "y_max": 932.0
+          },
+          "key_token": "bench"
+        },
+        {
+          "bounding_box": {
+            "x_min": 207.0,
+            "x_max": 828.0,
+            "y_min": 64.0,
+            "y_max": 291.0
+          },
+          "key_token": "umbrella"
+        },
+        {
+          "bounding_box": {
+            "x_min": 525.0,
+            "x_max": 766.0,
+            "y_min": 250.0,
+            "y_max": 944.0
+          },
+          "key_token": "man"
+        },
+        {
+          "bounding_box": {
+            "x_min": 274.0,
+            "x_max": 500.0,
+            "y_min": 305.0,
+            "y_max": 980.0
+          },
+          "key_token": "man"
+        }
+      ]
+    },
+    {
+      "caption_id": 528217,
+      "caption": "A room with a table, television, a person sitting on a couch and a cat standing in another room.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/528217.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 744.0,
+            "x_max": 1011.0,
+            "y_min": 459.0,
+            "y_max": 740.0
+          },
+          "key_token": "cat"
+        },
+        {
+          "bounding_box": {
+            "x_min": 169.0,
+            "x_max": 743.0,
+            "y_min": 438.0,
+            "y_max": 792.0
+          },
+          "key_token": "couch"
+        },
+        {
+          "bounding_box": {
+            "x_min": 291.0,
+            "x_max": 633.0,
+            "y_min": 311.0,
+            "y_max": 642.0
+          },
+          "key_token": "person"
+        }
+      ]
+    },
+    {
+      "caption_id": 529936,
+      "caption": "A plate holds pieces of an orange donut.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/529936.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 299.0,
+            "x_max": 873.0,
+            "y_min": 233.0,
+            "y_max": 694.0
+          },
+          "key_token": "donut"
+        },
+        {
+          "bounding_box": {
+            "x_min": 30.0,
+            "x_max": 1001.0,
+            "y_min": 227.0,
+            "y_max": 805.0
+          },
+          "key_token": "plate"
+        }
+      ]
+    },
+    {
+      "caption_id": 550040,
+      "caption": "A bathroom with a sink, toilet, tub and a mirror. ",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/550040.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 42.0,
+            "x_max": 356.0,
+            "y_min": 526.0,
+            "y_max": 859.0
+          },
+          "key_token": "sink"
+        },
+        {
+          "bounding_box": {
+            "x_min": 405.0,
+            "x_max": 849.0,
+            "y_min": 609.0,
+            "y_max": 1024.0
+          },
+          "key_token": "toilet"
+        },
+        {
+          "bounding_box": {
+            "x_min": 650.0,
+            "x_max": 1024.0,
+            "y_min": 589.0,
+            "y_max": 1015.0
+          },
+          "key_token": "tub"
+        },
+        {
+          "bounding_box": {
+            "x_min": 0.0,
+            "x_max": 332.0,
+            "y_min": 0.0,
+            "y_max": 566.0
+          },
+          "key_token": "mirror"
+        }
+      ]
+    },
+    {
+      "caption_id": 564411,
+      "caption": "The dog is deciding if he likes the fire hydrant.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/564411.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 343.0,
+            "x_max": 1013.0,
+            "y_min": 389.0,
+            "y_max": 1024.0
+          },
+          "key_token": "dog"
+        },
+        {
+          "bounding_box": {
+            "x_min": 45.0,
+            "x_max": 301.0,
+            "y_min": 29.0,
+            "y_max": 1024.0
+          },
+          "key_token": "fire hydrant"
+        }
+      ]
+    },
+    {
+      "caption_id": 603577,
+      "caption": "This teddy bear family has their own park bench to sit on.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/603577.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 80.0,
+            "x_max": 373.0,
+            "y_min": 200.0,
+            "y_max": 653.0
+          },
+          "key_token": "teddy bear"
+        },
+        {
+          "bounding_box": {
+            "x_min": 378.0,
+            "x_max": 633.0,
+            "y_min": 247.0,
+            "y_max": 671.0
+          },
+          "key_token": "teddy bear"
+        },
+        {
+          "bounding_box": {
+            "x_min": 610.0,
+            "x_max": 734.0,
+            "y_min": 435.0,
+            "y_max": 655.0
+          },
+          "key_token": "teddy bear"
+        },
+        {
+          "bounding_box": {
+            "x_min": 732.0,
+            "x_max": 943.0,
+            "y_min": 302.0,
+            "y_max": 670.0
+          },
+          "key_token": "teddy bear"
+        }
+      ]
+    },
+    {
+      "caption_id": 617799,
+      "caption": "some buildings motorcycle riders street traffic light ",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/617799.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 245.0,
+            "x_max": 349.0,
+            "y_min": 700.0,
+            "y_max": 845.0
+          },
+          "key_token": "motorcycle"
+        },
+        {
+          "bounding_box": {
+            "x_min": 546.0,
+            "x_max": 642.0,
+            "y_min": 686.0,
+            "y_max": 817.0
+          },
+          "key_token": "motorcycle"
+        },
+        {
+          "bounding_box": {
+            "x_min": 666.0,
+            "x_max": 727.0,
+            "y_min": 682.0,
+            "y_max": 795.0
+          },
+          "key_token": "motorcycle"
+        },
+        {
+          "bounding_box": {
+            "x_min": 747.0,
+            "x_max": 782.0,
+            "y_min": 659.0,
+            "y_max": 715.0
+          },
+          "key_token": "motorcycle"
+        },
+        {
+          "bounding_box": {
+            "x_min": 857.0,
+            "x_max": 915.0,
+            "y_min": 694.0,
+            "y_max": 773.0
+          },
+          "key_token": "motorcycle"
+        },
+        {
+          "bounding_box": {
+            "x_min": 549.0,
+            "x_max": 657.0,
+            "y_min": 126.0,
+            "y_max": 323.0
+          },
+          "key_token": "traffic light"
+        },
+        {
+          "bounding_box": {
+            "x_min": 331.0,
+            "x_max": 426.0,
+            "y_min": 145.0,
+            "y_max": 330.0
+          },
+          "key_token": "traffic light"
+        }
+      ]
+    },
+    {
+      "caption_id": 621569,
+      "caption": "A person holding a burnt foot long hot dog.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/621569.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 45.0,
+            "x_max": 900.0,
+            "y_min": 422.0,
+            "y_max": 689.0
+          },
+          "key_token": "hot dog"
+        },
+        {
+          "bounding_box": {
+            "x_min": 65.0,
+            "x_max": 938.0,
+            "y_min": 4.0,
+            "y_max": 1023.0
+          },
+          "key_token": "person"
+        }
+      ]
+    },
+    {
+      "caption_id": 627114,
+      "caption": "A hot dog is sitting on a piece of wax paper.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/627114.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 145.0,
+            "x_max": 929.0,
+            "y_min": 255.0,
+            "y_max": 803.0
+          },
+          "key_token": "hot dog"
+        }
+      ]
+    },
+    {
+      "caption_id": 629099,
+      "caption": "a person holding on to a long slighty burnt hot dog in a bun ",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/629099.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 82.0,
+            "x_max": 898.0,
+            "y_min": 427.0,
+            "y_max": 697.0
+          },
+          "key_token": "hot dog"
+        }
+      ]
+    },
+    {
+      "caption_id": 635940,
+      "caption": "A red apple is on the table with a knife in it",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/635940.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 280.0,
+            "x_max": 732.0,
+            "y_min": 265.0,
+            "y_max": 787.0
+          },
+          "key_token": "apple"
+        },
+        {
+          "bounding_box": {
+            "x_min": 9.0,
+            "x_max": 970.0,
+            "y_min": 679.0,
+            "y_max": 888.0
+          },
+          "key_token": "knife"
+        }
+      ]
+    },
+    {
+      "caption_id": 660910,
+      "caption": "A made bed with a teddy bear on a pillow",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/660910.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 351.0,
+            "x_max": 653.0,
+            "y_min": 445.0,
+            "y_max": 758.0
+          },
+          "key_token": "teddy bear"
+        },
+        {
+          "bounding_box": {
+            "x_min": 85.0,
+            "x_max": 354.0,
+            "y_min": 471.0,
+            "y_max": 724.0
+          },
+          "key_token": "pillow"
+        },
+        {
+          "bounding_box": {
+            "x_min": 654.0,
+            "x_max": 872.0,
+            "y_min": 435.0,
+            "y_max": 713.0
+          },
+          "key_token": "pillow"
+        },
+        {
+          "bounding_box": {
+            "x_min": 4.0,
+            "x_max": 1024.0,
+            "y_min": 499.0,
+            "y_max": 1024.0
+          },
+          "key_token": "bed"
+        }
+      ]
+    },
+    {
+      "caption_id": 670375,
+      "caption": "A black cat sitting on top of a white toilet seat.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/670375.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 335.0,
+            "x_max": 793.0,
+            "y_min": 261.0,
+            "y_max": 888.0
+          },
+          "key_token": "cat"
+        },
+        {
+          "bounding_box": {
+            "x_min": 27.0,
+            "x_max": 949.0,
+            "y_min": 18.0,
+            "y_max": 1024.0
+          },
+          "key_token": "toilet"
+        }
+      ]
+    },
+    {
+      "caption_id": 673930,
+      "caption": "An elephant with three zebra and three giraffe on a water bank.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/673930.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 53.0,
+            "x_max": 146.0,
+            "y_min": 479.0,
+            "y_max": 647.0
+          },
+          "key_token": "zebra"
+        },
+        {
+          "bounding_box": {
+            "x_min": 596.0,
+            "x_max": 732.0,
+            "y_min": 456.0,
+            "y_max": 683.0
+          },
+          "key_token": "zebra"
+        },
+        {
+          "bounding_box": {
+            "x_min": 871.0,
+            "x_max": 961.0,
+            "y_min": 497.0,
+            "y_max": 677.0
+          },
+          "key_token": "zebra"
+        },
+        {
+          "bounding_box": {
+            "x_min": 326.0,
+            "x_max": 444.0,
+            "y_min": 488.0,
+            "y_max": 682.0
+          },
+          "key_token": "zebra"
+        },
+        {
+          "bounding_box": {
+            "x_min": 83.0,
+            "x_max": 323.0,
+            "y_min": 332.0,
+            "y_max": 677.0
+          },
+          "key_token": "giraffe"
+        },
+        {
+          "bounding_box": {
+            "x_min": 760.0,
+            "x_max": 864.0,
+            "y_min": 248.0,
+            "y_max": 686.0
+          },
+          "key_token": "giraffe"
+        },
+        {
+          "bounding_box": {
+            "x_min": 384.0,
+            "x_max": 608.0,
+            "y_min": 316.0,
+            "y_max": 694.0
+          },
+          "key_token": "elephant"
+        }
+      ]
+    },
+    {
+      "caption_id": 676889,
+      "caption": "A brown teddy bear wearing a polka dot boy tie.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/676889.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 251.0,
+            "x_max": 791.0,
+            "y_min": 120.0,
+            "y_max": 956.0
+          },
+          "key_token": "teddy bear"
+        },
+        {
+          "bounding_box": {
+            "x_min": 468.0,
+            "x_max": 604.0,
+            "y_min": 465.0,
+            "y_max": 767.0
+          },
+          "key_token": "tie"
+        }
+      ]
+    },
+    {
+      "caption_id": 680652,
+      "caption": "a laptop, phone, and mouse on top of a bed",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/680652.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 91.0,
+            "x_max": 625.0,
+            "y_min": 332.0,
+            "y_max": 823.0
+          },
+          "key_token": "laptop"
+        },
+        {
+          "bounding_box": {
+            "x_min": 0.0,
+            "x_max": 940.0,
+            "y_min": 181.0,
+            "y_max": 1014.0
+          },
+          "key_token": "bed"
+        }
+      ]
+    },
+    {
+      "caption_id": 692676,
+      "caption": "A red double decker bus driving past the Big Ben clock tower.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/692676.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 288.0,
+            "x_max": 721.0,
+            "y_min": 418.0,
+            "y_max": 845.0
+          },
+          "key_token": "bus"
+        },
+        {
+          "bounding_box": {
+            "x_min": 537.0,
+            "x_max": 712.0,
+            "y_min": 9.0,
+            "y_max": 476.0
+          },
+          "key_token": "clock"
+        }
+      ]
+    },
+    {
+      "caption_id": 701930,
+      "caption": "A white toilet sitting next to a metal sink.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/701930.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 261.0,
+            "x_max": 762.0,
+            "y_min": 273.0,
+            "y_max": 1024.0
+          },
+          "key_token": "toilet"
+        },
+        {
+          "bounding_box": {
+            "x_min": 0.0,
+            "x_max": 306.0,
+            "y_min": 35.0,
+            "y_max": 551.0
+          },
+          "key_token": "sink"
+        }
+      ]
+    },
+    {
+      "caption_id": 704862,
+      "caption": "A cat laying on top of a bed with a remote.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/704862.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 161.0,
+            "x_max": 1024.0,
+            "y_min": 232.0,
+            "y_max": 717.0
+          },
+          "key_token": "cat"
+        },
+        {
+          "bounding_box": {
+            "x_min": 157.0,
+            "x_max": 592.0,
+            "y_min": 599.0,
+            "y_max": 791.0
+          },
+          "key_token": "remote"
+        },
+        {
+          "bounding_box": {
+            "x_min": 9.0,
+            "x_max": 1024.0,
+            "y_min": 311.0,
+            "y_max": 1024.0
+          },
+          "key_token": "bed"
+        }
+      ]
+    },
+    {
+      "caption_id": 724454,
+      "caption": "A laptop and a keyboard on a couch with a paisley design. ",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/724454.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 303.0,
+            "x_max": 843.0,
+            "y_min": 363.0,
+            "y_max": 871.0
+          },
+          "key_token": "laptop"
+        },
+        {
+          "bounding_box": {
+            "x_min": 331.0,
+            "x_max": 833.0,
+            "y_min": 664.0,
+            "y_max": 859.0
+          },
+          "key_token": "keyboard"
+        },
+        {
+          "bounding_box": {
+            "x_min": 18.0,
+            "x_max": 1024.0,
+            "y_min": 65.0,
+            "y_max": 1024.0
+          },
+          "key_token": "couch"
+        }
+      ]
+    },
+    {
+      "caption_id": 727745,
+      "caption": "A sandwich, carrot sticks, and half an orange on a plate.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/727745.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 486.0,
+            "x_max": 915.0,
+            "y_min": 465.0,
+            "y_max": 740.0
+          },
+          "key_token": "carrot"
+        },
+        {
+          "bounding_box": {
+            "x_min": 167.0,
+            "x_max": 658.0,
+            "y_min": 268.0,
+            "y_max": 679.0
+          },
+          "key_token": "sandwich"
+        },
+        {
+          "bounding_box": {
+            "x_min": 557.0,
+            "x_max": 902.0,
+            "y_min": 166.0,
+            "y_max": 482.0
+          },
+          "key_token": "orange"
+        }
+      ]
+    },
+    {
+      "caption_id": 739101,
+      "caption": "A round decorative cake on a formal dining table.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/739101.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 123.0,
+            "x_max": 903.0,
+            "y_min": 235.0,
+            "y_max": 816.0
+          },
+          "key_token": "cake"
+        }
+      ]
+    },
+    {
+      "caption_id": 752854,
+      "caption": "View along kitchen wall with cabinets, counter, sink, dish drying rack, and refrigerator.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/752854.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 853.0,
+            "x_max": 1024.0,
+            "y_min": 242.0,
+            "y_max": 1024.0
+          },
+          "key_token": "refrigerator"
+        },
+        {
+          "bounding_box": {
+            "x_min": 10.0,
+            "x_max": 323.0,
+            "y_min": 474.0,
+            "y_max": 881.0
+          },
+          "key_token": "sink"
+        }
+      ]
+    },
+    {
+      "caption_id": 753227,
+      "caption": "The black dog is asleep next to a person reading a book. ",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/753227.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 0.0,
+            "x_max": 746.0,
+            "y_min": 137.0,
+            "y_max": 888.0
+          },
+          "key_token": "dog"
+        },
+        {
+          "bounding_box": {
+            "x_min": 88.0,
+            "x_max": 1024.0,
+            "y_min": 569.0,
+            "y_max": 1024.0
+          },
+          "key_token": "book"
+        }
+      ]
+    },
+    {
+      "caption_id": 756460,
+      "caption": "a toilet,  window, picture and a sink",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/756460.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 181.0,
+            "x_max": 512.0,
+            "y_min": 786.0,
+            "y_max": 1023.0
+          },
+          "key_token": "toilet"
+        },
+        {
+          "bounding_box": {
+            "x_min": 169.0,
+            "x_max": 888.0,
+            "y_min": 3.0,
+            "y_max": 682.0
+          },
+          "key_token": "window"
+        },
+        {
+          "bounding_box": {
+            "x_min": 552.0,
+            "x_max": 1024.0,
+            "y_min": 737.0,
+            "y_max": 1024.0
+          },
+          "key_token": "sink"
+        }
+      ]
+    },
+    {
+      "caption_id": 795284,
+      "caption": "A police man ridding a motorcycle leading a police car and more traffic down a street lined with orange traffic cones.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/795284.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 347.0,
+            "x_max": 652.0,
+            "y_min": 174.0,
+            "y_max": 774.0
+          },
+          "key_token": "police man"
+        },
+        {
+          "bounding_box": {
+            "x_min": 308.0,
+            "x_max": 644.0,
+            "y_min": 393.0,
+            "y_max": 872.0
+          },
+          "key_token": "motorcycle"
+        }
+      ]
+    },
+    {
+      "caption_id": 798455,
+      "caption": "a person standing on a chair while holding their laptop above their head ",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/798455.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 361.0,
+            "x_max": 671.0,
+            "y_min": 239.0,
+            "y_max": 932.0
+          },
+          "key_token": "person"
+        },
+        {
+          "bounding_box": {
+            "x_min": 419.0,
+            "x_max": 620.0,
+            "y_min": 142.0,
+            "y_max": 295.0
+          },
+          "key_token": "laptop"
+        },
+        {
+          "bounding_box": {
+            "x_min": 401.0,
+            "x_max": 590.0,
+            "y_min": 789.0,
+            "y_max": 1024.0
+          },
+          "key_token": "chair"
+        }
+      ]
+    },
+    {
+      "caption_id": 807030,
+      "caption": "An orange at putting its paws on a keyboard.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/807030.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 294.0,
+            "x_max": 720.0,
+            "y_min": 238.0,
+            "y_max": 616.0
+          },
+          "key_token": "orange"
+        }
+      ]
+    },
+    {
+      "caption_id": 822221,
+      "caption": "A dirty bowl with a spoon sitting in a sink.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/822221.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 125.0,
+            "x_max": 931.0,
+            "y_min": 172.0,
+            "y_max": 901.0
+          },
+          "key_token": "bowl"
+        },
+        {
+          "bounding_box": {
+            "x_min": 375.0,
+            "x_max": 750.0,
+            "y_min": 9.0,
+            "y_max": 810.0
+          },
+          "key_token": "spoon"
+        }
+      ]
+    },
+    {
+      "caption_id": 827423,
+      "caption": "A couple of people riding an elephant on a bench.",
+      "image_path": "/home/csgrad/mwaseem/CSE555-IPR/rdaam/data/generated_images/sdl3-5/coco_captions_2_3_100/42/827423.png",
+      "annotations": [
+        {
+          "bounding_box": {
+            "x_min": 241.0,
+            "x_max": 812.0,
+            "y_min": 473.0,
+            "y_max": 998.0
+          },
+          "key_token": "elephant"
+        },
+        {
+          "bounding_box": {
+            "x_min": 438.0,
+            "x_max": 563.0,
+            "y_min": 320.0,
+            "y_max": 596.0
+          },
+          "key_token": "people"
+        },
+        {
+          "bounding_box": {
+            "x_min": 546.0,
+            "x_max": 653.0,
+            "y_min": 285.0,
+            "y_max": 656.0
+          },
+          "key_token": "people"
+        }
+      ]
+    }
+  ]
+}

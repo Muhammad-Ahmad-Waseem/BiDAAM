@@ -1,0 +1,1021 @@
+model,prompt,obj1,obj2,obj1_present,obj2_present,iou,seed
+sd15,a bathroom sink and various personal hygiene items.,person,sink,0,1,,0
+sd15,a bathroom sink and various personal hygiene items.,person,sink,0,1,,1
+sd15,a bathroom sink and various personal hygiene items.,person,sink,0,0,,2
+sd15,a bathroom sink and various personal hygiene items.,person,sink,0,0,,3
+sd15,a bathroom sink and various personal hygiene items.,person,sink,0,1,,4
+sd14,a bathroom sink and various personal hygiene items.,person,sink,0,0,,0
+sd14,a bathroom sink and various personal hygiene items.,person,sink,0,0,,1
+sd14,a bathroom sink and various personal hygiene items.,person,sink,0,1,,2
+sd14,a bathroom sink and various personal hygiene items.,person,sink,0,1,,3
+sd14,a bathroom sink and various personal hygiene items.,person,sink,0,0,,4
+sd15,city street with parked cars and a bench.,car,bench,1,1,0.0,0
+sd15,city street with parked cars and a bench.,car,bench,0,1,,1
+sd15,city street with parked cars and a bench.,car,bench,1,0,,2
+sd15,city street with parked cars and a bench.,car,bench,1,0,,3
+sd15,city street with parked cars and a bench.,car,bench,1,1,0.0,4
+sd14,city street with parked cars and a bench.,car,bench,0,1,,0
+sd14,city street with parked cars and a bench.,car,bench,0,1,,1
+sd14,city street with parked cars and a bench.,car,bench,1,0,,2
+sd14,city street with parked cars and a bench.,car,bench,0,1,,3
+sd14,city street with parked cars and a bench.,car,bench,1,0,,4
+sd15,a man in a wheelchair and another sitting on a bench that is overlooking the water.,bench,chair,0,0,,0
+sd15,a man in a wheelchair and another sitting on a bench that is overlooking the water.,bench,chair,0,1,,1
+sd15,a man in a wheelchair and another sitting on a bench that is overlooking the water.,bench,chair,0,0,,2
+sd15,a man in a wheelchair and another sitting on a bench that is overlooking the water.,bench,chair,1,0,,3
+sd15,a man in a wheelchair and another sitting on a bench that is overlooking the water.,bench,chair,1,0,,4
+sd14,a man in a wheelchair and another sitting on a bench that is overlooking the water.,bench,chair,0,0,,0
+sd14,a man in a wheelchair and another sitting on a bench that is overlooking the water.,bench,chair,0,1,,1
+sd14,a man in a wheelchair and another sitting on a bench that is overlooking the water.,bench,chair,1,0,,2
+sd14,a man in a wheelchair and another sitting on a bench that is overlooking the water.,bench,chair,1,0,,3
+sd14,a man in a wheelchair and another sitting on a bench that is overlooking the water.,bench,chair,1,0,,4
+sd15,small bathroom with a toilet and a sink.,toilet,sink,1,0,,0
+sd15,small bathroom with a toilet and a sink.,toilet,sink,1,0,,1
+sd15,small bathroom with a toilet and a sink.,toilet,sink,1,0,,2
+sd15,small bathroom with a toilet and a sink.,toilet,sink,1,1,0.0,3
+sd15,small bathroom with a toilet and a sink.,toilet,sink,1,1,0.0,4
+sd14,small bathroom with a toilet and a sink.,toilet,sink,1,1,0.0,0
+sd14,small bathroom with a toilet and a sink.,toilet,sink,1,0,,1
+sd14,small bathroom with a toilet and a sink.,toilet,sink,1,0,,2
+sd14,small bathroom with a toilet and a sink.,toilet,sink,1,1,0.0,3
+sd14,small bathroom with a toilet and a sink.,toilet,sink,1,0,,4
+sd15,a bathroom vanity with cabinets and basin sink and several grooming products scattered across it,cat,sink,0,0,,0
+sd15,a bathroom vanity with cabinets and basin sink and several grooming products scattered across it,cat,sink,0,1,,1
+sd15,a bathroom vanity with cabinets and basin sink and several grooming products scattered across it,cat,sink,0,0,,2
+sd15,a bathroom vanity with cabinets and basin sink and several grooming products scattered across it,cat,sink,0,0,,3
+sd15,a bathroom vanity with cabinets and basin sink and several grooming products scattered across it,cat,sink,0,1,,4
+sd14,a bathroom vanity with cabinets and basin sink and several grooming products scattered across it,cat,sink,0,1,,0
+sd14,a bathroom vanity with cabinets and basin sink and several grooming products scattered across it,cat,sink,0,1,,1
+sd14,a bathroom vanity with cabinets and basin sink and several grooming products scattered across it,cat,sink,0,0,,2
+sd14,a bathroom vanity with cabinets and basin sink and several grooming products scattered across it,cat,sink,0,1,,3
+sd14,a bathroom vanity with cabinets and basin sink and several grooming products scattered across it,cat,sink,0,0,,4
+sd15,a bathroom with a white toilet and sink.,toilet,sink,1,1,0.0,0
+sd15,a bathroom with a white toilet and sink.,toilet,sink,1,0,,1
+sd15,a bathroom with a white toilet and sink.,toilet,sink,0,1,,2
+sd15,a bathroom with a white toilet and sink.,toilet,sink,1,1,0.0,3
+sd15,a bathroom with a white toilet and sink.,toilet,sink,0,1,,4
+sd14,a bathroom with a white toilet and sink.,toilet,sink,1,0,,0
+sd14,a bathroom with a white toilet and sink.,toilet,sink,1,0,,1
+sd14,a bathroom with a white toilet and sink.,toilet,sink,1,0,,2
+sd14,a bathroom with a white toilet and sink.,toilet,sink,0,1,,3
+sd14,a bathroom with a white toilet and sink.,toilet,sink,0,1,,4
+sd15,a small bathroom with a toilet by the window and a pedestal sink with a mirrored medicine cabinet over it,toilet,sink,0,1,,0
+sd15,a small bathroom with a toilet by the window and a pedestal sink with a mirrored medicine cabinet over it,toilet,sink,1,1,0.0,1
+sd15,a small bathroom with a toilet by the window and a pedestal sink with a mirrored medicine cabinet over it,toilet,sink,0,1,,2
+sd15,a small bathroom with a toilet by the window and a pedestal sink with a mirrored medicine cabinet over it,toilet,sink,1,1,0.0,3
+sd15,a small bathroom with a toilet by the window and a pedestal sink with a mirrored medicine cabinet over it,toilet,sink,1,1,0.04556645334359788,4
+sd14,a small bathroom with a toilet by the window and a pedestal sink with a mirrored medicine cabinet over it,toilet,sink,1,1,0.0,0
+sd14,a small bathroom with a toilet by the window and a pedestal sink with a mirrored medicine cabinet over it,toilet,sink,1,0,,1
+sd14,a small bathroom with a toilet by the window and a pedestal sink with a mirrored medicine cabinet over it,toilet,sink,0,1,,2
+sd14,a small bathroom with a toilet by the window and a pedestal sink with a mirrored medicine cabinet over it,toilet,sink,1,1,0.0,3
+sd14,a small bathroom with a toilet by the window and a pedestal sink with a mirrored medicine cabinet over it,toilet,sink,1,1,0.009649525132032861,4
+sd15,a sheep and a dog touching noses through a fence.,dog,sheep,0,0,,0
+sd15,a sheep and a dog touching noses through a fence.,dog,sheep,0,1,,1
+sd15,a sheep and a dog touching noses through a fence.,dog,sheep,0,1,,2
+sd15,a sheep and a dog touching noses through a fence.,dog,sheep,0,0,,3
+sd15,a sheep and a dog touching noses through a fence.,dog,sheep,0,1,,4
+sd14,a sheep and a dog touching noses through a fence.,dog,sheep,0,1,,0
+sd14,a sheep and a dog touching noses through a fence.,dog,sheep,1,1,0.06961673597588247,1
+sd14,a sheep and a dog touching noses through a fence.,dog,sheep,0,1,,2
+sd14,a sheep and a dog touching noses through a fence.,dog,sheep,1,0,,3
+sd14,a sheep and a dog touching noses through a fence.,dog,sheep,0,1,,4
+sd15,"a busy city street with a bus, taxi, and motorcycle.",motorcycle,bus,1,1,0.034171480886310446,0
+sd15,"a busy city street with a bus, taxi, and motorcycle.",motorcycle,bus,0,1,,1
+sd15,"a busy city street with a bus, taxi, and motorcycle.",motorcycle,bus,0,1,,2
+sd15,"a busy city street with a bus, taxi, and motorcycle.",motorcycle,bus,0,1,,3
+sd15,"a busy city street with a bus, taxi, and motorcycle.",motorcycle,bus,0,1,,4
+sd14,"a busy city street with a bus, taxi, and motorcycle.",motorcycle,bus,0,1,,0
+sd14,"a busy city street with a bus, taxi, and motorcycle.",motorcycle,bus,0,1,,1
+sd14,"a busy city street with a bus, taxi, and motorcycle.",motorcycle,bus,0,1,,2
+sd14,"a busy city street with a bus, taxi, and motorcycle.",motorcycle,bus,0,1,,3
+sd14,"a busy city street with a bus, taxi, and motorcycle.",motorcycle,bus,1,1,0.0,4
+sd15,a small bathroom containing a toilet and sink. ,toilet,sink,1,1,0.0,0
+sd15,a small bathroom containing a toilet and sink. ,toilet,sink,1,0,,1
+sd15,a small bathroom containing a toilet and sink. ,toilet,sink,1,0,,2
+sd15,a small bathroom containing a toilet and sink. ,toilet,sink,1,1,0.0,3
+sd15,a small bathroom containing a toilet and sink. ,toilet,sink,1,1,0.0,4
+sd14,a small bathroom containing a toilet and sink. ,toilet,sink,1,1,0.0,0
+sd14,a small bathroom containing a toilet and sink. ,toilet,sink,1,0,,1
+sd14,a small bathroom containing a toilet and sink. ,toilet,sink,0,1,,2
+sd14,a small bathroom containing a toilet and sink. ,toilet,sink,1,1,0.0018115754146780698,3
+sd14,a small bathroom containing a toilet and sink. ,toilet,sink,1,0,,4
+sd15,an abandoned car and a cow on a field.,car,cow,0,1,,0
+sd15,an abandoned car and a cow on a field.,car,cow,1,0,,1
+sd15,an abandoned car and a cow on a field.,car,cow,1,1,0.20108599618813816,2
+sd15,an abandoned car and a cow on a field.,car,cow,0,1,,3
+sd15,an abandoned car and a cow on a field.,car,cow,1,1,0.0008846689136171434,4
+sd14,an abandoned car and a cow on a field.,car,cow,1,0,,0
+sd14,an abandoned car and a cow on a field.,car,cow,1,0,,1
+sd14,an abandoned car and a cow on a field.,car,cow,1,1,0.031168560461681507,2
+sd14,an abandoned car and a cow on a field.,car,cow,0,1,,3
+sd14,an abandoned car and a cow on a field.,car,cow,1,1,0.0,4
+sd15,a bathroom with a toilet and a sink.,toilet,sink,1,0,,0
+sd15,a bathroom with a toilet and a sink.,toilet,sink,1,0,,1
+sd15,a bathroom with a toilet and a sink.,toilet,sink,1,1,0.06473548086093311,2
+sd15,a bathroom with a toilet and a sink.,toilet,sink,1,1,0.0,3
+sd15,a bathroom with a toilet and a sink.,toilet,sink,1,1,0.0,4
+sd14,a bathroom with a toilet and a sink.,toilet,sink,1,1,0.0,0
+sd14,a bathroom with a toilet and a sink.,toilet,sink,1,0,,1
+sd14,a bathroom with a toilet and a sink.,toilet,sink,0,1,,2
+sd14,a bathroom with a toilet and a sink.,toilet,sink,1,1,0.0,3
+sd14,a bathroom with a toilet and a sink.,toilet,sink,0,0,,4
+sd15,a street scene with several cars and a bus.,car,bus,1,1,0.11646842723538511,0
+sd15,a street scene with several cars and a bus.,car,bus,1,1,0.0,1
+sd15,a street scene with several cars and a bus.,car,bus,1,1,0.0,2
+sd15,a street scene with several cars and a bus.,car,bus,0,1,,3
+sd15,a street scene with several cars and a bus.,car,bus,1,1,0.0,4
+sd14,a street scene with several cars and a bus.,car,bus,1,1,0.0,0
+sd14,a street scene with several cars and a bus.,car,bus,1,1,0.0,1
+sd14,a street scene with several cars and a bus.,car,bus,1,1,0.0,2
+sd14,a street scene with several cars and a bus.,car,bus,1,1,0.0,3
+sd14,a street scene with several cars and a bus.,car,bus,1,0,,4
+sd15,a busy city street with cars and a bus,car,bus,1,1,0.0,0
+sd15,a busy city street with cars and a bus,car,bus,1,0,,1
+sd15,a busy city street with cars and a bus,car,bus,1,1,0.0,2
+sd15,a busy city street with cars and a bus,car,bus,1,1,0.0,3
+sd15,a busy city street with cars and a bus,car,bus,1,1,0.0,4
+sd14,a busy city street with cars and a bus,car,bus,1,1,0.0,0
+sd14,a busy city street with cars and a bus,car,bus,1,0,,1
+sd14,a busy city street with cars and a bus,car,bus,1,1,0.0,2
+sd14,a busy city street with cars and a bus,car,bus,0,1,,3
+sd14,a busy city street with cars and a bus,car,bus,1,1,0.0,4
+sd15,an airplane tarmac with planes and trucks at sunset.,airplane,truck,1,0,,0
+sd15,an airplane tarmac with planes and trucks at sunset.,airplane,truck,1,0,,1
+sd15,an airplane tarmac with planes and trucks at sunset.,airplane,truck,1,1,0.0,2
+sd15,an airplane tarmac with planes and trucks at sunset.,airplane,truck,1,0,,3
+sd15,an airplane tarmac with planes and trucks at sunset.,airplane,truck,1,0,,4
+sd14,an airplane tarmac with planes and trucks at sunset.,airplane,truck,1,0,,0
+sd14,an airplane tarmac with planes and trucks at sunset.,airplane,truck,1,0,,1
+sd14,an airplane tarmac with planes and trucks at sunset.,airplane,truck,1,0,,2
+sd14,an airplane tarmac with planes and trucks at sunset.,airplane,truck,1,0,,3
+sd14,an airplane tarmac with planes and trucks at sunset.,airplane,truck,1,0,,4
+sd15,"oranges in a basket, a pillow and a bottle of liquor.",bottle,orange,1,1,0.0,0
+sd15,"oranges in a basket, a pillow and a bottle of liquor.",bottle,orange,1,1,0.0,1
+sd15,"oranges in a basket, a pillow and a bottle of liquor.",bottle,orange,1,1,0.0003800908771685194,2
+sd15,"oranges in a basket, a pillow and a bottle of liquor.",bottle,orange,0,1,,3
+sd15,"oranges in a basket, a pillow and a bottle of liquor.",bottle,orange,1,1,0.0,4
+sd14,"oranges in a basket, a pillow and a bottle of liquor.",bottle,orange,1,1,0.0,0
+sd14,"oranges in a basket, a pillow and a bottle of liquor.",bottle,orange,1,1,0.023867943197180684,1
+sd14,"oranges in a basket, a pillow and a bottle of liquor.",bottle,orange,1,1,0.0,2
+sd14,"oranges in a basket, a pillow and a bottle of liquor.",bottle,orange,0,1,,3
+sd14,"oranges in a basket, a pillow and a bottle of liquor.",bottle,orange,1,1,0.0,4
+sd15,a man wearing a blue bow tie and a fedora hat in a car. ,car,tie,0,1,,0
+sd15,a man wearing a blue bow tie and a fedora hat in a car. ,car,tie,0,1,,1
+sd15,a man wearing a blue bow tie and a fedora hat in a car. ,car,tie,1,1,0.02918656347350512,2
+sd15,a man wearing a blue bow tie and a fedora hat in a car. ,car,tie,0,1,,3
+sd15,a man wearing a blue bow tie and a fedora hat in a car. ,car,tie,0,1,,4
+sd14,a man wearing a blue bow tie and a fedora hat in a car. ,car,tie,0,1,,0
+sd14,a man wearing a blue bow tie and a fedora hat in a car. ,car,tie,0,1,,1
+sd14,a man wearing a blue bow tie and a fedora hat in a car. ,car,tie,1,1,0.06241838770549467,2
+sd14,a man wearing a blue bow tie and a fedora hat in a car. ,car,tie,0,1,,3
+sd14,a man wearing a blue bow tie and a fedora hat in a car. ,car,tie,1,1,0.2393648161140023,4
+sd15,buses and motorcycles driving down a city street.,motorcycle,bus,0,1,,0
+sd15,buses and motorcycles driving down a city street.,motorcycle,bus,0,1,,1
+sd15,buses and motorcycles driving down a city street.,motorcycle,bus,1,1,0.0,2
+sd15,buses and motorcycles driving down a city street.,motorcycle,bus,0,1,,3
+sd15,buses and motorcycles driving down a city street.,motorcycle,bus,1,1,0.0,4
+sd14,buses and motorcycles driving down a city street.,motorcycle,bus,1,1,0.0,0
+sd14,buses and motorcycles driving down a city street.,motorcycle,bus,1,1,0.002048551200746807,1
+sd14,buses and motorcycles driving down a city street.,motorcycle,bus,0,1,,2
+sd14,buses and motorcycles driving down a city street.,motorcycle,bus,0,1,,3
+sd14,buses and motorcycles driving down a city street.,motorcycle,bus,1,1,0.0,4
+sd15,"vehicles at a car show are shown, a small car and a motorcycle.
+",car,motorcycle,1,1,0.09874619139751951,0
+sd15,"vehicles at a car show are shown, a small car and a motorcycle.
+",car,motorcycle,1,1,0.04383790286676609,1
+sd15,"vehicles at a car show are shown, a small car and a motorcycle.
+",car,motorcycle,1,0,,2
+sd15,"vehicles at a car show are shown, a small car and a motorcycle.
+",car,motorcycle,1,1,0.028456720629312447,3
+sd15,"vehicles at a car show are shown, a small car and a motorcycle.
+",car,motorcycle,1,0,,4
+sd14,"vehicles at a car show are shown, a small car and a motorcycle.
+",car,motorcycle,1,1,0.17236926747269374,0
+sd14,"vehicles at a car show are shown, a small car and a motorcycle.
+",car,motorcycle,1,0,,1
+sd14,"vehicles at a car show are shown, a small car and a motorcycle.
+",car,motorcycle,1,0,,2
+sd14,"vehicles at a car show are shown, a small car and a motorcycle.
+",car,motorcycle,1,0,,3
+sd14,"vehicles at a car show are shown, a small car and a motorcycle.
+",car,motorcycle,1,0,,4
+sd15,a boat is docked and filled with bicycles next to a grassy area on a body of water.,bicycle,boat,0,1,,0
+sd15,a boat is docked and filled with bicycles next to a grassy area on a body of water.,bicycle,boat,1,1,0.05892498242566712,1
+sd15,a boat is docked and filled with bicycles next to a grassy area on a body of water.,bicycle,boat,0,1,,2
+sd15,a boat is docked and filled with bicycles next to a grassy area on a body of water.,bicycle,boat,1,1,0.0,3
+sd15,a boat is docked and filled with bicycles next to a grassy area on a body of water.,bicycle,boat,0,1,,4
+sd14,a boat is docked and filled with bicycles next to a grassy area on a body of water.,bicycle,boat,0,1,,0
+sd14,a boat is docked and filled with bicycles next to a grassy area on a body of water.,bicycle,boat,0,1,,1
+sd14,a boat is docked and filled with bicycles next to a grassy area on a body of water.,bicycle,boat,1,1,0.0068431018935466515,2
+sd14,a boat is docked and filled with bicycles next to a grassy area on a body of water.,bicycle,boat,0,1,,3
+sd14,a boat is docked and filled with bicycles next to a grassy area on a body of water.,bicycle,boat,0,1,,4
+sd15,a white apple computer and keyboard on desk.,apple,keyboard,0,1,,0
+sd15,a white apple computer and keyboard on desk.,apple,keyboard,0,1,,1
+sd15,a white apple computer and keyboard on desk.,apple,keyboard,0,1,,2
+sd15,a white apple computer and keyboard on desk.,apple,keyboard,0,1,,3
+sd15,a white apple computer and keyboard on desk.,apple,keyboard,0,1,,4
+sd14,a white apple computer and keyboard on desk.,apple,keyboard,1,0,,0
+sd14,a white apple computer and keyboard on desk.,apple,keyboard,0,0,,1
+sd14,a white apple computer and keyboard on desk.,apple,keyboard,1,1,0.004395436050657839,2
+sd14,a white apple computer and keyboard on desk.,apple,keyboard,0,1,,3
+sd14,a white apple computer and keyboard on desk.,apple,keyboard,0,1,,4
+sd15,a living room filled with books furniture and a flat screen tv.,tv,book,1,1,0.0,0
+sd15,a living room filled with books furniture and a flat screen tv.,tv,book,1,1,0.0,1
+sd15,a living room filled with books furniture and a flat screen tv.,tv,book,0,1,,2
+sd15,a living room filled with books furniture and a flat screen tv.,tv,book,1,1,0.0,3
+sd15,a living room filled with books furniture and a flat screen tv.,tv,book,1,0,,4
+sd14,a living room filled with books furniture and a flat screen tv.,tv,book,0,0,,0
+sd14,a living room filled with books furniture and a flat screen tv.,tv,book,1,0,,1
+sd14,a living room filled with books furniture and a flat screen tv.,tv,book,1,1,0.0,2
+sd14,a living room filled with books furniture and a flat screen tv.,tv,book,1,0,,3
+sd14,a living room filled with books furniture and a flat screen tv.,tv,book,1,0,,4
+sd15,bowl of fruit and a bottle of liqour next to gold pillow and ornamental flowers.,bottle,bowl,0,1,,0
+sd15,bowl of fruit and a bottle of liqour next to gold pillow and ornamental flowers.,bottle,bowl,0,1,,1
+sd15,bowl of fruit and a bottle of liqour next to gold pillow and ornamental flowers.,bottle,bowl,0,1,,2
+sd15,bowl of fruit and a bottle of liqour next to gold pillow and ornamental flowers.,bottle,bowl,1,1,0.0010950067845299303,3
+sd15,bowl of fruit and a bottle of liqour next to gold pillow and ornamental flowers.,bottle,bowl,1,1,0.015178296000916285,4
+sd14,bowl of fruit and a bottle of liqour next to gold pillow and ornamental flowers.,bottle,bowl,0,1,,0
+sd14,bowl of fruit and a bottle of liqour next to gold pillow and ornamental flowers.,bottle,bowl,0,1,,1
+sd14,bowl of fruit and a bottle of liqour next to gold pillow and ornamental flowers.,bottle,bowl,1,1,0.03190276225986868,2
+sd14,bowl of fruit and a bottle of liqour next to gold pillow and ornamental flowers.,bottle,bowl,0,1,,3
+sd14,bowl of fruit and a bottle of liqour next to gold pillow and ornamental flowers.,bottle,bowl,1,1,0.058415598102058715,4
+sd15,a dog standing next to an address marker and a woman holding an umbrella.,dog,umbrella,1,0,,0
+sd15,a dog standing next to an address marker and a woman holding an umbrella.,dog,umbrella,1,1,0.0,1
+sd15,a dog standing next to an address marker and a woman holding an umbrella.,dog,umbrella,1,1,0.0,2
+sd15,a dog standing next to an address marker and a woman holding an umbrella.,dog,umbrella,1,0,,3
+sd15,a dog standing next to an address marker and a woman holding an umbrella.,dog,umbrella,1,0,,4
+sd14,a dog standing next to an address marker and a woman holding an umbrella.,dog,umbrella,1,1,0.0,0
+sd14,a dog standing next to an address marker and a woman holding an umbrella.,dog,umbrella,1,1,0.0,1
+sd14,a dog standing next to an address marker and a woman holding an umbrella.,dog,umbrella,1,0,,2
+sd14,a dog standing next to an address marker and a woman holding an umbrella.,dog,umbrella,0,0,,3
+sd14,a dog standing next to an address marker and a woman holding an umbrella.,dog,umbrella,1,0,,4
+sd15,a futuristic car and a motorcycle parked next to each other. ,car,motorcycle,1,0,,0
+sd15,a futuristic car and a motorcycle parked next to each other. ,car,motorcycle,1,0,,1
+sd15,a futuristic car and a motorcycle parked next to each other. ,car,motorcycle,1,0,,2
+sd15,a futuristic car and a motorcycle parked next to each other. ,car,motorcycle,0,1,,3
+sd15,a futuristic car and a motorcycle parked next to each other. ,car,motorcycle,1,1,0.0,4
+sd14,a futuristic car and a motorcycle parked next to each other. ,car,motorcycle,1,1,0.0,0
+sd14,a futuristic car and a motorcycle parked next to each other. ,car,motorcycle,1,1,0.2871386422905596,1
+sd14,a futuristic car and a motorcycle parked next to each other. ,car,motorcycle,0,1,,2
+sd14,a futuristic car and a motorcycle parked next to each other. ,car,motorcycle,0,1,,3
+sd14,a futuristic car and a motorcycle parked next to each other. ,car,motorcycle,0,1,,4
+sd15,a motorcycle with a red and shiny side car. ,car,motorcycle,0,1,,0
+sd15,a motorcycle with a red and shiny side car. ,car,motorcycle,0,1,,1
+sd15,a motorcycle with a red and shiny side car. ,car,motorcycle,1,1,0.07369148725221306,2
+sd15,a motorcycle with a red and shiny side car. ,car,motorcycle,0,1,,3
+sd15,a motorcycle with a red and shiny side car. ,car,motorcycle,0,1,,4
+sd14,a motorcycle with a red and shiny side car. ,car,motorcycle,0,1,,0
+sd14,a motorcycle with a red and shiny side car. ,car,motorcycle,0,1,,1
+sd14,a motorcycle with a red and shiny side car. ,car,motorcycle,1,1,0.0,2
+sd14,a motorcycle with a red and shiny side car. ,car,motorcycle,0,1,,3
+sd14,a motorcycle with a red and shiny side car. ,car,motorcycle,0,1,,4
+sd15,a bathroom with a vanity mirror toilette and kitchen sink next to a shower.,toilet,sink,0,1,,0
+sd15,a bathroom with a vanity mirror toilette and kitchen sink next to a shower.,toilet,sink,1,0,,1
+sd15,a bathroom with a vanity mirror toilette and kitchen sink next to a shower.,toilet,sink,0,1,,2
+sd15,a bathroom with a vanity mirror toilette and kitchen sink next to a shower.,toilet,sink,1,1,0.014825696179368547,3
+sd15,a bathroom with a vanity mirror toilette and kitchen sink next to a shower.,toilet,sink,0,1,,4
+sd14,a bathroom with a vanity mirror toilette and kitchen sink next to a shower.,toilet,sink,1,1,0.040813295712941726,0
+sd14,a bathroom with a vanity mirror toilette and kitchen sink next to a shower.,toilet,sink,1,0,,1
+sd14,a bathroom with a vanity mirror toilette and kitchen sink next to a shower.,toilet,sink,0,1,,2
+sd14,a bathroom with a vanity mirror toilette and kitchen sink next to a shower.,toilet,sink,1,1,0.010353261219937376,3
+sd14,a bathroom with a vanity mirror toilette and kitchen sink next to a shower.,toilet,sink,0,1,,4
+sd15,a man and woman are riding a motorcycle and the woman is carrying a dsw bag.,car,motorcycle,1,1,0.10104684083631983,0
+sd15,a man and woman are riding a motorcycle and the woman is carrying a dsw bag.,car,motorcycle,0,1,,1
+sd15,a man and woman are riding a motorcycle and the woman is carrying a dsw bag.,car,motorcycle,0,1,,2
+sd15,a man and woman are riding a motorcycle and the woman is carrying a dsw bag.,car,motorcycle,0,1,,3
+sd15,a man and woman are riding a motorcycle and the woman is carrying a dsw bag.,car,motorcycle,0,1,,4
+sd14,a man and woman are riding a motorcycle and the woman is carrying a dsw bag.,car,motorcycle,1,1,0.10135560290428386,0
+sd14,a man and woman are riding a motorcycle and the woman is carrying a dsw bag.,car,motorcycle,0,1,,1
+sd14,a man and woman are riding a motorcycle and the woman is carrying a dsw bag.,car,motorcycle,0,1,,2
+sd14,a man and woman are riding a motorcycle and the woman is carrying a dsw bag.,car,motorcycle,0,1,,3
+sd14,a man and woman are riding a motorcycle and the woman is carrying a dsw bag.,car,motorcycle,0,1,,4
+sd15,a park and walkway lined with benches and bushes.,bus,bench,0,1,,0
+sd15,a park and walkway lined with benches and bushes.,bus,bench,0,1,,1
+sd15,a park and walkway lined with benches and bushes.,bus,bench,0,1,,2
+sd15,a park and walkway lined with benches and bushes.,bus,bench,0,1,,3
+sd15,a park and walkway lined with benches and bushes.,bus,bench,0,1,,4
+sd14,a park and walkway lined with benches and bushes.,bus,bench,0,1,,0
+sd14,a park and walkway lined with benches and bushes.,bus,bench,0,1,,1
+sd14,a park and walkway lined with benches and bushes.,bus,bench,0,0,,2
+sd14,a park and walkway lined with benches and bushes.,bus,bench,0,1,,3
+sd14,a park and walkway lined with benches and bushes.,bus,bench,0,1,,4
+sd15,a bathroom with a sink and a toilet. ,toilet,sink,1,1,0.01230157711027885,0
+sd15,a bathroom with a sink and a toilet. ,toilet,sink,1,0,,1
+sd15,a bathroom with a sink and a toilet. ,toilet,sink,1,0,,2
+sd15,a bathroom with a sink and a toilet. ,toilet,sink,1,1,0.0,3
+sd15,a bathroom with a sink and a toilet. ,toilet,sink,1,1,0.0,4
+sd14,a bathroom with a sink and a toilet. ,toilet,sink,1,1,0.0,0
+sd14,a bathroom with a sink and a toilet. ,toilet,sink,1,0,,1
+sd14,a bathroom with a sink and a toilet. ,toilet,sink,0,1,,2
+sd14,a bathroom with a sink and a toilet. ,toilet,sink,1,1,0.0,3
+sd14,a bathroom with a sink and a toilet. ,toilet,sink,0,1,,4
+sd15,a bus and two cars are going down a two way street,car,bus,1,1,0.0,0
+sd15,a bus and two cars are going down a two way street,car,bus,1,1,0.0,1
+sd15,a bus and two cars are going down a two way street,car,bus,0,1,,2
+sd15,a bus and two cars are going down a two way street,car,bus,1,1,0.0,3
+sd15,a bus and two cars are going down a two way street,car,bus,0,1,,4
+sd14,a bus and two cars are going down a two way street,car,bus,1,1,0.0,0
+sd14,a bus and two cars are going down a two way street,car,bus,1,1,0.013878809785321805,1
+sd14,a bus and two cars are going down a two way street,car,bus,0,1,,2
+sd14,a bus and two cars are going down a two way street,car,bus,1,1,0.010518257200778886,3
+sd14,a bus and two cars are going down a two way street,car,bus,0,1,,4
+sd15,full grown cat laying down and sleeping on top of a car. ,car,cat,1,1,0.34877590486457205,0
+sd15,full grown cat laying down and sleeping on top of a car. ,car,cat,1,1,0.5609490710469205,1
+sd15,full grown cat laying down and sleeping on top of a car. ,car,cat,1,1,0.5980658319346006,2
+sd15,full grown cat laying down and sleeping on top of a car. ,car,cat,0,1,,3
+sd15,full grown cat laying down and sleeping on top of a car. ,car,cat,1,1,0.5179301065069571,4
+sd14,full grown cat laying down and sleeping on top of a car. ,car,cat,1,1,0.11337167264407912,0
+sd14,full grown cat laying down and sleeping on top of a car. ,car,cat,1,1,0.7287648299267284,1
+sd14,full grown cat laying down and sleeping on top of a car. ,car,cat,0,1,,2
+sd14,full grown cat laying down and sleeping on top of a car. ,car,cat,1,1,0.578175557050502,3
+sd14,full grown cat laying down and sleeping on top of a car. ,car,cat,1,1,0.6933703425560049,4
+sd15,a bathroom with a sink and a toilet near a scale,toilet,sink,1,1,0.0,0
+sd15,a bathroom with a sink and a toilet near a scale,toilet,sink,1,1,0.0,1
+sd15,a bathroom with a sink and a toilet near a scale,toilet,sink,0,0,,2
+sd15,a bathroom with a sink and a toilet near a scale,toilet,sink,0,1,,3
+sd15,a bathroom with a sink and a toilet near a scale,toilet,sink,1,0,,4
+sd14,a bathroom with a sink and a toilet near a scale,toilet,sink,0,1,,0
+sd14,a bathroom with a sink and a toilet near a scale,toilet,sink,1,0,,1
+sd14,a bathroom with a sink and a toilet near a scale,toilet,sink,0,1,,2
+sd14,a bathroom with a sink and a toilet near a scale,toilet,sink,0,1,,3
+sd14,a bathroom with a sink and a toilet near a scale,toilet,sink,0,1,,4
+sd15,a brightly colored store front with benches and chairs.,bench,chair,1,0,,0
+sd15,a brightly colored store front with benches and chairs.,bench,chair,0,0,,1
+sd15,a brightly colored store front with benches and chairs.,bench,chair,1,0,,2
+sd15,a brightly colored store front with benches and chairs.,bench,chair,0,0,,3
+sd15,a brightly colored store front with benches and chairs.,bench,chair,1,0,,4
+sd14,a brightly colored store front with benches and chairs.,bench,chair,1,1,0.9804443551633829,0
+sd14,a brightly colored store front with benches and chairs.,bench,chair,0,0,,1
+sd14,a brightly colored store front with benches and chairs.,bench,chair,1,1,0.005130226239641547,2
+sd14,a brightly colored store front with benches and chairs.,bench,chair,1,0,,3
+sd14,a brightly colored store front with benches and chairs.,bench,chair,0,1,,4
+sd15,a man riding a bike with a wooden trainer attached and a dog riding in it.,train,dog,0,0,,0
+sd15,a man riding a bike with a wooden trainer attached and a dog riding in it.,train,dog,0,0,,1
+sd15,a man riding a bike with a wooden trainer attached and a dog riding in it.,train,dog,0,1,,2
+sd15,a man riding a bike with a wooden trainer attached and a dog riding in it.,train,dog,0,1,,3
+sd15,a man riding a bike with a wooden trainer attached and a dog riding in it.,train,dog,0,1,,4
+sd14,a man riding a bike with a wooden trainer attached and a dog riding in it.,train,dog,0,1,,0
+sd14,a man riding a bike with a wooden trainer attached and a dog riding in it.,train,dog,0,1,,1
+sd14,a man riding a bike with a wooden trainer attached and a dog riding in it.,train,dog,0,1,,2
+sd14,a man riding a bike with a wooden trainer attached and a dog riding in it.,train,dog,0,1,,3
+sd14,a man riding a bike with a wooden trainer attached and a dog riding in it.,train,dog,0,0,,4
+sd15,it is a savannah with zebras and giraffes.,zebra,giraffe,1,0,,0
+sd15,it is a savannah with zebras and giraffes.,zebra,giraffe,1,0,,1
+sd15,it is a savannah with zebras and giraffes.,zebra,giraffe,1,0,,2
+sd15,it is a savannah with zebras and giraffes.,zebra,giraffe,1,0,,3
+sd15,it is a savannah with zebras and giraffes.,zebra,giraffe,1,0,,4
+sd14,it is a savannah with zebras and giraffes.,zebra,giraffe,1,0,,0
+sd14,it is a savannah with zebras and giraffes.,zebra,giraffe,1,0,,1
+sd14,it is a savannah with zebras and giraffes.,zebra,giraffe,1,0,,2
+sd14,it is a savannah with zebras and giraffes.,zebra,giraffe,1,0,,3
+sd14,it is a savannah with zebras and giraffes.,zebra,giraffe,1,0,,4
+sd15,a large bathroom with an enclosed toilet and a large sink.,toilet,sink,1,1,0.026759477709471055,0
+sd15,a large bathroom with an enclosed toilet and a large sink.,toilet,sink,1,0,,1
+sd15,a large bathroom with an enclosed toilet and a large sink.,toilet,sink,1,1,0.0,2
+sd15,a large bathroom with an enclosed toilet and a large sink.,toilet,sink,1,1,0.0,3
+sd15,a large bathroom with an enclosed toilet and a large sink.,toilet,sink,1,0,,4
+sd14,a large bathroom with an enclosed toilet and a large sink.,toilet,sink,1,1,0.016694178555460872,0
+sd14,a large bathroom with an enclosed toilet and a large sink.,toilet,sink,1,0,,1
+sd14,a large bathroom with an enclosed toilet and a large sink.,toilet,sink,0,1,,2
+sd14,a large bathroom with an enclosed toilet and a large sink.,toilet,sink,1,1,0.0,3
+sd14,a large bathroom with an enclosed toilet and a large sink.,toilet,sink,0,1,,4
+sd15,this is the outside of a building with chairs and benches present.,bench,chair,0,1,,0
+sd15,this is the outside of a building with chairs and benches present.,bench,chair,1,0,,1
+sd15,this is the outside of a building with chairs and benches present.,bench,chair,0,0,,2
+sd15,this is the outside of a building with chairs and benches present.,bench,chair,1,0,,3
+sd15,this is the outside of a building with chairs and benches present.,bench,chair,1,0,,4
+sd14,this is the outside of a building with chairs and benches present.,bench,chair,1,1,0.0,0
+sd14,this is the outside of a building with chairs and benches present.,bench,chair,1,0,,1
+sd14,this is the outside of a building with chairs and benches present.,bench,chair,0,0,,2
+sd14,this is the outside of a building with chairs and benches present.,bench,chair,1,0,,3
+sd14,this is the outside of a building with chairs and benches present.,bench,chair,1,0,,4
+sd15,a bathroom with a white toilet and a white sink.,toilet,sink,0,1,,0
+sd15,a bathroom with a white toilet and a white sink.,toilet,sink,1,1,0.047661597339627396,1
+sd15,a bathroom with a white toilet and a white sink.,toilet,sink,1,1,0.0,2
+sd15,a bathroom with a white toilet and a white sink.,toilet,sink,0,1,,3
+sd15,a bathroom with a white toilet and a white sink.,toilet,sink,0,1,,4
+sd14,a bathroom with a white toilet and a white sink.,toilet,sink,1,1,0.0,0
+sd14,a bathroom with a white toilet and a white sink.,toilet,sink,1,0,,1
+sd14,a bathroom with a white toilet and a white sink.,toilet,sink,0,0,,2
+sd14,a bathroom with a white toilet and a white sink.,toilet,sink,0,1,,3
+sd14,a bathroom with a white toilet and a white sink.,toilet,sink,0,1,,4
+sd15,people sit on a bench and wait for a bus.,bus,bench,0,1,,0
+sd15,people sit on a bench and wait for a bus.,bus,bench,0,0,,1
+sd15,people sit on a bench and wait for a bus.,bus,bench,1,0,,2
+sd15,people sit on a bench and wait for a bus.,bus,bench,0,1,,3
+sd15,people sit on a bench and wait for a bus.,bus,bench,0,1,,4
+sd14,people sit on a bench and wait for a bus.,bus,bench,0,1,,0
+sd14,people sit on a bench and wait for a bus.,bus,bench,1,0,,1
+sd14,people sit on a bench and wait for a bus.,bus,bench,1,0,,2
+sd14,people sit on a bench and wait for a bus.,bus,bench,0,1,,3
+sd14,people sit on a bench and wait for a bus.,bus,bench,0,1,,4
+sd15,a brown bathroom with a sink and white toilet,toilet,sink,1,1,0.0,0
+sd15,a brown bathroom with a sink and white toilet,toilet,sink,1,0,,1
+sd15,a brown bathroom with a sink and white toilet,toilet,sink,0,1,,2
+sd15,a brown bathroom with a sink and white toilet,toilet,sink,1,0,,3
+sd15,a brown bathroom with a sink and white toilet,toilet,sink,1,1,0.0,4
+sd14,a brown bathroom with a sink and white toilet,toilet,sink,1,1,0.0,0
+sd14,a brown bathroom with a sink and white toilet,toilet,sink,1,0,,1
+sd14,a brown bathroom with a sink and white toilet,toilet,sink,0,0,,2
+sd14,a brown bathroom with a sink and white toilet,toilet,sink,1,0,,3
+sd14,a brown bathroom with a sink and white toilet,toilet,sink,0,1,,4
+sd15,the room has a portrait of a lady on the wall and a clock and a few vases can be seen.   ,clock,vase,1,1,0.0,0
+sd15,the room has a portrait of a lady on the wall and a clock and a few vases can be seen.   ,clock,vase,1,0,,1
+sd15,the room has a portrait of a lady on the wall and a clock and a few vases can be seen.   ,clock,vase,0,1,,2
+sd15,the room has a portrait of a lady on the wall and a clock and a few vases can be seen.   ,clock,vase,0,0,,3
+sd15,the room has a portrait of a lady on the wall and a clock and a few vases can be seen.   ,clock,vase,0,0,,4
+sd14,the room has a portrait of a lady on the wall and a clock and a few vases can be seen.   ,clock,vase,1,1,0.0,0
+sd14,the room has a portrait of a lady on the wall and a clock and a few vases can be seen.   ,clock,vase,1,0,,1
+sd14,the room has a portrait of a lady on the wall and a clock and a few vases can be seen.   ,clock,vase,1,0,,2
+sd14,the room has a portrait of a lady on the wall and a clock and a few vases can be seen.   ,clock,vase,0,0,,3
+sd14,the room has a portrait of a lady on the wall and a clock and a few vases can be seen.   ,clock,vase,1,0,,4
+sd15,a little dog next to a motorhome and motorcycle.,motorcycle,dog,0,1,,0
+sd15,a little dog next to a motorhome and motorcycle.,motorcycle,dog,0,1,,1
+sd15,a little dog next to a motorhome and motorcycle.,motorcycle,dog,0,1,,2
+sd15,a little dog next to a motorhome and motorcycle.,motorcycle,dog,0,1,,3
+sd15,a little dog next to a motorhome and motorcycle.,motorcycle,dog,1,1,0.0,4
+sd14,a little dog next to a motorhome and motorcycle.,motorcycle,dog,0,1,,0
+sd14,a little dog next to a motorhome and motorcycle.,motorcycle,dog,0,1,,1
+sd14,a little dog next to a motorhome and motorcycle.,motorcycle,dog,0,1,,2
+sd14,a little dog next to a motorhome and motorcycle.,motorcycle,dog,0,1,,3
+sd14,a little dog next to a motorhome and motorcycle.,motorcycle,dog,0,1,,4
+sd15,a woman in orange and a woman in pink riding horses. ,horse,orange,1,0,,0
+sd15,a woman in orange and a woman in pink riding horses. ,horse,orange,1,0,,1
+sd15,a woman in orange and a woman in pink riding horses. ,horse,orange,1,0,,2
+sd15,a woman in orange and a woman in pink riding horses. ,horse,orange,1,0,,3
+sd15,a woman in orange and a woman in pink riding horses. ,horse,orange,1,0,,4
+sd14,a woman in orange and a woman in pink riding horses. ,horse,orange,1,0,,0
+sd14,a woman in orange and a woman in pink riding horses. ,horse,orange,1,0,,1
+sd14,a woman in orange and a woman in pink riding horses. ,horse,orange,1,0,,2
+sd14,a woman in orange and a woman in pink riding horses. ,horse,orange,1,0,,3
+sd14,a woman in orange and a woman in pink riding horses. ,horse,orange,1,0,,4
+sd15,"a bathroom with a mirror, sink and a toilet.",toilet,sink,1,1,0.0,0
+sd15,"a bathroom with a mirror, sink and a toilet.",toilet,sink,1,0,,1
+sd15,"a bathroom with a mirror, sink and a toilet.",toilet,sink,1,1,0.0,2
+sd15,"a bathroom with a mirror, sink and a toilet.",toilet,sink,0,1,,3
+sd15,"a bathroom with a mirror, sink and a toilet.",toilet,sink,1,1,0.0,4
+sd14,"a bathroom with a mirror, sink and a toilet.",toilet,sink,1,1,0.0,0
+sd14,"a bathroom with a mirror, sink and a toilet.",toilet,sink,1,0,,1
+sd14,"a bathroom with a mirror, sink and a toilet.",toilet,sink,1,0,,2
+sd14,"a bathroom with a mirror, sink and a toilet.",toilet,sink,1,0,,3
+sd14,"a bathroom with a mirror, sink and a toilet.",toilet,sink,0,1,,4
+sd15,a restroom with a toilet and sink and a brown object hanging off the side of the toilet.,toilet,sink,1,1,0.0,0
+sd15,a restroom with a toilet and sink and a brown object hanging off the side of the toilet.,toilet,sink,1,0,,1
+sd15,a restroom with a toilet and sink and a brown object hanging off the side of the toilet.,toilet,sink,1,0,,2
+sd15,a restroom with a toilet and sink and a brown object hanging off the side of the toilet.,toilet,sink,1,1,0.0,3
+sd15,a restroom with a toilet and sink and a brown object hanging off the side of the toilet.,toilet,sink,1,0,,4
+sd14,a restroom with a toilet and sink and a brown object hanging off the side of the toilet.,toilet,sink,1,0,,0
+sd14,a restroom with a toilet and sink and a brown object hanging off the side of the toilet.,toilet,sink,1,0,,1
+sd14,a restroom with a toilet and sink and a brown object hanging off the side of the toilet.,toilet,sink,1,1,0.2233796847455798,2
+sd14,a restroom with a toilet and sink and a brown object hanging off the side of the toilet.,toilet,sink,0,1,,3
+sd14,a restroom with a toilet and sink and a brown object hanging off the side of the toilet.,toilet,sink,1,0,,4
+sd15,a european street scene with a motorcycle and a car.,car,motorcycle,0,1,,0
+sd15,a european street scene with a motorcycle and a car.,car,motorcycle,0,1,,1
+sd15,a european street scene with a motorcycle and a car.,car,motorcycle,1,1,0.0,2
+sd15,a european street scene with a motorcycle and a car.,car,motorcycle,0,1,,3
+sd15,a european street scene with a motorcycle and a car.,car,motorcycle,0,1,,4
+sd14,a european street scene with a motorcycle and a car.,car,motorcycle,0,1,,0
+sd14,a european street scene with a motorcycle and a car.,car,motorcycle,0,1,,1
+sd14,a european street scene with a motorcycle and a car.,car,motorcycle,0,1,,2
+sd14,a european street scene with a motorcycle and a car.,car,motorcycle,0,1,,3
+sd14,a european street scene with a motorcycle and a car.,car,motorcycle,0,1,,4
+sd15,"a bathroom with vanity, sink and toilet, but empty walls.",toilet,sink,1,1,0.0,0
+sd15,"a bathroom with vanity, sink and toilet, but empty walls.",toilet,sink,1,0,,1
+sd15,"a bathroom with vanity, sink and toilet, but empty walls.",toilet,sink,0,1,,2
+sd15,"a bathroom with vanity, sink and toilet, but empty walls.",toilet,sink,1,1,0.0,3
+sd15,"a bathroom with vanity, sink and toilet, but empty walls.",toilet,sink,1,1,0.0,4
+sd14,"a bathroom with vanity, sink and toilet, but empty walls.",toilet,sink,1,1,0.0,0
+sd14,"a bathroom with vanity, sink and toilet, but empty walls.",toilet,sink,1,0,,1
+sd14,"a bathroom with vanity, sink and toilet, but empty walls.",toilet,sink,0,0,,2
+sd14,"a bathroom with vanity, sink and toilet, but empty walls.",toilet,sink,1,1,0.0,3
+sd14,"a bathroom with vanity, sink and toilet, but empty walls.",toilet,sink,1,1,0.0,4
+sd15,two desktop computer monitors sitting on a desk with a keyboard and mouse.,mouse,keyboard,1,1,0.0,0
+sd15,two desktop computer monitors sitting on a desk with a keyboard and mouse.,mouse,keyboard,1,1,0.0,1
+sd15,two desktop computer monitors sitting on a desk with a keyboard and mouse.,mouse,keyboard,0,1,,2
+sd15,two desktop computer monitors sitting on a desk with a keyboard and mouse.,mouse,keyboard,1,1,0.0,3
+sd15,two desktop computer monitors sitting on a desk with a keyboard and mouse.,mouse,keyboard,1,0,,4
+sd14,two desktop computer monitors sitting on a desk with a keyboard and mouse.,mouse,keyboard,0,1,,0
+sd14,two desktop computer monitors sitting on a desk with a keyboard and mouse.,mouse,keyboard,0,1,,1
+sd14,two desktop computer monitors sitting on a desk with a keyboard and mouse.,mouse,keyboard,0,1,,2
+sd14,two desktop computer monitors sitting on a desk with a keyboard and mouse.,mouse,keyboard,1,1,0.1569611871389582,3
+sd14,two desktop computer monitors sitting on a desk with a keyboard and mouse.,mouse,keyboard,1,1,0.0,4
+sd15,a bathroom with a sink a small mirror and a toilet,toilet,sink,1,1,0.0,0
+sd15,a bathroom with a sink a small mirror and a toilet,toilet,sink,1,0,,1
+sd15,a bathroom with a sink a small mirror and a toilet,toilet,sink,0,1,,2
+sd15,a bathroom with a sink a small mirror and a toilet,toilet,sink,0,1,,3
+sd15,a bathroom with a sink a small mirror and a toilet,toilet,sink,1,1,0.0,4
+sd14,a bathroom with a sink a small mirror and a toilet,toilet,sink,1,1,0.0,0
+sd14,a bathroom with a sink a small mirror and a toilet,toilet,sink,1,0,,1
+sd14,a bathroom with a sink a small mirror and a toilet,toilet,sink,0,1,,2
+sd14,a bathroom with a sink a small mirror and a toilet,toilet,sink,0,1,,3
+sd14,a bathroom with a sink a small mirror and a toilet,toilet,sink,1,1,0.004706603214351376,4
+sd15,a display of a toilet and sink in a store. ,toilet,sink,1,1,0.0,0
+sd15,a display of a toilet and sink in a store. ,toilet,sink,1,0,,1
+sd15,a display of a toilet and sink in a store. ,toilet,sink,1,1,0.0,2
+sd15,a display of a toilet and sink in a store. ,toilet,sink,1,0,,3
+sd15,a display of a toilet and sink in a store. ,toilet,sink,1,1,0.0,4
+sd14,a display of a toilet and sink in a store. ,toilet,sink,1,0,,0
+sd14,a display of a toilet and sink in a store. ,toilet,sink,1,0,,1
+sd14,a display of a toilet and sink in a store. ,toilet,sink,0,0,,2
+sd14,a display of a toilet and sink in a store. ,toilet,sink,0,0,,3
+sd14,a display of a toilet and sink in a store. ,toilet,sink,1,0,,4
+sd15,an all white bathroom with toilet and sink. ,toilet,sink,1,1,0.0,0
+sd15,an all white bathroom with toilet and sink. ,toilet,sink,1,0,,1
+sd15,an all white bathroom with toilet and sink. ,toilet,sink,0,0,,2
+sd15,an all white bathroom with toilet and sink. ,toilet,sink,0,1,,3
+sd15,an all white bathroom with toilet and sink. ,toilet,sink,0,1,,4
+sd14,an all white bathroom with toilet and sink. ,toilet,sink,1,1,0.0,0
+sd14,an all white bathroom with toilet and sink. ,toilet,sink,1,0,,1
+sd14,an all white bathroom with toilet and sink. ,toilet,sink,1,1,0.9868229894370675,2
+sd14,an all white bathroom with toilet and sink. ,toilet,sink,0,1,,3
+sd14,an all white bathroom with toilet and sink. ,toilet,sink,1,1,0.0,4
+sd15,a empty restroom with a white toilet and a sink.,toilet,sink,1,1,0.0,0
+sd15,a empty restroom with a white toilet and a sink.,toilet,sink,1,0,,1
+sd15,a empty restroom with a white toilet and a sink.,toilet,sink,0,0,,2
+sd15,a empty restroom with a white toilet and a sink.,toilet,sink,0,1,,3
+sd15,a empty restroom with a white toilet and a sink.,toilet,sink,1,1,0.0,4
+sd14,a empty restroom with a white toilet and a sink.,toilet,sink,1,1,0.021287911607766555,0
+sd14,a empty restroom with a white toilet and a sink.,toilet,sink,1,0,,1
+sd14,a empty restroom with a white toilet and a sink.,toilet,sink,0,1,,2
+sd14,a empty restroom with a white toilet and a sink.,toilet,sink,0,1,,3
+sd14,a empty restroom with a white toilet and a sink.,toilet,sink,1,1,0.0,4
+sd15,a dog standing on the street next to an rv and motorcycle. ,motorcycle,dog,0,1,,0
+sd15,a dog standing on the street next to an rv and motorcycle. ,motorcycle,dog,0,1,,1
+sd15,a dog standing on the street next to an rv and motorcycle. ,motorcycle,dog,0,1,,2
+sd15,a dog standing on the street next to an rv and motorcycle. ,motorcycle,dog,0,1,,3
+sd15,a dog standing on the street next to an rv and motorcycle. ,motorcycle,dog,0,1,,4
+sd14,a dog standing on the street next to an rv and motorcycle. ,motorcycle,dog,0,1,,0
+sd14,a dog standing on the street next to an rv and motorcycle. ,motorcycle,dog,0,1,,1
+sd14,a dog standing on the street next to an rv and motorcycle. ,motorcycle,dog,0,1,,2
+sd14,a dog standing on the street next to an rv and motorcycle. ,motorcycle,dog,0,1,,3
+sd14,a dog standing on the street next to an rv and motorcycle. ,motorcycle,dog,0,1,,4
+sd15,toilet and sink on display in a furniture store,toilet,sink,1,1,0.0,0
+sd15,toilet and sink on display in a furniture store,toilet,sink,1,1,0.0,1
+sd15,toilet and sink on display in a furniture store,toilet,sink,1,0,,2
+sd15,toilet and sink on display in a furniture store,toilet,sink,1,1,0.0,3
+sd15,toilet and sink on display in a furniture store,toilet,sink,1,1,0.0,4
+sd14,toilet and sink on display in a furniture store,toilet,sink,1,1,0.0,0
+sd14,toilet and sink on display in a furniture store,toilet,sink,1,1,0.0,1
+sd14,toilet and sink on display in a furniture store,toilet,sink,0,1,,2
+sd14,toilet and sink on display in a furniture store,toilet,sink,1,1,0.0,3
+sd14,toilet and sink on display in a furniture store,toilet,sink,1,0,,4
+sd15,a bathroom is shown with a sink and toilet.,toilet,sink,1,1,0.017200440204097788,0
+sd15,a bathroom is shown with a sink and toilet.,toilet,sink,1,0,,1
+sd15,a bathroom is shown with a sink and toilet.,toilet,sink,1,1,0.0,2
+sd15,a bathroom is shown with a sink and toilet.,toilet,sink,1,1,0.0,3
+sd15,a bathroom is shown with a sink and toilet.,toilet,sink,1,1,0.055856917868645176,4
+sd14,a bathroom is shown with a sink and toilet.,toilet,sink,1,0,,0
+sd14,a bathroom is shown with a sink and toilet.,toilet,sink,1,0,,1
+sd14,a bathroom is shown with a sink and toilet.,toilet,sink,0,1,,2
+sd14,a bathroom is shown with a sink and toilet.,toilet,sink,1,1,0.0,3
+sd14,a bathroom is shown with a sink and toilet.,toilet,sink,0,1,,4
+sd15,a bathroom with a toilet and a sink wit ha towel,toilet,sink,1,1,0.0,0
+sd15,a bathroom with a toilet and a sink wit ha towel,toilet,sink,1,0,,1
+sd15,a bathroom with a toilet and a sink wit ha towel,toilet,sink,1,1,0.0,2
+sd15,a bathroom with a toilet and a sink wit ha towel,toilet,sink,0,1,,3
+sd15,a bathroom with a toilet and a sink wit ha towel,toilet,sink,1,0,,4
+sd14,a bathroom with a toilet and a sink wit ha towel,toilet,sink,1,1,0.0,0
+sd14,a bathroom with a toilet and a sink wit ha towel,toilet,sink,1,0,,1
+sd14,a bathroom with a toilet and a sink wit ha towel,toilet,sink,0,1,,2
+sd14,a bathroom with a toilet and a sink wit ha towel,toilet,sink,1,1,0.0,3
+sd14,a bathroom with a toilet and a sink wit ha towel,toilet,sink,0,1,,4
+sd15,a bathroom with an enclosed shower next to a sink and a toilet.,toilet,sink,1,1,0.024368800071599726,0
+sd15,a bathroom with an enclosed shower next to a sink and a toilet.,toilet,sink,1,0,,1
+sd15,a bathroom with an enclosed shower next to a sink and a toilet.,toilet,sink,0,1,,2
+sd15,a bathroom with an enclosed shower next to a sink and a toilet.,toilet,sink,0,1,,3
+sd15,a bathroom with an enclosed shower next to a sink and a toilet.,toilet,sink,1,1,0.0,4
+sd14,a bathroom with an enclosed shower next to a sink and a toilet.,toilet,sink,1,0,,0
+sd14,a bathroom with an enclosed shower next to a sink and a toilet.,toilet,sink,1,0,,1
+sd14,a bathroom with an enclosed shower next to a sink and a toilet.,toilet,sink,0,1,,2
+sd14,a bathroom with an enclosed shower next to a sink and a toilet.,toilet,sink,1,1,0.0,3
+sd14,a bathroom with an enclosed shower next to a sink and a toilet.,toilet,sink,0,0,,4
+sd15,a woman sitting on a bench and a bicycle leaning against the bench.,bicycle,bench,0,1,,0
+sd15,a woman sitting on a bench and a bicycle leaning against the bench.,bicycle,bench,0,1,,1
+sd15,a woman sitting on a bench and a bicycle leaning against the bench.,bicycle,bench,1,1,0.0,2
+sd15,a woman sitting on a bench and a bicycle leaning against the bench.,bicycle,bench,1,1,0.0,3
+sd15,a woman sitting on a bench and a bicycle leaning against the bench.,bicycle,bench,0,1,,4
+sd14,a woman sitting on a bench and a bicycle leaning against the bench.,bicycle,bench,1,1,0.0,0
+sd14,a woman sitting on a bench and a bicycle leaning against the bench.,bicycle,bench,1,0,,1
+sd14,a woman sitting on a bench and a bicycle leaning against the bench.,bicycle,bench,0,1,,2
+sd14,a woman sitting on a bench and a bicycle leaning against the bench.,bicycle,bench,1,1,0.25436459523655053,3
+sd14,a woman sitting on a bench and a bicycle leaning against the bench.,bicycle,bench,0,1,,4
+sd15,a living room with a chair and a flat screen tv.,chair,tv,0,1,,0
+sd15,a living room with a chair and a flat screen tv.,chair,tv,1,1,0.0,1
+sd15,a living room with a chair and a flat screen tv.,chair,tv,1,1,0.0,2
+sd15,a living room with a chair and a flat screen tv.,chair,tv,0,1,,3
+sd15,a living room with a chair and a flat screen tv.,chair,tv,0,1,,4
+sd14,a living room with a chair and a flat screen tv.,chair,tv,0,1,,0
+sd14,a living room with a chair and a flat screen tv.,chair,tv,1,1,0.0,1
+sd14,a living room with a chair and a flat screen tv.,chair,tv,1,1,0.0,2
+sd14,a living room with a chair and a flat screen tv.,chair,tv,1,1,0.0,3
+sd14,a living room with a chair and a flat screen tv.,chair,tv,0,1,,4
+sd15,a bathroom containing a toilet and a sink.,toilet,sink,1,1,0.010368984735240826,0
+sd15,a bathroom containing a toilet and a sink.,toilet,sink,1,0,,1
+sd15,a bathroom containing a toilet and a sink.,toilet,sink,1,1,0.0,2
+sd15,a bathroom containing a toilet and a sink.,toilet,sink,1,1,0.0,3
+sd15,a bathroom containing a toilet and a sink.,toilet,sink,1,0,,4
+sd14,a bathroom containing a toilet and a sink.,toilet,sink,1,0,,0
+sd14,a bathroom containing a toilet and a sink.,toilet,sink,1,0,,1
+sd14,a bathroom containing a toilet and a sink.,toilet,sink,0,1,,2
+sd14,a bathroom containing a toilet and a sink.,toilet,sink,1,1,0.0,3
+sd14,a bathroom containing a toilet and a sink.,toilet,sink,0,1,,4
+sd15,a white toilet with a brown lid and a sink behind it,toilet,sink,1,0,,0
+sd15,a white toilet with a brown lid and a sink behind it,toilet,sink,1,1,0.0,1
+sd15,a white toilet with a brown lid and a sink behind it,toilet,sink,0,0,,2
+sd15,a white toilet with a brown lid and a sink behind it,toilet,sink,1,1,0.0,3
+sd15,a white toilet with a brown lid and a sink behind it,toilet,sink,1,0,,4
+sd14,a white toilet with a brown lid and a sink behind it,toilet,sink,1,1,0.0,0
+sd14,a white toilet with a brown lid and a sink behind it,toilet,sink,1,0,,1
+sd14,a white toilet with a brown lid and a sink behind it,toilet,sink,1,0,,2
+sd14,a white toilet with a brown lid and a sink behind it,toilet,sink,1,1,0.0,3
+sd14,a white toilet with a brown lid and a sink behind it,toilet,sink,1,0,,4
+sd15,a bathroom filled with a white bathtub next to a sink and toilet.,toilet,sink,1,1,0.0,0
+sd15,a bathroom filled with a white bathtub next to a sink and toilet.,toilet,sink,1,0,,1
+sd15,a bathroom filled with a white bathtub next to a sink and toilet.,toilet,sink,0,1,,2
+sd15,a bathroom filled with a white bathtub next to a sink and toilet.,toilet,sink,0,1,,3
+sd15,a bathroom filled with a white bathtub next to a sink and toilet.,toilet,sink,1,0,,4
+sd14,a bathroom filled with a white bathtub next to a sink and toilet.,toilet,sink,1,0,,0
+sd14,a bathroom filled with a white bathtub next to a sink and toilet.,toilet,sink,0,0,,1
+sd14,a bathroom filled with a white bathtub next to a sink and toilet.,toilet,sink,0,1,,2
+sd14,a bathroom filled with a white bathtub next to a sink and toilet.,toilet,sink,0,1,,3
+sd14,a bathroom filled with a white bathtub next to a sink and toilet.,toilet,sink,0,0,,4
+sd15,a modern kitchen complete with a refrigerator and sink.,sink,refrigerator,1,1,0.0,0
+sd15,a modern kitchen complete with a refrigerator and sink.,sink,refrigerator,1,1,0.029569549449966648,1
+sd15,a modern kitchen complete with a refrigerator and sink.,sink,refrigerator,1,1,0.0,2
+sd15,a modern kitchen complete with a refrigerator and sink.,sink,refrigerator,0,1,,3
+sd15,a modern kitchen complete with a refrigerator and sink.,sink,refrigerator,0,1,,4
+sd14,a modern kitchen complete with a refrigerator and sink.,sink,refrigerator,1,1,0.0009614434045566034,0
+sd14,a modern kitchen complete with a refrigerator and sink.,sink,refrigerator,1,1,0.021169447184912323,1
+sd14,a modern kitchen complete with a refrigerator and sink.,sink,refrigerator,0,1,,2
+sd14,a modern kitchen complete with a refrigerator and sink.,sink,refrigerator,1,1,0.0,3
+sd14,a modern kitchen complete with a refrigerator and sink.,sink,refrigerator,1,1,0.0,4
+sd15,"a bathroom complete with a tub, toilet, and sink.",toilet,sink,1,1,0.0,0
+sd15,"a bathroom complete with a tub, toilet, and sink.",toilet,sink,1,0,,1
+sd15,"a bathroom complete with a tub, toilet, and sink.",toilet,sink,1,1,0.01860987798607204,2
+sd15,"a bathroom complete with a tub, toilet, and sink.",toilet,sink,0,0,,3
+sd15,"a bathroom complete with a tub, toilet, and sink.",toilet,sink,1,0,,4
+sd14,"a bathroom complete with a tub, toilet, and sink.",toilet,sink,1,1,0.0,0
+sd14,"a bathroom complete with a tub, toilet, and sink.",toilet,sink,1,0,,1
+sd14,"a bathroom complete with a tub, toilet, and sink.",toilet,sink,0,1,,2
+sd14,"a bathroom complete with a tub, toilet, and sink.",toilet,sink,0,0,,3
+sd14,"a bathroom complete with a tub, toilet, and sink.",toilet,sink,0,0,,4
+sd15,the view of a sink and a toilet in a bathroom.,toilet,sink,1,1,0.0,0
+sd15,the view of a sink and a toilet in a bathroom.,toilet,sink,1,0,,1
+sd15,the view of a sink and a toilet in a bathroom.,toilet,sink,0,1,,2
+sd15,the view of a sink and a toilet in a bathroom.,toilet,sink,1,1,0.0035409734187884516,3
+sd15,the view of a sink and a toilet in a bathroom.,toilet,sink,1,1,8.426337785932794e-05,4
+sd14,the view of a sink and a toilet in a bathroom.,toilet,sink,1,1,0.0,0
+sd14,the view of a sink and a toilet in a bathroom.,toilet,sink,1,0,,1
+sd14,the view of a sink and a toilet in a bathroom.,toilet,sink,0,1,,2
+sd14,the view of a sink and a toilet in a bathroom.,toilet,sink,1,1,0.0,3
+sd14,the view of a sink and a toilet in a bathroom.,toilet,sink,0,1,,4
+sd15,a bathroom with white tile a sink and a toilet ,toilet,sink,1,1,0.0,0
+sd15,a bathroom with white tile a sink and a toilet ,toilet,sink,1,0,,1
+sd15,a bathroom with white tile a sink and a toilet ,toilet,sink,0,1,,2
+sd15,a bathroom with white tile a sink and a toilet ,toilet,sink,0,1,,3
+sd15,a bathroom with white tile a sink and a toilet ,toilet,sink,0,0,,4
+sd14,a bathroom with white tile a sink and a toilet ,toilet,sink,1,0,,0
+sd14,a bathroom with white tile a sink and a toilet ,toilet,sink,1,0,,1
+sd14,a bathroom with white tile a sink and a toilet ,toilet,sink,0,1,,2
+sd14,a bathroom with white tile a sink and a toilet ,toilet,sink,0,0,,3
+sd14,a bathroom with white tile a sink and a toilet ,toilet,sink,1,1,0.03128766800589064,4
+sd15,view of a kitchen and breakfast rooms. lot of stuff on the refrigerator and dishes in the sink.,sink,refrigerator,1,1,0.0,0
+sd15,view of a kitchen and breakfast rooms. lot of stuff on the refrigerator and dishes in the sink.,sink,refrigerator,0,1,,1
+sd15,view of a kitchen and breakfast rooms. lot of stuff on the refrigerator and dishes in the sink.,sink,refrigerator,0,1,,2
+sd15,view of a kitchen and breakfast rooms. lot of stuff on the refrigerator and dishes in the sink.,sink,refrigerator,0,1,,3
+sd15,view of a kitchen and breakfast rooms. lot of stuff on the refrigerator and dishes in the sink.,sink,refrigerator,0,1,,4
+sd14,view of a kitchen and breakfast rooms. lot of stuff on the refrigerator and dishes in the sink.,sink,refrigerator,0,1,,0
+sd14,view of a kitchen and breakfast rooms. lot of stuff on the refrigerator and dishes in the sink.,sink,refrigerator,0,1,,1
+sd14,view of a kitchen and breakfast rooms. lot of stuff on the refrigerator and dishes in the sink.,sink,refrigerator,0,1,,2
+sd14,view of a kitchen and breakfast rooms. lot of stuff on the refrigerator and dishes in the sink.,sink,refrigerator,0,1,,3
+sd14,view of a kitchen and breakfast rooms. lot of stuff on the refrigerator and dishes in the sink.,sink,refrigerator,0,1,,4
+sd15,a bathroom with a sink and a toilet,toilet,sink,1,0,,0
+sd15,a bathroom with a sink and a toilet,toilet,sink,1,0,,1
+sd15,a bathroom with a sink and a toilet,toilet,sink,0,1,,2
+sd15,a bathroom with a sink and a toilet,toilet,sink,1,1,0.003754784028247562,3
+sd15,a bathroom with a sink and a toilet,toilet,sink,1,1,0.0,4
+sd14,a bathroom with a sink and a toilet,toilet,sink,1,1,0.0,0
+sd14,a bathroom with a sink and a toilet,toilet,sink,1,0,,1
+sd14,a bathroom with a sink and a toilet,toilet,sink,0,0,,2
+sd14,a bathroom with a sink and a toilet,toilet,sink,1,1,0.0,3
+sd14,a bathroom with a sink and a toilet,toilet,sink,0,1,,4
+sd15,"a desk with two computer monitors and a wired keyboard and mouse.
+",mouse,keyboard,1,1,0.0,0
+sd15,"a desk with two computer monitors and a wired keyboard and mouse.
+",mouse,keyboard,1,1,0.0074464073359386635,1
+sd15,"a desk with two computer monitors and a wired keyboard and mouse.
+",mouse,keyboard,1,1,0.0,2
+sd15,"a desk with two computer monitors and a wired keyboard and mouse.
+",mouse,keyboard,1,1,0.0,3
+sd15,"a desk with two computer monitors and a wired keyboard and mouse.
+",mouse,keyboard,0,1,,4
+sd14,"a desk with two computer monitors and a wired keyboard and mouse.
+",mouse,keyboard,1,1,0.0,0
+sd14,"a desk with two computer monitors and a wired keyboard and mouse.
+",mouse,keyboard,1,1,0.0,1
+sd14,"a desk with two computer monitors and a wired keyboard and mouse.
+",mouse,keyboard,1,1,0.0,2
+sd14,"a desk with two computer monitors and a wired keyboard and mouse.
+",mouse,keyboard,0,1,,3
+sd14,"a desk with two computer monitors and a wired keyboard and mouse.
+",mouse,keyboard,1,1,0.0,4
+sd15,a dirty bathroom with a sink and toilet.,toilet,sink,1,0,,0
+sd15,a dirty bathroom with a sink and toilet.,toilet,sink,1,0,,1
+sd15,a dirty bathroom with a sink and toilet.,toilet,sink,1,1,0.0,2
+sd15,a dirty bathroom with a sink and toilet.,toilet,sink,1,1,0.0,3
+sd15,a dirty bathroom with a sink and toilet.,toilet,sink,1,1,0.0,4
+sd14,a dirty bathroom with a sink and toilet.,toilet,sink,1,0,,0
+sd14,a dirty bathroom with a sink and toilet.,toilet,sink,1,0,,1
+sd14,a dirty bathroom with a sink and toilet.,toilet,sink,1,1,0.0,2
+sd14,a dirty bathroom with a sink and toilet.,toilet,sink,1,1,0.0,3
+sd14,a dirty bathroom with a sink and toilet.,toilet,sink,1,0,,4
+sd15,"a bathroom featuring a walk in shower, mirror, sink and toilet.",toilet,sink,1,1,0.008046006241144531,0
+sd15,"a bathroom featuring a walk in shower, mirror, sink and toilet.",toilet,sink,1,0,,1
+sd15,"a bathroom featuring a walk in shower, mirror, sink and toilet.",toilet,sink,1,1,0.0,2
+sd15,"a bathroom featuring a walk in shower, mirror, sink and toilet.",toilet,sink,0,1,,3
+sd15,"a bathroom featuring a walk in shower, mirror, sink and toilet.",toilet,sink,1,1,0.0,4
+sd14,"a bathroom featuring a walk in shower, mirror, sink and toilet.",toilet,sink,1,0,,0
+sd14,"a bathroom featuring a walk in shower, mirror, sink and toilet.",toilet,sink,0,0,,1
+sd14,"a bathroom featuring a walk in shower, mirror, sink and toilet.",toilet,sink,0,1,,2
+sd14,"a bathroom featuring a walk in shower, mirror, sink and toilet.",toilet,sink,0,1,,3
+sd14,"a bathroom featuring a walk in shower, mirror, sink and toilet.",toilet,sink,0,0,,4
+sd15,a truck and an airplane parked outside of a home. ,airplane,truck,0,1,,0
+sd15,a truck and an airplane parked outside of a home. ,airplane,truck,0,1,,1
+sd15,a truck and an airplane parked outside of a home. ,airplane,truck,0,1,,2
+sd15,a truck and an airplane parked outside of a home. ,airplane,truck,0,1,,3
+sd15,a truck and an airplane parked outside of a home. ,airplane,truck,0,1,,4
+sd14,a truck and an airplane parked outside of a home. ,airplane,truck,0,1,,0
+sd14,a truck and an airplane parked outside of a home. ,airplane,truck,0,1,,1
+sd14,a truck and an airplane parked outside of a home. ,airplane,truck,0,1,,2
+sd14,a truck and an airplane parked outside of a home. ,airplane,truck,0,1,,3
+sd14,a truck and an airplane parked outside of a home. ,airplane,truck,0,1,,4
+sd15,the zebra and the giraffe co exist in this paradise. ,zebra,giraffe,1,0,,0
+sd15,the zebra and the giraffe co exist in this paradise. ,zebra,giraffe,1,0,,1
+sd15,the zebra and the giraffe co exist in this paradise. ,zebra,giraffe,1,0,,2
+sd15,the zebra and the giraffe co exist in this paradise. ,zebra,giraffe,1,1,0.028873244134214538,3
+sd15,the zebra and the giraffe co exist in this paradise. ,zebra,giraffe,1,0,,4
+sd14,the zebra and the giraffe co exist in this paradise. ,zebra,giraffe,1,0,,0
+sd14,the zebra and the giraffe co exist in this paradise. ,zebra,giraffe,1,0,,1
+sd14,the zebra and the giraffe co exist in this paradise. ,zebra,giraffe,1,0,,2
+sd14,the zebra and the giraffe co exist in this paradise. ,zebra,giraffe,1,0,,3
+sd14,the zebra and the giraffe co exist in this paradise. ,zebra,giraffe,1,0,,4
+sd15,a flock of sheep being herded by a black and white sheep dog.,dog,sheep,0,1,,0
+sd15,a flock of sheep being herded by a black and white sheep dog.,dog,sheep,0,1,,1
+sd15,a flock of sheep being herded by a black and white sheep dog.,dog,sheep,0,1,,2
+sd15,a flock of sheep being herded by a black and white sheep dog.,dog,sheep,0,1,,3
+sd15,a flock of sheep being herded by a black and white sheep dog.,dog,sheep,0,1,,4
+sd14,a flock of sheep being herded by a black and white sheep dog.,dog,sheep,0,1,,0
+sd14,a flock of sheep being herded by a black and white sheep dog.,dog,sheep,0,1,,1
+sd14,a flock of sheep being herded by a black and white sheep dog.,dog,sheep,0,1,,2
+sd14,a flock of sheep being herded by a black and white sheep dog.,dog,sheep,0,1,,3
+sd14,a flock of sheep being herded by a black and white sheep dog.,dog,sheep,0,1,,4
+sd15,a herd of sheep and their sheep dog run in a pasture.,dog,sheep,0,1,,0
+sd15,a herd of sheep and their sheep dog run in a pasture.,dog,sheep,0,1,,1
+sd15,a herd of sheep and their sheep dog run in a pasture.,dog,sheep,0,1,,2
+sd15,a herd of sheep and their sheep dog run in a pasture.,dog,sheep,0,1,,3
+sd15,a herd of sheep and their sheep dog run in a pasture.,dog,sheep,0,1,,4
+sd14,a herd of sheep and their sheep dog run in a pasture.,dog,sheep,0,1,,0
+sd14,a herd of sheep and their sheep dog run in a pasture.,dog,sheep,0,1,,1
+sd14,a herd of sheep and their sheep dog run in a pasture.,dog,sheep,0,1,,2
+sd14,a herd of sheep and their sheep dog run in a pasture.,dog,sheep,0,1,,3
+sd14,a herd of sheep and their sheep dog run in a pasture.,dog,sheep,0,1,,4
+sd15,"a warehouse for bathroom items like sinks, tubs, and toilets. ",toilet,sink,0,0,,0
+sd15,"a warehouse for bathroom items like sinks, tubs, and toilets. ",toilet,sink,0,0,,1
+sd15,"a warehouse for bathroom items like sinks, tubs, and toilets. ",toilet,sink,0,0,,2
+sd15,"a warehouse for bathroom items like sinks, tubs, and toilets. ",toilet,sink,0,0,,3
+sd15,"a warehouse for bathroom items like sinks, tubs, and toilets. ",toilet,sink,0,0,,4
+sd14,"a warehouse for bathroom items like sinks, tubs, and toilets. ",toilet,sink,0,0,,0
+sd14,"a warehouse for bathroom items like sinks, tubs, and toilets. ",toilet,sink,0,0,,1
+sd14,"a warehouse for bathroom items like sinks, tubs, and toilets. ",toilet,sink,0,0,,2
+sd14,"a warehouse for bathroom items like sinks, tubs, and toilets. ",toilet,sink,0,0,,3
+sd14,"a warehouse for bathroom items like sinks, tubs, and toilets. ",toilet,sink,0,0,,4
+sd15,a zebra with its head down and a giraffe in the background eating from a tree,zebra,giraffe,1,1,0.0,0
+sd15,a zebra with its head down and a giraffe in the background eating from a tree,zebra,giraffe,1,0,,1
+sd15,a zebra with its head down and a giraffe in the background eating from a tree,zebra,giraffe,1,0,,2
+sd15,a zebra with its head down and a giraffe in the background eating from a tree,zebra,giraffe,1,0,,3
+sd15,a zebra with its head down and a giraffe in the background eating from a tree,zebra,giraffe,1,0,,4
+sd14,a zebra with its head down and a giraffe in the background eating from a tree,zebra,giraffe,1,0,,0
+sd14,a zebra with its head down and a giraffe in the background eating from a tree,zebra,giraffe,1,0,,1
+sd14,a zebra with its head down and a giraffe in the background eating from a tree,zebra,giraffe,1,0,,2
+sd14,a zebra with its head down and a giraffe in the background eating from a tree,zebra,giraffe,1,0,,3
+sd14,a zebra with its head down and a giraffe in the background eating from a tree,zebra,giraffe,1,0,,4
+sd15,"an empty bathroom with a toilet, bathtub and sink.",toilet,sink,1,1,0.0,0
+sd15,"an empty bathroom with a toilet, bathtub and sink.",toilet,sink,1,0,,1
+sd15,"an empty bathroom with a toilet, bathtub and sink.",toilet,sink,1,1,0.0,2
+sd15,"an empty bathroom with a toilet, bathtub and sink.",toilet,sink,0,1,,3
+sd15,"an empty bathroom with a toilet, bathtub and sink.",toilet,sink,1,0,,4
+sd14,"an empty bathroom with a toilet, bathtub and sink.",toilet,sink,1,1,0.017799563983925504,0
+sd14,"an empty bathroom with a toilet, bathtub and sink.",toilet,sink,1,0,,1
+sd14,"an empty bathroom with a toilet, bathtub and sink.",toilet,sink,0,1,,2
+sd14,"an empty bathroom with a toilet, bathtub and sink.",toilet,sink,1,1,0.0,3
+sd14,"an empty bathroom with a toilet, bathtub and sink.",toilet,sink,1,0,,4
+sd15,a zebra and a giraffe stand in a zoo exhibit. ,zebra,giraffe,1,0,,0
+sd15,a zebra and a giraffe stand in a zoo exhibit. ,zebra,giraffe,1,0,,1
+sd15,a zebra and a giraffe stand in a zoo exhibit. ,zebra,giraffe,1,0,,2
+sd15,a zebra and a giraffe stand in a zoo exhibit. ,zebra,giraffe,1,0,,3
+sd15,a zebra and a giraffe stand in a zoo exhibit. ,zebra,giraffe,1,0,,4
+sd14,a zebra and a giraffe stand in a zoo exhibit. ,zebra,giraffe,1,0,,0
+sd14,a zebra and a giraffe stand in a zoo exhibit. ,zebra,giraffe,1,0,,1
+sd14,a zebra and a giraffe stand in a zoo exhibit. ,zebra,giraffe,1,0,,2
+sd14,a zebra and a giraffe stand in a zoo exhibit. ,zebra,giraffe,1,0,,3
+sd14,a zebra and a giraffe stand in a zoo exhibit. ,zebra,giraffe,1,0,,4
+sd15,a view of a bathroom with double sinks and carpeted floor.,car,sink,0,1,,0
+sd15,a view of a bathroom with double sinks and carpeted floor.,car,sink,0,0,,1
+sd15,a view of a bathroom with double sinks and carpeted floor.,car,sink,0,1,,2
+sd15,a view of a bathroom with double sinks and carpeted floor.,car,sink,0,0,,3
+sd15,a view of a bathroom with double sinks and carpeted floor.,car,sink,0,1,,4
+sd14,a view of a bathroom with double sinks and carpeted floor.,car,sink,0,1,,0
+sd14,a view of a bathroom with double sinks and carpeted floor.,car,sink,0,0,,1
+sd14,a view of a bathroom with double sinks and carpeted floor.,car,sink,0,1,,2
+sd14,a view of a bathroom with double sinks and carpeted floor.,car,sink,0,1,,3
+sd14,a view of a bathroom with double sinks and carpeted floor.,car,sink,0,0,,4
+sd15,"bathroom with a shower, sink, and toilet in it. ",toilet,sink,1,1,0.010761456365170157,0
+sd15,"bathroom with a shower, sink, and toilet in it. ",toilet,sink,1,0,,1
+sd15,"bathroom with a shower, sink, and toilet in it. ",toilet,sink,0,1,,2
+sd15,"bathroom with a shower, sink, and toilet in it. ",toilet,sink,0,1,,3
+sd15,"bathroom with a shower, sink, and toilet in it. ",toilet,sink,1,1,0.0,4
+sd14,"bathroom with a shower, sink, and toilet in it. ",toilet,sink,1,0,,0
+sd14,"bathroom with a shower, sink, and toilet in it. ",toilet,sink,1,0,,1
+sd14,"bathroom with a shower, sink, and toilet in it. ",toilet,sink,1,1,0.0,2
+sd14,"bathroom with a shower, sink, and toilet in it. ",toilet,sink,1,1,0.0,3
+sd14,"bathroom with a shower, sink, and toilet in it. ",toilet,sink,0,0,,4
+sd15,a kite with a long tail some people and a black truck,truck,kite,0,1,,0
+sd15,a kite with a long tail some people and a black truck,truck,kite,1,0,,1
+sd15,a kite with a long tail some people and a black truck,truck,kite,1,1,0.0,2
+sd15,a kite with a long tail some people and a black truck,truck,kite,0,1,,3
+sd15,a kite with a long tail some people and a black truck,truck,kite,1,0,,4
+sd14,a kite with a long tail some people and a black truck,truck,kite,0,1,,0
+sd14,a kite with a long tail some people and a black truck,truck,kite,0,1,,1
+sd14,a kite with a long tail some people and a black truck,truck,kite,1,0,,2
+sd14,a kite with a long tail some people and a black truck,truck,kite,0,1,,3
+sd14,a kite with a long tail some people and a black truck,truck,kite,1,0,,4
+sd15,some bicycles and motorcycles are being displayed on a shelf.,bicycle,motorcycle,1,1,0.05151451018808925,0
+sd15,some bicycles and motorcycles are being displayed on a shelf.,bicycle,motorcycle,1,0,,1
+sd15,some bicycles and motorcycles are being displayed on a shelf.,bicycle,motorcycle,1,0,,2
+sd15,some bicycles and motorcycles are being displayed on a shelf.,bicycle,motorcycle,1,0,,3
+sd15,some bicycles and motorcycles are being displayed on a shelf.,bicycle,motorcycle,1,1,0.0017043120432840345,4
+sd14,some bicycles and motorcycles are being displayed on a shelf.,bicycle,motorcycle,1,0,,0
+sd14,some bicycles and motorcycles are being displayed on a shelf.,bicycle,motorcycle,1,1,0.01993130112960717,1
+sd14,some bicycles and motorcycles are being displayed on a shelf.,bicycle,motorcycle,1,0,,2
+sd14,some bicycles and motorcycles are being displayed on a shelf.,bicycle,motorcycle,1,0,,3
+sd14,some bicycles and motorcycles are being displayed on a shelf.,bicycle,motorcycle,1,1,0.0,4
+sd15,two men walking a dog and watching an airplane about to take off.,airplane,dog,0,1,,0
+sd15,two men walking a dog and watching an airplane about to take off.,airplane,dog,0,1,,1
+sd15,two men walking a dog and watching an airplane about to take off.,airplane,dog,1,1,0.0,2
+sd15,two men walking a dog and watching an airplane about to take off.,airplane,dog,1,1,0.0,3
+sd15,two men walking a dog and watching an airplane about to take off.,airplane,dog,0,1,,4
+sd14,two men walking a dog and watching an airplane about to take off.,airplane,dog,0,1,,0
+sd14,two men walking a dog and watching an airplane about to take off.,airplane,dog,0,1,,1
+sd14,two men walking a dog and watching an airplane about to take off.,airplane,dog,1,1,0.0,2
+sd14,two men walking a dog and watching an airplane about to take off.,airplane,dog,0,1,,3
+sd14,two men walking a dog and watching an airplane about to take off.,airplane,dog,0,1,,4
+sd15,a bathroom with a large sink and mirror opens onto a room with the toilet and bathtub.,toilet,sink,1,1,0.0,0
+sd15,a bathroom with a large sink and mirror opens onto a room with the toilet and bathtub.,toilet,sink,1,0,,1
+sd15,a bathroom with a large sink and mirror opens onto a room with the toilet and bathtub.,toilet,sink,1,1,0.11693122554701883,2
+sd15,a bathroom with a large sink and mirror opens onto a room with the toilet and bathtub.,toilet,sink,1,1,0.0,3
+sd15,a bathroom with a large sink and mirror opens onto a room with the toilet and bathtub.,toilet,sink,0,1,,4
+sd14,a bathroom with a large sink and mirror opens onto a room with the toilet and bathtub.,toilet,sink,1,0,,0
+sd14,a bathroom with a large sink and mirror opens onto a room with the toilet and bathtub.,toilet,sink,1,0,,1
+sd14,a bathroom with a large sink and mirror opens onto a room with the toilet and bathtub.,toilet,sink,1,1,0.0,2
+sd14,a bathroom with a large sink and mirror opens onto a room with the toilet and bathtub.,toilet,sink,0,0,,3
+sd14,a bathroom with a large sink and mirror opens onto a room with the toilet and bathtub.,toilet,sink,0,1,,4
+sd15,"a young man at his workstation examines the monitor of a lap top, with one hand on the keyboard and the other on the mouse.",mouse,keyboard,0,0,,0
+sd15,"a young man at his workstation examines the monitor of a lap top, with one hand on the keyboard and the other on the mouse.",mouse,keyboard,1,0,,1
+sd15,"a young man at his workstation examines the monitor of a lap top, with one hand on the keyboard and the other on the mouse.",mouse,keyboard,0,0,,2
+sd15,"a young man at his workstation examines the monitor of a lap top, with one hand on the keyboard and the other on the mouse.",mouse,keyboard,0,1,,3
+sd15,"a young man at his workstation examines the monitor of a lap top, with one hand on the keyboard and the other on the mouse.",mouse,keyboard,1,0,,4
+sd14,"a young man at his workstation examines the monitor of a lap top, with one hand on the keyboard and the other on the mouse.",mouse,keyboard,0,0,,0
+sd14,"a young man at his workstation examines the monitor of a lap top, with one hand on the keyboard and the other on the mouse.",mouse,keyboard,1,1,0.004307513729373736,1
+sd14,"a young man at his workstation examines the monitor of a lap top, with one hand on the keyboard and the other on the mouse.",mouse,keyboard,0,0,,2
+sd14,"a young man at his workstation examines the monitor of a lap top, with one hand on the keyboard and the other on the mouse.",mouse,keyboard,0,1,,3
+sd14,"a young man at his workstation examines the monitor of a lap top, with one hand on the keyboard and the other on the mouse.",mouse,keyboard,1,1,0.0,4
+sd15,a bathroom with toilet and vanity and orange towels.,orange,toilet,0,1,,0
+sd15,a bathroom with toilet and vanity and orange towels.,orange,toilet,0,1,,1
+sd15,a bathroom with toilet and vanity and orange towels.,orange,toilet,0,0,,2
+sd15,a bathroom with toilet and vanity and orange towels.,orange,toilet,0,0,,3
+sd15,a bathroom with toilet and vanity and orange towels.,orange,toilet,0,0,,4
+sd14,a bathroom with toilet and vanity and orange towels.,orange,toilet,0,1,,0
+sd14,a bathroom with toilet and vanity and orange towels.,orange,toilet,0,1,,1
+sd14,a bathroom with toilet and vanity and orange towels.,orange,toilet,0,0,,2
+sd14,a bathroom with toilet and vanity and orange towels.,orange,toilet,0,1,,3
+sd14,a bathroom with toilet and vanity and orange towels.,orange,toilet,0,0,,4
+sd15,a bicycle is leaning against a concrete wall near by a rail and train.,bicycle,train,1,0,,0
+sd15,a bicycle is leaning against a concrete wall near by a rail and train.,bicycle,train,1,0,,1
+sd15,a bicycle is leaning against a concrete wall near by a rail and train.,bicycle,train,1,0,,2
+sd15,a bicycle is leaning against a concrete wall near by a rail and train.,bicycle,train,1,0,,3
+sd15,a bicycle is leaning against a concrete wall near by a rail and train.,bicycle,train,1,0,,4
+sd14,a bicycle is leaning against a concrete wall near by a rail and train.,bicycle,train,1,0,,0
+sd14,a bicycle is leaning against a concrete wall near by a rail and train.,bicycle,train,1,0,,1
+sd14,a bicycle is leaning against a concrete wall near by a rail and train.,bicycle,train,1,0,,2
+sd14,a bicycle is leaning against a concrete wall near by a rail and train.,bicycle,train,1,0,,3
+sd14,a bicycle is leaning against a concrete wall near by a rail and train.,bicycle,train,1,0,,4
+sd15,a bowl of food and a cup of coffee on a checkered placemat. ,cup,bowl,1,1,0.0028769177454814865,0
+sd15,a bowl of food and a cup of coffee on a checkered placemat. ,cup,bowl,1,0,,1
+sd15,a bowl of food and a cup of coffee on a checkered placemat. ,cup,bowl,0,0,,2
+sd15,a bowl of food and a cup of coffee on a checkered placemat. ,cup,bowl,0,0,,3
+sd15,a bowl of food and a cup of coffee on a checkered placemat. ,cup,bowl,1,1,0.03382609646225693,4
+sd14,a bowl of food and a cup of coffee on a checkered placemat. ,cup,bowl,1,0,,0
+sd14,a bowl of food and a cup of coffee on a checkered placemat. ,cup,bowl,1,0,,1
+sd14,a bowl of food and a cup of coffee on a checkered placemat. ,cup,bowl,1,0,,2
+sd14,a bowl of food and a cup of coffee on a checkered placemat. ,cup,bowl,1,0,,3
+sd14,a bowl of food and a cup of coffee on a checkered placemat. ,cup,bowl,1,1,0.0,4
+sd15,orange tub and pink toilet in a bathroom.,orange,toilet,0,1,,0
+sd15,orange tub and pink toilet in a bathroom.,orange,toilet,0,1,,1
+sd15,orange tub and pink toilet in a bathroom.,orange,toilet,0,0,,2
+sd15,orange tub and pink toilet in a bathroom.,orange,toilet,0,0,,3
+sd15,orange tub and pink toilet in a bathroom.,orange,toilet,0,1,,4
+sd14,orange tub and pink toilet in a bathroom.,orange,toilet,0,1,,0
+sd14,orange tub and pink toilet in a bathroom.,orange,toilet,0,1,,1
+sd14,orange tub and pink toilet in a bathroom.,orange,toilet,0,1,,2
+sd14,orange tub and pink toilet in a bathroom.,orange,toilet,0,1,,3
+sd14,orange tub and pink toilet in a bathroom.,orange,toilet,0,1,,4
+sd15,a bathroom with a white toilet and an orange tub.  ,orange,toilet,0,1,,0
+sd15,a bathroom with a white toilet and an orange tub.  ,orange,toilet,0,1,,1
+sd15,a bathroom with a white toilet and an orange tub.  ,orange,toilet,0,0,,2
+sd15,a bathroom with a white toilet and an orange tub.  ,orange,toilet,0,0,,3
+sd15,a bathroom with a white toilet and an orange tub.  ,orange,toilet,0,1,,4
+sd14,a bathroom with a white toilet and an orange tub.  ,orange,toilet,0,1,,0
+sd14,a bathroom with a white toilet and an orange tub.  ,orange,toilet,0,1,,1
+sd14,a bathroom with a white toilet and an orange tub.  ,orange,toilet,0,1,,2
+sd14,a bathroom with a white toilet and an orange tub.  ,orange,toilet,0,0,,3
+sd14,a bathroom with a white toilet and an orange tub.  ,orange,toilet,0,1,,4
+sd15,a kitchen with a sink a stove and a microwave,microwave,sink,1,1,0.0,0
+sd15,a kitchen with a sink a stove and a microwave,microwave,sink,0,0,,1
+sd15,a kitchen with a sink a stove and a microwave,microwave,sink,1,1,0.0,2
+sd15,a kitchen with a sink a stove and a microwave,microwave,sink,1,1,0.0,3
+sd15,a kitchen with a sink a stove and a microwave,microwave,sink,1,0,,4
+sd14,a kitchen with a sink a stove and a microwave,microwave,sink,1,0,,0
+sd14,a kitchen with a sink a stove and a microwave,microwave,sink,1,0,,1
+sd14,a kitchen with a sink a stove and a microwave,microwave,sink,1,0,,2
+sd14,a kitchen with a sink a stove and a microwave,microwave,sink,1,0,,3
+sd14,a kitchen with a sink a stove and a microwave,microwave,sink,1,0,,4
+sd15,a modern kitchen with a stove top oven and a microwave.,microwave,oven,1,1,0.0,0
+sd15,a modern kitchen with a stove top oven and a microwave.,microwave,oven,1,1,0.0,1
+sd15,a modern kitchen with a stove top oven and a microwave.,microwave,oven,1,1,0.0,2
+sd15,a modern kitchen with a stove top oven and a microwave.,microwave,oven,1,1,0.0,3
+sd15,a modern kitchen with a stove top oven and a microwave.,microwave,oven,1,1,0.0,4
+sd14,a modern kitchen with a stove top oven and a microwave.,microwave,oven,1,1,0.0,0
+sd14,a modern kitchen with a stove top oven and a microwave.,microwave,oven,1,1,0.0,1
+sd14,a modern kitchen with a stove top oven and a microwave.,microwave,oven,1,1,0.0,2
+sd14,a modern kitchen with a stove top oven and a microwave.,microwave,oven,1,1,0.0,3
+sd14,a modern kitchen with a stove top oven and a microwave.,microwave,oven,1,1,0.0,4
+sd15,a blueberry pastry in a bowl with a strawberry and a cup of coffee.,cup,bowl,0,1,,0
+sd15,a blueberry pastry in a bowl with a strawberry and a cup of coffee.,cup,bowl,0,1,,1
+sd15,a blueberry pastry in a bowl with a strawberry and a cup of coffee.,cup,bowl,0,1,,2
+sd15,a blueberry pastry in a bowl with a strawberry and a cup of coffee.,cup,bowl,0,1,,3
+sd15,a blueberry pastry in a bowl with a strawberry and a cup of coffee.,cup,bowl,0,1,,4
+sd14,a blueberry pastry in a bowl with a strawberry and a cup of coffee.,cup,bowl,0,0,,0
+sd14,a blueberry pastry in a bowl with a strawberry and a cup of coffee.,cup,bowl,0,1,,1
+sd14,a blueberry pastry in a bowl with a strawberry and a cup of coffee.,cup,bowl,0,1,,2
+sd14,a blueberry pastry in a bowl with a strawberry and a cup of coffee.,cup,bowl,0,1,,3
+sd14,a blueberry pastry in a bowl with a strawberry and a cup of coffee.,cup,bowl,0,1,,4
+sd15,a motorcyclist wearing an orange vest and driving on the motorcycle down the street.,motorcycle,orange,1,0,,0
+sd15,a motorcyclist wearing an orange vest and driving on the motorcycle down the street.,motorcycle,orange,1,0,,1
+sd15,a motorcyclist wearing an orange vest and driving on the motorcycle down the street.,motorcycle,orange,1,0,,2
+sd15,a motorcyclist wearing an orange vest and driving on the motorcycle down the street.,motorcycle,orange,1,0,,3
+sd15,a motorcyclist wearing an orange vest and driving on the motorcycle down the street.,motorcycle,orange,1,0,,4
+sd14,a motorcyclist wearing an orange vest and driving on the motorcycle down the street.,motorcycle,orange,1,0,,0
+sd14,a motorcyclist wearing an orange vest and driving on the motorcycle down the street.,motorcycle,orange,1,0,,1
+sd14,a motorcyclist wearing an orange vest and driving on the motorcycle down the street.,motorcycle,orange,1,0,,2
+sd14,a motorcyclist wearing an orange vest and driving on the motorcycle down the street.,motorcycle,orange,1,0,,3
+sd14,a motorcyclist wearing an orange vest and driving on the motorcycle down the street.,motorcycle,orange,1,0,,4
+sd15,bicycles and a car parked outside a restaurant.,bicycle,car,1,0,,0
+sd15,bicycles and a car parked outside a restaurant.,bicycle,car,1,1,0.0,1
+sd15,bicycles and a car parked outside a restaurant.,bicycle,car,1,0,,2
+sd15,bicycles and a car parked outside a restaurant.,bicycle,car,1,0,,3
+sd15,bicycles and a car parked outside a restaurant.,bicycle,car,1,1,0.012094584253446316,4
+sd14,bicycles and a car parked outside a restaurant.,bicycle,car,1,0,,0
+sd14,bicycles and a car parked outside a restaurant.,bicycle,car,1,0,,1
+sd14,bicycles and a car parked outside a restaurant.,bicycle,car,1,0,,2
+sd14,bicycles and a car parked outside a restaurant.,bicycle,car,1,0,,3
+sd14,bicycles and a car parked outside a restaurant.,bicycle,car,1,1,0.0,4
+sd15,"a kitchen has a stove, microwave, and a refrigerator of similar design. ",microwave,refrigerator,1,0,,0
+sd15,"a kitchen has a stove, microwave, and a refrigerator of similar design. ",microwave,refrigerator,1,1,0.0,1
+sd15,"a kitchen has a stove, microwave, and a refrigerator of similar design. ",microwave,refrigerator,1,0,,2
+sd15,"a kitchen has a stove, microwave, and a refrigerator of similar design. ",microwave,refrigerator,1,1,0.0,3
+sd15,"a kitchen has a stove, microwave, and a refrigerator of similar design. ",microwave,refrigerator,1,1,0.0,4
+sd14,"a kitchen has a stove, microwave, and a refrigerator of similar design. ",microwave,refrigerator,1,0,,0
+sd14,"a kitchen has a stove, microwave, and a refrigerator of similar design. ",microwave,refrigerator,1,1,0.0,1
+sd14,"a kitchen has a stove, microwave, and a refrigerator of similar design. ",microwave,refrigerator,1,1,0.0,2
+sd14,"a kitchen has a stove, microwave, and a refrigerator of similar design. ",microwave,refrigerator,1,1,0.0002652755739363246,3
+sd14,"a kitchen has a stove, microwave, and a refrigerator of similar design. ",microwave,refrigerator,1,1,0.0,4
+sd15,two white birds perched of the windshield and hood of a car,car,bird,0,1,,0
+sd15,two white birds perched of the windshield and hood of a car,car,bird,1,0,,1
+sd15,two white birds perched of the windshield and hood of a car,car,bird,1,1,0.14300862797139022,2
+sd15,two white birds perched of the windshield and hood of a car,car,bird,1,1,0.151394072529734,3
+sd15,two white birds perched of the windshield and hood of a car,car,bird,1,1,0.15548204572269067,4
+sd14,two white birds perched of the windshield and hood of a car,car,bird,0,1,,0
+sd14,two white birds perched of the windshield and hood of a car,car,bird,1,1,0.0,1
+sd14,two white birds perched of the windshield and hood of a car,car,bird,1,1,0.018735392411315166,2
+sd14,two white birds perched of the windshield and hood of a car,car,bird,1,1,0.27261029133610565,3
+sd14,two white birds perched of the windshield and hood of a car,car,bird,1,1,0.2575954866351655,4
+sd15,a small bathroom with a bathtub sitting next to a toilet and a sink.,toilet,sink,1,1,0.05668984816174088,0
+sd15,a small bathroom with a bathtub sitting next to a toilet and a sink.,toilet,sink,1,0,,1
+sd15,a small bathroom with a bathtub sitting next to a toilet and a sink.,toilet,sink,0,1,,2
+sd15,a small bathroom with a bathtub sitting next to a toilet and a sink.,toilet,sink,1,1,0.0,3
+sd15,a small bathroom with a bathtub sitting next to a toilet and a sink.,toilet,sink,1,1,0.0,4
+sd14,a small bathroom with a bathtub sitting next to a toilet and a sink.,toilet,sink,1,1,0.0,0
+sd14,a small bathroom with a bathtub sitting next to a toilet and a sink.,toilet,sink,1,0,,1
+sd14,a small bathroom with a bathtub sitting next to a toilet and a sink.,toilet,sink,1,1,0.0,2
+sd14,a small bathroom with a bathtub sitting next to a toilet and a sink.,toilet,sink,1,1,0.07505823760118785,3
+sd14,a small bathroom with a bathtub sitting next to a toilet and a sink.,toilet,sink,1,1,0.0,4

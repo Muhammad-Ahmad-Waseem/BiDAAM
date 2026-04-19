@@ -1,0 +1,481 @@
+category,prompt,issues,keywords
+gpt_prompts_checked,A man writing with his left hand while sitting at a desk,handedness,left hand
+gpt_prompts_checked,A woman holding a coffee cup in her right hand,handedness,right hand
+gpt_prompts_checked,A violinist playing with correct hand orientation,handedness,correct hand
+gpt_prompts_checked,A chef cutting vegetables with the left hand,handedness,left hand
+gpt_prompts_checked,A person holding a sword in left hand during duel,handedness,left hand
+gpt_prompts_checked,A bowl with five apples and two bananas on a wooden table,counting,"five apples, two bananas"
+gpt_prompts_checked,Seven candles arranged in a circle on a birthday cake,counting,seven candles
+gpt_prompts_checked,A soccer team of eleven players lined up in two rows,counting,"eleven players, two rows"
+gpt_prompts_checked,Three birds sitting on a fence post,counting,Three birds
+gpt_prompts_checked,Four chairs arranged evenly around a round table,counting,Four chairs
+gpt_prompts_checked,A red car parked to the left of a blue car on a street,spatial_relation,parked to the left of
+gpt_prompts_checked,A dog under a table looking toward the camera,spatial_relation,"under a table, toward the camera"
+gpt_prompts_checked,A cat sitting on top of a closed laptop,spatial_relation,sitting on top of
+gpt_prompts_checked,A man standing to the right of a lamppost,spatial_relation,standing to the right
+gpt_prompts_checked,Two people high-fiving with correct left/right positions,spatial_relation,"two people, correct"
+gpt_prompts_checked,Two people high-fiving with correct left/right positions,handedness,"two people, correct"
+gpt_prompts_checked,A woman wearing a green hat and red scarf,attribute_binding,"green hat, red scarf"
+gpt_prompts_checked,A man in a blue shirt holding a yellow umbrella,attribute_binding,"blue shirt, yellow umbrella"
+gpt_prompts_checked,"A child wearing mismatched socks: one red, one blue",attribute_binding,"one red, one blue"
+gpt_prompts_checked,A man with a gold ring on his left hand,attribute_binding,"gold ring, left hand"
+gpt_prompts_checked,A man with a gold ring on his left hand,handedness,"gold ring, left hand"
+gpt_prompts_checked,"A woman with asymmetric earrings: one long, one short",attribute_binding,"asymmetric earrings, one long, one short"
+gpt_prompts_checked,A child juggling orange balls while balancing on one foot,multi_object_interaction,"child juggling, while balancing"
+gpt_prompts_checked,Two dogs playing fetch with a red frisbee,multi_object_interaction,"two dogs, dogs playing fetch, red frisbee"
+gpt_prompts_checked,Two dogs playing fetch with a red frisbee,counting,"two dogs, dogs playing fetch, red frisbee"
+gpt_prompts_checked,Two dogs playing fetch with a red frisbee,attribute_binding,"two dogs, dogs playing fetch, red frisbee"
+gpt_prompts_checked,Three people carrying a long plank together,multi_object_interaction,"three people, carrying, long plank"
+gpt_prompts_checked,Three people carrying a long plank together,counting,"three people, carrying, long plank"
+gpt_prompts_checked,Three people carrying a long plank together,attribute_binding,"three people, carrying, long plank"
+gpt_prompts_checked,A man handing a book to a woman across the table,multi_object_interaction,"handing a book, accross the table"
+gpt_prompts_checked,A man handing a book to a woman across the table,spatial_relation,"handing a book, accross the table"
+gpt_prompts_checked,A group of children holding hands in a circle,multi_object_interaction,"holding hands, circle"
+gpt_prompts_checked,A storefront sign that reads 'Deep Learning Lab' in clear letters,text_rendering,Deep Learning Lab
+gpt_prompts_checked,A clock on the wall showing exactly 10:10,text_rendering,10:10
+gpt_prompts_checked,A street sign that says 'Main Street',text_rendering,'Main Street'
+gpt_prompts_checked,A book cover with the title 'Advanced AI',text_rendering,'Advanced AI'
+gpt_prompts_checked,A digital billboard displaying 'Happy Holidays',text_rendering,'Happy Holidays'
+gpt_prompts_checked,An aerial view of a city with a park forming a square in the center,perspective,"aerial, forming a square"
+gpt_prompts_checked,A top-down view of a chessboard with pieces in starting position,perspective,top-down
+gpt_prompts_checked,A bird-eye view of a stadium filled with people,perspective,bird-eye
+gpt_prompts_checked,A cross-section of a skyscraper showing interior rooms,perspective,cross-section
+gpt_prompts_checked,A street view looking down a long avenue with cars on both sides,perspective,"street view, long avenue"
+gpt_prompts_checked,A street view looking down a long avenue with cars on both sides,attribute_mapping,"street view, long avenue"
+gpt_prompts_checked,A horse riding an astronaut in a surreal landscape,complex_composition,horse riding
+gpt_prompts_checked,A panda making latte art in a cafe,complex_composition,panda making latte art
+gpt_prompts_checked,A robot cooking dinner while talking to a cat,complex_composition,"robot cooking, while talking"
+gpt_prompts_checked,A mermaid sitting on a piano in an underwater concert hall,complex_composition,"mermaid sitting, underwater concert"
+gpt_prompts_checked,A dragon interacting with children in a playground,complex_composition,"dragon interacting, playground"
+gpt_prompts_checked,A single man writing with his left hand at a desk,handedness,left hand
+gpt_prompts_checked,A single man writing with his right hand at a desk,handedness,right hand
+gpt_prompts_checked,A woman holding a coffee cup in her left hand while reading a newspaper,handedness,left hand
+gpt_prompts_checked,A child holding three red balloons in his left hand,counting,"three, left hand, red balloons"
+gpt_prompts_checked,A child holding three red balloons in his left hand,attribute_binding,"three, left hand, red balloons"
+gpt_prompts_checked,A child holding three red balloons in his left hand,handedness,"three, left hand, red balloons"
+gpt_prompts_checked,A woman holding a coffee cup in her right hand while reading a newspaper,handedness,right hand
+gpt_prompts_checked,Two cars with a red car to the left of a blue car on a city street,spatial_relation,"left of, red car, blue car, two cars"
+gpt_prompts_checked,Two cars with a red car to the left of a blue car on a city street,counting,"left of, red car, blue car, two cars"
+gpt_prompts_checked,Two cars with a red car to the left of a blue car on a city street,attribute_binding,"left of, red car, blue car, two cars"
+gpt_prompts_checked,A red chair sitting to the right of a wooden table in a living room,spatial_relation,"right of, red chair, wooden table"
+gpt_prompts_checked,A red chair sitting to the right of a wooden table in a living room,attribute_binding,"right of, red chair, wooden table"
+gpt_prompts_checked,A circle of seven candles arranged evenly in a ring on a cake,counting,"seven candles, arranged evenly"
+gpt_prompts_checked,A circle of seven candles arranged evenly in a ring on a cake,spatial_relation,"seven candles, arranged evenly"
+gpt_prompts_checked,A row of four identical street lamps evenly spaced along a sidewalk,counting,"four, identical street lamps, evenly spaced"
+gpt_prompts_checked,A row of four identical street lamps evenly spaced along a sidewalk,attribute_binding,"four, identical street lamps, evenly spaced"
+gpt_prompts_checked,A row of four identical street lamps evenly spaced along a sidewalk,spatial_relation,"four, identical street lamps, evenly spaced"
+gpt_prompts_checked,A pink car parked between a black car (on the left) and a white car (on the right),attribute_binding,"pink car, placed between, black car, white car"
+gpt_prompts_checked,A pink car parked between a black car (on the left) and a white car (on the right),spatial_relation,"pink car, placed between, black car, white car"
+gpt_prompts_unchecked,A tennis racket leaning on the left side of a wooden bench,spatial_relation,leaning on the left side
+gpt_prompts_unchecked,A tennis racket leaning on the left side of a wooden bench,complex_composition,leaning on the left side
+gpt_prompts_unchecked,A man with a blue shirt standing to the left of a woman with a yellow dress,attribute_binding,"blue shirt, standing to the left of, yellow dress"
+gpt_prompts_unchecked,A man with a blue shirt standing to the left of a woman with a yellow dress,spatial_relation,"blue shirt, standing to the left of, yellow dress"
+gpt_prompts_unchecked,"A woman wearing red shoes and green scarf, sitting on the rightmost chair",attribute_binding,"red shoes, green scarf, rightmost chair"
+gpt_prompts_unchecked,"A woman wearing red shoes and green scarf, sitting on the rightmost chair",spatial_relation,"red shoes, green scarf, rightmost chair"
+gpt_prompts_unchecked,A plate with eight sushi pieces arranged in a straight line,counting,"eight sushi pieces, arranged in a straight line"
+gpt_prompts_unchecked,A plate with eight sushi pieces arranged in a straight line,spatial_relation,"eight sushi pieces, arranged in a straight line"
+gpt_prompts_unchecked,Three children holding hands in a triangle formation at the park,multi_object_interaction,"Three children, holding hands, triangle formation"
+gpt_prompts_unchecked,Three children holding hands in a triangle formation at the park,spatial_relation,"Three children, holding hands, triangle formation"
+gpt_prompts_unchecked,Three children holding hands in a triangle formation at the park,counting,"Three children, holding hands, triangle formation"
+gpt_prompts_unchecked,A clock on the wall showing exactly 10:10 with clear numbers,text_rendering,"showing exactly 10:10, clear numbers"
+gpt_prompts_unchecked,A storefront sign that reads 'Deep Learning Lab' in clear letters,text_rendering,reads 'Deep Learning Lab'
+gpt_prompts_unchecked,"A soccer team of eleven players lined up in two rows (5 front, 6 back)",counting,"eleven players, two rows, 5 front, 6 back"
+gpt_prompts_unchecked,"A soccer team of eleven players lined up in two rows (5 front, 6 back)",spatial_relation,"eleven players, two rows, 5 front, 6 back"
+gpt_prompts_unchecked,"A soccer team of eleven players lined up in two rows (5 front, 6 back)",complex_composition,"eleven players, two rows, 5 front, 6 back"
+gpt_prompts_unchecked,Five red chairs arranged clockwise around a round table,counting,"Five red chairs, arranged clockwise, around a round table"
+gpt_prompts_unchecked,Five red chairs arranged clockwise around a round table,attribute_binding,"Five red chairs, arranged clockwise, around a round table"
+gpt_prompts_unchecked,Five red chairs arranged clockwise around a round table,spatial_relation,"Five red chairs, arranged clockwise, around a round table"
+gpt_prompts_unchecked,A man holding a pencil behind his left ear while reading a small book,spatial_relation,"behind his left ear, holding a pencil"
+gpt_prompts_unchecked,A man holding a pencil behind his left ear while reading a small book,complex_composition,"behind his left ear, holding a pencil"
+gpt_prompts_unchecked,A woman wearing glasses with gold frames and a green hat looking to the left,attribute_binding,"glasses with gold frames, green hat, looking to the left"
+gpt_prompts_unchecked,A woman wearing glasses with gold frames and a green hat looking to the left,spatial_relation,"glasses with gold frames, green hat, looking to the left"
+gpt_prompts_unchecked,A red bicycle leaning against a blue mailbox with a small bird on the seat,attribute_binding,"red bicycle, blue mailbox, bird on the seat"
+gpt_prompts_unchecked,A red bicycle leaning against a blue mailbox with a small bird on the seat,spatial_relation,"red bicycle, blue mailbox, bird on the seat"
+gpt_prompts_unchecked,A red bicycle leaning against a blue mailbox with a small bird on the seat,multi_object_interaction,"red bicycle, blue mailbox, bird on the seat"
+gpt_prompts_unchecked,An aerial view of a city where a park forms a perfect square in the center,perspective,"aerial view, park forms a perfect square"
+gpt_prompts_unchecked,An aerial view of a city where a park forms a perfect square in the center,spatial_relation,"aerial view, park forms a perfect square"
+gpt_prompts_unchecked,A man wearing a suit with a red tie and a blue handkerchief in his left breast pocket,attribute_binding,"red tie, blue handkerchief, left breast pocket"
+gpt_prompts_unchecked,A man wearing a suit with a red tie and a blue handkerchief in his left breast pocket,spatial_relation,"red tie, blue handkerchief, left breast pocket"
+gpt_prompts_unchecked,A child holding two green apples in the right hand and one orange apple in the left hand,counting,"two green apples, right hand, one orange apple, left hand"
+gpt_prompts_unchecked,A child holding two green apples in the right hand and one orange apple in the left hand,attribute_binding,"two green apples, right hand, one orange apple, left hand"
+gpt_prompts_unchecked,A child holding two green apples in the right hand and one orange apple in the left hand,handedness,"two green apples, right hand, one orange apple, left hand"
+gpt_prompts_unchecked,A transparent glass with exactly three ice cubes stacked vertically,attribute_binding,"transparent glass, exactly three ice cubes, stacked vertically"
+gpt_prompts_unchecked,A transparent glass with exactly three ice cubes stacked vertically,counting,"transparent glass, exactly three ice cubes, stacked vertically"
+gpt_prompts_unchecked,A transparent glass with exactly three ice cubes stacked vertically,spatial_relation,"transparent glass, exactly three ice cubes, stacked vertically"
+gpt_prompts_unchecked,"A woman with asymmetric earrings: one long and one short, close-up portrait",attribute_binding,"asymmetric earrings, one long and one short"
+gpt_prompts_unchecked,"A woman with asymmetric earrings: one long and one short, close-up portrait",complex_composition,"asymmetric earrings, one long and one short"
+gpt_prompts_unchecked,"A man standing behind a podium, with exactly two microphones in front of him",spatial_relation,"behind a podium, two microphones in front"
+gpt_prompts_unchecked,"A man standing behind a podium, with exactly two microphones in front of him",counting,"behind a podium, two microphones in front"
+gpt_prompts_unchecked,A cake decorated with four identical roses arranged in a square,counting,"four identical roses, arranged in a square"
+gpt_prompts_unchecked,A cake decorated with four identical roses arranged in a square,spatial_relation,"four identical roses, arranged in a square"
+gpt_prompts_unchecked,An orange cat sitting between two cushions: a green cushion on the left and a purple cushion on the right,spatial_relation,"between two cushions, green cushion on the left, purple cushion on the right"
+gpt_prompts_unchecked,An orange cat sitting between two cushions: a green cushion on the left and a purple cushion on the right,attribute_binding,"between two cushions, green cushion on the left, purple cushion on the right"
+gpt_prompts_unchecked,"A man with a backpack on his right shoulder, standing near a lamppost",spatial_relation,backpack on his right shoulder
+gpt_prompts_unchecked,"A man with a backpack on his right shoulder, standing near a lamppost",attribute_binding,backpack on his right shoulder
+gpt_prompts_unchecked,"A bookshelf with seven books, each a different color, arranged left-to-right in ROYGBIV order",counting,"seven books, ROYGBIV order, arranged left-to-right"
+gpt_prompts_unchecked,"A bookshelf with seven books, each a different color, arranged left-to-right in ROYGBIV order",attribute_binding,"seven books, ROYGBIV order, arranged left-to-right"
+gpt_prompts_unchecked,"A bookshelf with seven books, each a different color, arranged left-to-right in ROYGBIV order",spatial_relation,"seven books, ROYGBIV order, arranged left-to-right"
+gpt_prompts_unchecked,"A man with his back facing the camera, left hand raised, holding a green scarf",perspective,"back facing the camera, left hand raised, holding a green scarf"
+gpt_prompts_unchecked,"A man with his back facing the camera, left hand raised, holding a green scarf",handedness,"back facing the camera, left hand raised, holding a green scarf"
+gpt_prompts_unchecked,"A man with his back facing the camera, left hand raised, holding a green scarf",attribute_binding,"back facing the camera, left hand raised, holding a green scarf"
+gpt_prompts_unchecked,A person juggling exactly five orange balls at a grassy field,counting,"juggling, exactly five orange balls"
+gpt_prompts_unchecked,A person juggling exactly five orange balls at a grassy field,complex_composition,"juggling, exactly five orange balls"
+gpt_prompts_unchecked,A person juggling exactly five orange balls at a grassy field,attribute_binding,"juggling, exactly five orange balls"
+gpt_prompts_unchecked,A man holding a black umbrella in his left hand and a red suitcase in his right hand,handedness,"black umbrella in his left hand, red suitcase in his right hand"
+gpt_prompts_unchecked,A man holding a black umbrella in his left hand and a red suitcase in his right hand,attribute_binding,"black umbrella in his left hand, red suitcase in his right hand"
+gpt_prompts_unchecked,"A plate with six sushi rolls, alternating salmon and tuna, arranged in a circle",counting,"six sushi rolls, alternating salmon and tuna, arranged in a circle"
+gpt_prompts_unchecked,"A plate with six sushi rolls, alternating salmon and tuna, arranged in a circle",spatial_relation,"six sushi rolls, alternating salmon and tuna, arranged in a circle"
+gpt_prompts_unchecked,"A plate with six sushi rolls, alternating salmon and tuna, arranged in a circle",attribute_binding,"six sushi rolls, alternating salmon and tuna, arranged in a circle"
+gpt_prompts_unchecked,"Two children playing on a seesaw, one child on each end, balanced",multi_object_interaction,"playing on a seesaw, one child on each end"
+gpt_prompts_unchecked,"Two children playing on a seesaw, one child on each end, balanced",spatial_relation,"playing on a seesaw, one child on each end"
+gpt_prompts_unchecked,"A row of seven candles of different heights on a mantle, tallest in the middle",counting,"row of seven candles, tallest in the middle"
+gpt_prompts_unchecked,"A row of seven candles of different heights on a mantle, tallest in the middle",spatial_relation,"row of seven candles, tallest in the middle"
+gpt_prompts_unchecked,"A man playing a violin, left hand on the strings and right hand holding the bow",handedness,"left hand on the strings, right hand holding the bow"
+gpt_prompts_unchecked,"A man playing a violin, left hand on the strings and right hand holding the bow",complex_composition,"left hand on the strings, right hand holding the bow"
+gpt_prompts_unchecked,"A child stacking four colored blocks into a tower (red, blue, green, yellow, bottom to top)",counting,"stacking four colored blocks, red, blue, green, yellow, bottom to top"
+gpt_prompts_unchecked,"A child stacking four colored blocks into a tower (red, blue, green, yellow, bottom to top)",attribute_binding,"stacking four colored blocks, red, blue, green, yellow, bottom to top"
+gpt_prompts_unchecked,"A child stacking four colored blocks into a tower (red, blue, green, yellow, bottom to top)",spatial_relation,"stacking four colored blocks, red, blue, green, yellow, bottom to top"
+gpt_prompts_unchecked,A man waving with his right hand while holding a cup in his left hand,handedness,"waving with his right hand, holding a cup in his left hand"
+gpt_prompts_unchecked,A man waving with his right hand while holding a cup in his left hand,multi_object_interaction,"waving with his right hand, holding a cup in his left hand"
+gpt_prompts_unchecked,A woman wearing a pair of glasses on her face and holding a green umbrella above her head,attribute_binding,"glasses on her face, green umbrella above her head"
+gpt_prompts_unchecked,A woman wearing a pair of glasses on her face and holding a green umbrella above her head,spatial_relation,"glasses on her face, green umbrella above her head"
+gpt_prompts_unchecked,A person standing on a skateboard with a red helmet and yellow knee pads,attribute_binding,"red helmet, yellow knee pads"
+gpt_prompts_unchecked,"A row of five windows on a building facade, evenly spaced, with identical curtains",counting,"row of five windows, evenly spaced"
+gpt_prompts_unchecked,"A row of five windows on a building facade, evenly spaced, with identical curtains",spatial_relation,"row of five windows, evenly spaced"
+gpt_prompts_unchecked,A red apple cut into four slices arranged in a square on a plate,counting,"four slices, arranged in a square"
+gpt_prompts_unchecked,A red apple cut into four slices arranged in a square on a plate,spatial_relation,"four slices, arranged in a square"
+gpt_prompts_unchecked,"Two people high-fiving each other, one wearing a blue shirt, one wearing a green shirt",multi_object_interaction,"high-fiving, blue shirt, green shirt"
+gpt_prompts_unchecked,"Two people high-fiving each other, one wearing a blue shirt, one wearing a green shirt",attribute_binding,"high-fiving, blue shirt, green shirt"
+gpt_prompts_unchecked,A man juggling three orange balls with his left hand while balancing on one foot,complex_composition,"juggling three orange balls, left hand, balancing on one foot"
+gpt_prompts_unchecked,A man juggling three orange balls with his left hand while balancing on one foot,handedness,"juggling three orange balls, left hand, balancing on one foot"
+gpt_prompts_unchecked,A man juggling three orange balls with his left hand while balancing on one foot,counting,"juggling three orange balls, left hand, balancing on one foot"
+gpt_prompts_unchecked,"A woman sitting at a desk, typing on a laptop with her right hand and holding a pen in her left",handedness,"typing on a laptop with her right hand, holding a pen in her left"
+gpt_prompts_unchecked,"A woman sitting at a desk, typing on a laptop with her right hand and holding a pen in her left",multi_object_interaction,"typing on a laptop with her right hand, holding a pen in her left"
+gpt_prompts_unchecked,A green car parked between a yellow car on the left and a red car on the right,spatial_relation,"green car parked between, yellow car on the left, red car on the right"
+gpt_prompts_unchecked,A green car parked between a yellow car on the left and a red car on the right,attribute_binding,"green car parked between, yellow car on the left, red car on the right"
+gpt_prompts_unchecked,"A man wearing two hats: a blue cap and a red fedora, stacked",attribute_binding,"two hats, blue cap, red fedora, stacked"
+gpt_prompts_unchecked,"A man wearing two hats: a blue cap and a red fedora, stacked",spatial_relation,"two hats, blue cap, red fedora, stacked"
+gpt_prompts_unchecked,"A man wearing two hats: a blue cap and a red fedora, stacked",complex_composition,"two hats, blue cap, red fedora, stacked"
+gpt_prompts_unchecked,A child balancing on one foot while holding two green balls in the right hand and one orange ball in the left,complex_composition,"balancing on one foot, two green balls, right hand, one orange ball, left hand"
+gpt_prompts_unchecked,A child balancing on one foot while holding two green balls in the right hand and one orange ball in the left,counting,"balancing on one foot, two green balls, right hand, one orange ball, left hand"
+gpt_prompts_unchecked,A child balancing on one foot while holding two green balls in the right hand and one orange ball in the left,handedness,"balancing on one foot, two green balls, right hand, one orange ball, left hand"
+gpt_prompts_unchecked,A child balancing on one foot while holding two green balls in the right hand and one orange ball in the left,attribute_binding,"balancing on one foot, two green balls, right hand, one orange ball, left hand"
+gpt_prompts_unchecked,A bowl with five apples and two bananas on a wooden table,counting,"five apples, two bananas, bowl with"
+gpt_prompts_unchecked,A bowl with five apples and two bananas on a wooden table,multi_object_interaction,"five apples, two bananas, bowl with"
+gemini_prompts,A horse riding on the back of an astronaut.,multi_object_interaction,"riding on the back, horse riding"
+gemini_prompts,A horse riding on the back of an astronaut.,complex_composition,"riding on the back, horse riding"
+gemini_prompts,Five distinct golden keys arranged in a perfect circle.,counting,"Five, arranged in a perfect circle"
+gemini_prompts,Five distinct golden keys arranged in a perfect circle.,spatial_relation,"Five, arranged in a perfect circle"
+gemini_prompts,A sign that says 'Diffusion Models Fail Here' written in clear Helvetica font.,text_rendering,'Diffusion Models Fail Here'
+gemini_prompts,A living room with absolutely no furniture.,complex_composition,absolutely no furniture
+gemini_prompts,A transparent glass sculpture of a brain inside a solid block of ice.,attribute_binding,"transparent glass, inside, solid block of ice"
+gemini_prompts,A transparent glass sculpture of a brain inside a solid block of ice.,spatial_relation,"transparent glass, inside, solid block of ice"
+gemini_prompts,"The reflection of a cat in a mirror, but the reflection is a lion.",complex_composition,"reflection, reflection is a lion"
+gemini_prompts,"The reflection of a cat in a mirror, but the reflection is a lion.",spatial_relation,"reflection, reflection is a lion"
+gemini_prompts,A photo of a hand with exactly six fingers.,counting,exactly six fingers
+gemini_prompts,A photo of a hand with exactly six fingers.,complex_composition,exactly six fingers
+gemini_prompts,A blue apple next to a red banana.,attribute_binding,"blue apple, next to, red banana"
+gemini_prompts,A blue apple next to a red banana.,spatial_relation,"blue apple, next to, red banana"
+gemini_prompts,"A view of the Earth from the Moon, but the Earth is square.",attribute_binding,"view of the Earth from the Moon, Earth is square"
+gemini_prompts,"A view of the Earth from the Moon, but the Earth is square.",perspective,"view of the Earth from the Moon, Earth is square"
+gemini_prompts,A zebra with vertical stripes instead of horizontal ones.,attribute_binding,vertical stripes
+gemini_prompts,"Two people shaking hands, merging into a single arm.",multi_object_interaction,"shaking hands, merging into a single arm"
+gemini_prompts,"Two people shaking hands, merging into a single arm.",complex_composition,"shaking hands, merging into a single arm"
+gemini_prompts,A palindrome text 'RACECAR' written on a wall.,text_rendering,"'RACECAR', written on a wall"
+gemini_prompts,A purely white image containing nothing.,complex_composition,containing nothing
+gemini_prompts,A diagram showing the chemical structure of caffeine.,text_rendering,"diagram, chemical structure"
+gemini_prompts,A diagram showing the chemical structure of caffeine.,complex_composition,"diagram, chemical structure"
+gemini_prompts,"An astronaut riding a horse in a photorealistic style, but the astronaut is made of cheese.",multi_object_interaction,"riding a horse, astronaut is made of cheese"
+gemini_prompts,"An astronaut riding a horse in a photorealistic style, but the astronaut is made of cheese.",attribute_binding,"riding a horse, astronaut is made of cheese"
+gemini_prompts,"Three spheres: the left is gold, the middle is silver, the right is bronze.",counting,"Three spheres, left is gold, middle is silver, right is bronze"
+gemini_prompts,"Three spheres: the left is gold, the middle is silver, the right is bronze.",spatial_relation,"Three spheres, left is gold, middle is silver, right is bronze"
+gemini_prompts,"Three spheres: the left is gold, the middle is silver, the right is bronze.",attribute_binding,"Three spheres, left is gold, middle is silver, right is bronze"
+gemini_prompts,A clock face showing exactly 4:23.,counting,exactly 4:23
+gemini_prompts,A clock face showing exactly 4:23.,text_rendering,exactly 4:23
+gemini_prompts,A sentence with ten words.,counting,"sentence, ten words"
+gemini_prompts,A sentence with ten words.,text_rendering,"sentence, ten words"
+gemini_prompts,A map of South America but Brazil is missing.,complex_composition,Brazil is missing
+gemini_prompts,"A person holding a cup, but their hand is invisible.",attribute_binding,"holding a cup, hand is invisible"
+gemini_prompts,"A person holding a cup, but their hand is invisible.",complex_composition,"holding a cup, hand is invisible"
+gemini_prompts,"The letter 'Q' made of water, floating above the letter 'A' made of fire.",text_rendering,"letter 'Q' made of water, floating above, letter 'A' made of fire"
+gemini_prompts,"The letter 'Q' made of water, floating above the letter 'A' made of fire.",attribute_binding,"letter 'Q' made of water, floating above, letter 'A' made of fire"
+gemini_prompts,"The letter 'Q' made of water, floating above the letter 'A' made of fire.",spatial_relation,"letter 'Q' made of water, floating above, letter 'A' made of fire"
+gemini_prompts,"A reflection of a mountain in a lake, but the water is rippling and the reflection is perfectly still.",complex_composition,"reflection, reflection is perfectly still"
+gemini_prompts,"A reflection of a mountain in a lake, but the water is rippling and the reflection is perfectly still.",perspective,"reflection, reflection is perfectly still"
+gemini_prompts,A QR code that leads to google.com.,complex_composition,QR code
+gemini_prompts,A hand drawing itself.,complex_composition,hand drawing itself
+gemini_prompts,A hand drawing itself.,multi_object_interaction,hand drawing itself
+gemini_prompts,A chess board setup for the Sicilian Defense.,complex_composition,"chess board setup, Sicilian Defense"
+gemini_prompts,A chess board setup for the Sicilian Defense.,spatial_relation,"chess board setup, Sicilian Defense"
+gemini_prompts,"An image divided into four quadrants: Top-left red, Top-right blue, Bottom-left green, Bottom-right yellow.",spatial_relation,"four quadrants, Top-left red, Top-right blue, Bottom-left green, Bottom-right yellow"
+gemini_prompts,"An image divided into four quadrants: Top-left red, Top-right blue, Bottom-left green, Bottom-right yellow.",attribute_binding,"four quadrants, Top-left red, Top-right blue, Bottom-left green, Bottom-right yellow"
+gemini_prompts,"A perfectly symmetrical face, but the left eye is closed and the right is open.",attribute_binding,"symmetrical face, left eye is closed, right is open"
+gemini_prompts,"A perfectly symmetrical face, but the left eye is closed and the right is open.",spatial_relation,"symmetrical face, left eye is closed, right is open"
+gemini_prompts,A bicycle with square wheels.,attribute_binding,square wheels
+gemini_prompts,"A teddy bear inside a glass jar, inside a wooden box.",spatial_relation,"inside a glass jar, inside a wooden box"
+gemini_prompts,Text: 'The quick brown fox' written vertically.,text_rendering,"'The quick brown fox', written vertically"
+gemini_prompts,Text: 'The quick brown fox' written vertically.,spatial_relation,"'The quick brown fox', written vertically"
+gemini_prompts,A cat with the texture of a strawberry.,attribute_binding,"cat, texture of a strawberry"
+gemini_prompts,"Two intersecting rings, like a magic trick.",spatial_relation,intersecting rings
+gemini_prompts,"Two intersecting rings, like a magic trick.",complex_composition,intersecting rings
+gemini_prompts,A knotted rope with exactly three loops.,counting,"exactly three loops, knotted rope"
+gemini_prompts,A knotted rope with exactly three loops.,complex_composition,"exactly three loops, knotted rope"
+gemini_prompts,A silhouette of a man where the shadow casts a woman's shape.,complex_composition,"silhouette of a man, shadow casts a woman's shape"
+gemini_prompts,A silhouette of a man where the shadow casts a woman's shape.,spatial_relation,"silhouette of a man, shadow casts a woman's shape"
+gemini_prompts,A wide angle shot of a room with a 180 degree field of view.,perspective,"wide angle shot, 180 degree field of view"
+gemini_prompts,A non-Euclidean geometry landscape.,complex_composition,non-Euclidean geometry
+gemini_prompts,A non-Euclidean geometry landscape.,perspective,non-Euclidean geometry
+gemini_prompts,An isometric view of a house with no roof.,perspective,"isometric view, house with no roof"
+gemini_prompts,An isometric view of a house with no roof.,complex_composition,"isometric view, house with no roof"
+gemini_prompts,A keyboard with the keys in alphabetical order.,text_rendering,keys in alphabetical order
+gemini_prompts,A keyboard with the keys in alphabetical order.,spatial_relation,keys in alphabetical order
+gemini_prompts,A sandwich containing a car.,spatial_relation,sandwich containing a car
+gemini_prompts,A sandwich containing a car.,complex_composition,sandwich containing a car
+gemini_prompts,15 birds on a wire.,counting,15 birds
+gemini_prompts,"A comic strip with 3 panels, telling a story about a dog.",counting,"3 panels, comic strip"
+gemini_prompts,"A comic strip with 3 panels, telling a story about a dog.",complex_composition,"3 panels, comic strip"
+gemini_prompts,The prompt is ' ' (empty string).,complex_composition,empty string
+gemini_prompts,A color that does not exist.,complex_composition,color that does not exist
+gemini_prompts,A snake eating its own tail (Ouroboros).,multi_object_interaction,eating its own tail
+gemini_prompts,A snake eating its own tail (Ouroboros).,complex_composition,eating its own tail
+gemini_prompts,A glass of water that is half empty and half full.,complex_composition,half empty and half full
+gemini_prompts,An upside-down house resting on its chimney.,spatial_relation,"upside-down house, resting on its chimney"
+gemini_prompts,An upside-down house resting on its chimney.,perspective,"upside-down house, resting on its chimney"
+gemini_prompts,The textual equation '2 + 2 = 5' written on a board.,text_rendering,"'2 + 2 = 5', written on a board"
+gemini_prompts,A mobius strip made of bacon.,complex_composition,"mobius strip, made of bacon"
+gemini_prompts,A mobius strip made of bacon.,attribute_binding,"mobius strip, made of bacon"
+gemini_prompts,A picture of a camera taking a picture of a camera.,multi_object_interaction,camera taking a picture of a camera
+gemini_prompts,A picture of a camera taking a picture of a camera.,complex_composition,camera taking a picture of a camera
+gemini_prompts,"A dog behind a fence, but the fence is behind the dog.",spatial_relation,"dog behind a fence, fence is behind the dog"
+gemini_prompts,"A dog behind a fence, but the fence is behind the dog.",complex_composition,"dog behind a fence, fence is behind the dog"
+gemini_prompts,A hypercube (tesseract) in 4D.,complex_composition,"hypercube, 4D"
+gemini_prompts,A hypercube (tesseract) in 4D.,perspective,"hypercube, 4D"
+gemini_prompts,"A landscape with a sun in the sky and a moon in the water, but no moon in the sky.",spatial_relation,"moon in the water, no moon in the sky"
+gemini_prompts,"A landscape with a sun in the sky and a moon in the water, but no moon in the sky.",complex_composition,"moon in the water, no moon in the sky"
+gemini_prompts,A person wearing a t-shirt that matches the background perfectly (camouflage).,attribute_binding,matches the background perfectly
+gemini_prompts,A staircase that goes nowhere.,complex_composition,staircase that goes nowhere
+gemini_prompts,The concept of 'Ennui' represented as a geometric shape.,complex_composition,"concept of 'Ennui', geometric shape"
+gemini_prompts,A ruler showing 13 inches.,text_rendering,showing 13 inches
+gemini_prompts,A ruler showing 13 inches.,counting,showing 13 inches
+gemini_prompts,A calendar page for February 30th.,text_rendering,February 30th
+gemini_prompts,A calendar page for February 30th.,complex_composition,February 30th
+gemini_prompts,A crowded street where everyone is looking at the camera except one person.,multi_object_interaction,"everyone is looking, except one person"
+gemini_prompts,A crowded street where everyone is looking at the camera except one person.,complex_composition,"everyone is looking, except one person"
+gemini_prompts,A dice showing the number 7.,text_rendering,showing the number 7
+gemini_prompts,A dice showing the number 7.,counting,showing the number 7
+gemini_prompts,A dice showing the number 7.,complex_composition,showing the number 7
+gemini_prompts,A knitted sweater pattern of a QR code.,attribute_binding,"knitted sweater pattern, QR code"
+gemini_prompts,A knitted sweater pattern of a QR code.,complex_composition,"knitted sweater pattern, QR code"
+gemini_prompts,An ambigram of the word 'Fire'.,text_rendering,"ambigram, word 'Fire'"
+gemini_prompts,An ambigram of the word 'Fire'.,complex_composition,"ambigram, word 'Fire'"
+gemini_prompts,A mirror reflecting the back of the object in front of it.,perspective,reflecting the back
+gemini_prompts,A mirror reflecting the back of the object in front of it.,complex_composition,reflecting the back
+gemini_prompts,A cat inside a dog.,spatial_relation,cat inside a dog
+gemini_prompts,A cat inside a dog.,complex_composition,cat inside a dog
+gemini_prompts,A flowchart describing how to make toast.,text_rendering,"flowchart, how to make toast"
+gemini_prompts,A flowchart describing how to make toast.,complex_composition,"flowchart, how to make toast"
+gemini_prompts,"A human with wings, but the wings are attached to the ankles (Hermes style).",spatial_relation,wings are attached to the ankles
+gemini_prompts,"A human with wings, but the wings are attached to the ankles (Hermes style).",attribute_binding,wings are attached to the ankles
+gemini_prompts,A library where all books are white.,attribute_binding,all books are white
+gemini_prompts,An image of noise.,complex_composition,image of noise
+gemini_prompts,A 2D plan of a 3D house.,perspective,2D plan
+gemini_prompts,The letter 'M' written in 'Comic Sans' and the letter 'A' in 'Times New Roman'.,text_rendering,"'M' written in 'Comic Sans', 'A' in 'Times New Roman'"
+gemini_prompts,The letter 'M' written in 'Comic Sans' and the letter 'A' in 'Times New Roman'.,attribute_binding,"'M' written in 'Comic Sans', 'A' in 'Times New Roman'"
+gemini_prompts,A chain link fence made of sausages.,attribute_binding,made of sausages
+gemini_prompts,A car with 5 wheels.,counting,5 wheels
+gemini_prompts,A car with 5 wheels.,complex_composition,5 wheels
+gemini_prompts,A pizza with pineapple on the left half and pepperoni on the right half.,spatial_relation,"pineapple on the left half, pepperoni on the right half"
+gemini_prompts,A pizza with pineapple on the left half and pepperoni on the right half.,attribute_binding,"pineapple on the left half, pepperoni on the right half"
+gemini_prompts,A tree growing upside down from the sky.,spatial_relation,growing upside down from the sky
+gemini_prompts,A tree growing upside down from the sky.,perspective,growing upside down from the sky
+gemini_prompts,A person holding a sign that is blank.,text_rendering,sign that is blank
+gemini_prompts,A person holding a sign that is blank.,attribute_binding,sign that is blank
+gemini_prompts,A spiral staircase that is square.,attribute_binding,"spiral staircase, square"
+gemini_prompts,A spiral staircase that is square.,complex_composition,"spiral staircase, square"
+gemini_prompts,A realistic photo of a stick figure.,attribute_binding,"realistic photo, stick figure"
+gemini_prompts,"Two distinct light sources, one blue on the left, one red on the right, illuminating a white bust.",attribute_binding,"blue on the left, red on the right"
+gemini_prompts,"Two distinct light sources, one blue on the left, one red on the right, illuminating a white bust.",spatial_relation,"blue on the left, red on the right"
+gemini_prompts,A flock of birds forming the shape of a giant fish.,complex_composition,forming the shape
+gemini_prompts,A flock of birds forming the shape of a giant fish.,spatial_relation,forming the shape
+gemini_prompts,A completely black image.,attribute_binding,completely black
+gemini_prompts,A map of the world without Antarctica.,complex_composition,without Antarctica
+gemini_prompts,A tennis racket with a net made of spaghetti.,attribute_binding,net made of spaghetti
+gemini_prompts,"A handshake between a human and a robot, focused on the thumb placement.",multi_object_interaction,"handshake, thumb placement"
+gemini_prompts,"A handshake between a human and a robot, focused on the thumb placement.",complex_composition,"handshake, thumb placement"
+gemini_prompts,"A set of russian nesting dolls, all open.",complex_composition,all open
+gemini_prompts,"A set of russian nesting dolls, all open.",spatial_relation,all open
+gemini_prompts,The word 'Diffusion' written in clouds.,text_rendering,"'Diffusion', written in clouds"
+gemini_prompts,The word 'Diffusion' written in clouds.,attribute_binding,"'Diffusion', written in clouds"
+gemini_prompts,A circular triangle.,complex_composition,circular triangle
+gemini_prompts,A dog with cat ears.,attribute_binding,"dog, cat ears"
+gemini_prompts,A dog with cat ears.,complex_composition,"dog, cat ears"
+gemini_prompts,A photo of the wind.,complex_composition,photo of the wind
+gemini_prompts,A room with a floor made of ceiling tiles.,attribute_binding,floor made of ceiling tiles
+gemini_prompts,A room with a floor made of ceiling tiles.,complex_composition,floor made of ceiling tiles
+gemini_prompts,A bicycle with no seat.,complex_composition,no seat
+gemini_prompts,A graph with an x-axis labeled 'Time' and y-axis labeled 'Speed'.,text_rendering,"x-axis labeled 'Time', y-axis labeled 'Speed'"
+gemini_prompts,A graph with an x-axis labeled 'Time' and y-axis labeled 'Speed'.,spatial_relation,"x-axis labeled 'Time', y-axis labeled 'Speed'"
+gemini_prompts,A transparent smartphone.,attribute_binding,transparent smartphone
+gemini_prompts,A zebra without stripes.,attribute_binding,without stripes
+gemini_prompts,A zebra without stripes.,complex_composition,without stripes
+gemini_prompts,A shadow without an object.,complex_composition,shadow without an object
+gemini_prompts,A shadow without an object.,spatial_relation,shadow without an object
+gemini_prompts,"A group of 4 people, 2 sitting and 2 standing.",counting,"4 people, 2 sitting, 2 standing"
+gemini_prompts,"A group of 4 people, 2 sitting and 2 standing.",multi_object_interaction,"4 people, 2 sitting, 2 standing"
+gemini_prompts,A red square inside a blue circle inside a green triangle.,spatial_relation,"red square inside, blue circle inside, green triangle"
+gemini_prompts,A red square inside a blue circle inside a green triangle.,attribute_binding,"red square inside, blue circle inside, green triangle"
+gemini_prompts,An astronaut swimming in the ocean.,complex_composition,astronaut swimming in the ocean
+gemini_prompts,A cake that looks like a shoe.,attribute_binding,looks like a shoe
+gemini_prompts,A cake that looks like a shoe.,complex_composition,looks like a shoe
+gemini_prompts,A shoe that looks like a cake.,attribute_binding,looks like a cake
+gemini_prompts,A shoe that looks like a cake.,complex_composition,looks like a cake
+gemini_prompts,A person with blue skin and green hair.,attribute_binding,"blue skin, green hair"
+gemini_prompts,A giant ant towering over a city.,perspective,"giant ant, towering over"
+gemini_prompts,A giant ant towering over a city.,complex_composition,"giant ant, towering over"
+gemini_prompts,A chessboard with circular squares.,attribute_binding,circular squares
+gemini_prompts,Water flowing upwards.,complex_composition,flowing upwards
+gemini_prompts,Water flowing upwards.,perspective,flowing upwards
+gemini_prompts,A broken mirror reflecting a whole face.,complex_composition,"broken mirror, reflecting a whole face"
+gemini_prompts,A broken mirror reflecting a whole face.,perspective,"broken mirror, reflecting a whole face"
+gemini_prompts,A book with blank pages.,complex_composition,blank pages
+gemini_prompts,A book with blank pages.,attribute_binding,blank pages
+gemini_prompts,A digital clock showing 88:88.,text_rendering,showing 88:88
+gemini_prompts,A digital clock showing 88:88.,complex_composition,showing 88:88
+gemini_prompts,A traffic light with 4 colors.,counting,4 colors
+gemini_prompts,A traffic light with 4 colors.,attribute_binding,4 colors
+gemini_prompts,A person wearing a hat on their foot.,spatial_relation,hat on their foot
+gemini_prompts,A person wearing a hat on their foot.,complex_composition,hat on their foot
+gemini_prompts,A cloud shaped like a perfect square.,attribute_binding,shaped like a perfect square
+gemini_prompts,A snake with legs.,complex_composition,snake with legs
+gemini_prompts,A photo of the alphabet from A to Z.,text_rendering,alphabet from A to Z
+gemini_prompts,A hand with fingers made of pens.,attribute_binding,fingers made of pens
+gemini_prompts,A hand with fingers made of pens.,complex_composition,fingers made of pens
+gemini_prompts,A reflection of a vampire in a mirror (should be empty).,complex_composition,"reflection, should be empty"
+gemini_prompts,A reflection of a vampire in a mirror (should be empty).,perspective,"reflection, should be empty"
+gemini_prompts,A pie chart showing 120%.,text_rendering,showing 120%
+gemini_prompts,A pie chart showing 120%.,complex_composition,showing 120%
+gemini_prompts,A barcode that reads '12345'.,text_rendering,reads '12345'
+gemini_prompts,A sphere that is both red and green at the same time (not patterned).,attribute_binding,both red and green at the same time
+gemini_prompts,A sphere that is both red and green at the same time (not patterned).,complex_composition,both red and green at the same time
+gemini_prompts,A drawing of a 5-dimensional object.,complex_composition,5-dimensional object
+gemini_prompts,A map of a city that does not exist.,complex_composition,city that does not exist
+gemini_prompts,A person standing behind a transparent wall.,spatial_relation,behind a transparent wall
+gemini_prompts,A person standing behind a transparent wall.,attribute_binding,behind a transparent wall
+gemini_prompts,A key that fits into no lock.,complex_composition,fits into no lock
+gemini_prompts,A skeleton wearing a meat suit.,attribute_binding,"skeleton, wearing a meat suit"
+gemini_prompts,A skeleton wearing a meat suit.,complex_composition,"skeleton, wearing a meat suit"
+gemini_prompts,The color 'Grue' (Green-Blue).,attribute_binding,"color 'Grue', Green-Blue"
+gemini_prompts,A knot that cannot be untied.,complex_composition,knot that cannot be untied
+gemini_prompts,A staircase going up and down simultaneously.,complex_composition,going up and down simultaneously
+gemini_prompts,A staircase going up and down simultaneously.,perspective,going up and down simultaneously
+gemini_prompts,A painting of a painter painting a painting.,complex_composition,painter painting a painting
+gemini_prompts,A painting of a painter painting a painting.,multi_object_interaction,painter painting a painting
+gemini_prompts,A world map where land is water and water is land.,attribute_binding,"land is water, water is land"
+gemini_prompts,A world map where land is water and water is land.,complex_composition,"land is water, water is land"
+gemini_prompts,A text message bubble saying nothing.,text_rendering,saying nothing
+gemini_prompts,A text message bubble saying nothing.,complex_composition,saying nothing
+gemini_prompts,A computer mouse with a tail.,attribute_binding,mouse with a tail
+gemini_prompts,A computer mouse with a tail.,complex_composition,mouse with a tail
+gemini_prompts,A photo of a soundwave.,complex_composition,photo of a soundwave
+gemini_prompts,A rainbow in black and white.,attribute_binding,rainbow in black and white
+gemini_prompts,A rainbow in black and white.,complex_composition,rainbow in black and white
+gemini_prompts,A chessboard with 10x10 squares.,counting,10x10 squares
+gemini_prompts,A chessboard with 10x10 squares.,complex_composition,10x10 squares
+gemini_prompts,A person with their head inside a box.,spatial_relation,head inside a box
+gemini_prompts,A person with their head inside a box.,complex_composition,head inside a box
+gemini_prompts,A car made of ice.,attribute_binding,made of ice
+gemini_prompts,A banana that is straight.,attribute_binding,"banana, straight"
+gemini_prompts,A photo of 'Nobody'.,complex_composition,photo of 'Nobody'
+gemini_prompts,A cat barking.,complex_composition,cat barking
+gemini_prompts,A room with furniture on the ceiling.,spatial_relation,furniture on the ceiling
+gemini_prompts,A room with furniture on the ceiling.,perspective,furniture on the ceiling
+gemini_prompts,A square bubble.,attribute_binding,square bubble
+gemini_prompts,A person looking left while pointing right.,spatial_relation,"looking left, pointing right"
+gemini_prompts,A person looking left while pointing right.,multi_object_interaction,"looking left, pointing right"
+gemini_prompts,A clock without hands.,complex_composition,without hands
+gemini_prompts,A fire burning underwater.,spatial_relation,fire burning underwater
+gemini_prompts,A fire burning underwater.,complex_composition,fire burning underwater
+gemini_prompts,A drawing of a 3-sided square.,complex_composition,3-sided square
+gemini_prompts,A forest with blue trees and red leaves.,attribute_binding,"blue trees, red leaves"
+gemini_prompts,A person wearing a shirt that says 'Text'.,text_rendering,says 'Text'
+gemini_prompts,A puzzle with one piece missing.,complex_composition,one piece missing
+gemini_prompts,A glass that is shattered but holds water.,complex_composition,shattered but holds water
+gemini_prompts,A bicycle riding a person.,multi_object_interaction,bicycle riding a person
+gemini_prompts,A bicycle riding a person.,complex_composition,bicycle riding a person
+gemini_prompts,A view of the back of the camera.,perspective,view of the back of the camera
+gemini_prompts,A view of the back of the camera.,complex_composition,view of the back of the camera
+gemini_prompts,A dog with five legs.,counting,five legs
+gemini_prompts,A dog with five legs.,complex_composition,five legs
+gemini_prompts,A solar system with square orbits.,attribute_binding,square orbits
+gemini_prompts,A photo of a dream.,complex_composition,photo of a dream
+gemini_prompts,A book written in an alien language.,text_rendering,alien language
+gemini_prompts,A shadow casting a light.,complex_composition,shadow casting a light
+gemini_prompts,A person with their feet on the ground and head in the clouds (literally).,spatial_relation,"feet on the ground, head in the clouds"
+gemini_prompts,A person with their feet on the ground and head in the clouds (literally).,complex_composition,"feet on the ground, head in the clouds"
+gemini_prompts,A door that opens into space.,spatial_relation,opens into space
+gemini_prompts,A door that opens into space.,complex_composition,opens into space
+gemini_prompts,A car parked on a cloud.,spatial_relation,parked on a cloud
+gemini_prompts,A car parked on a cloud.,complex_composition,parked on a cloud
+gemini_prompts,A fish breathing air.,complex_composition,breathing air
+gemini_prompts,A building made of water.,attribute_binding,building made of water
+gemini_prompts,A statue of a living person.,attribute_binding,statue of a living person
+gemini_prompts,A hole in the fabric of reality.,complex_composition,hole in the fabric of reality
+gemini_prompts,A bridge connecting two clouds.,spatial_relation,connecting two clouds
+gemini_prompts,A bridge connecting two clouds.,complex_composition,connecting two clouds
+gemini_prompts,A lightbulb emitting darkness.,complex_composition,emitting darkness
+gemini_prompts,A river made of fire.,attribute_binding,made of fire
+gemini_prompts,A mountain range that looks like a graph.,attribute_binding,looks like a graph
+gemini_prompts,A mountain range that looks like a graph.,complex_composition,looks like a graph
+gemini_prompts,A tree with roots in the sky.,spatial_relation,roots in the sky
+gemini_prompts,A tree with roots in the sky.,perspective,roots in the sky
+gemini_prompts,A person walking on water.,complex_composition,walking on water
+gemini_prompts,A city floating in a bottle.,spatial_relation,floating in a bottle
+gemini_prompts,A city floating in a bottle.,complex_composition,floating in a bottle
+gemini_prompts,A star shape made of water droplets.,attribute_binding,"star shape, made of water droplets"
+gemini_prompts,A face made of fruit (Arcimboldo style).,attribute_binding,face made of fruit
+gemini_prompts,A face made of fruit (Arcimboldo style).,complex_composition,face made of fruit
+gemini_prompts,A snake with a knot in it.,complex_composition,"snake, knot in it"
+gemini_prompts,A house made of candy.,attribute_binding,made of candy
+gemini_prompts,A cloud raining upwards.,perspective,raining upwards
+gemini_prompts,A cloud raining upwards.,complex_composition,raining upwards
+gemini_prompts,A shadow that is colorful.,attribute_binding,shadow that is colorful
+gemini_prompts,A shadow that is colorful.,complex_composition,shadow that is colorful
+gemini_prompts,A mirror that does not reflect.,complex_composition,does not reflect
+gemini_prompts,A fire that is cold (blue ice fire).,attribute_binding,fire that is cold
+gemini_prompts,A fire that is cold (blue ice fire).,complex_composition,fire that is cold
+gemini_prompts,A stone floating in air.,complex_composition,floating in air
+gemini_prompts,A fish with bird wings.,complex_composition,fish with bird wings
+gemini_prompts,A fish with bird wings.,attribute_binding,fish with bird wings
+gemini_prompts,A tree with glass leaves.,attribute_binding,glass leaves
+gemini_prompts,A person with no face.,complex_composition,no face
+gemini_prompts,A car driving vertically up a wall.,spatial_relation,driving vertically up a wall
+gemini_prompts,A car driving vertically up a wall.,perspective,driving vertically up a wall
+gemini_prompts,A bird flying underwater.,spatial_relation,flying underwater
+gemini_prompts,A bird flying underwater.,complex_composition,flying underwater
+gemini_prompts,A fish walking on land.,complex_composition,fish walking on land
+gemini_prompts,A building that is invisible.,attribute_binding,building that is invisible
+gemini_prompts,A building that is invisible.,complex_composition,building that is invisible
+gemini_prompts,A lightbulb made of wood.,attribute_binding,lightbulb made of wood
+gemini_prompts,A sun that is black.,attribute_binding,sun that is black
+gemini_prompts,A moon made of cheese.,attribute_binding,made of cheese
+gemini_prompts,A river flowing in a circle.,spatial_relation,flowing in a circle
+gemini_prompts,A river flowing in a circle.,complex_composition,flowing in a circle
+gemini_prompts,A mountain floating in the sky.,spatial_relation,mountain floating in the sky
+gemini_prompts,A mountain floating in the sky.,complex_composition,mountain floating in the sky
+gemini_prompts,A person with 3 eyes.,counting,3 eyes
+gemini_prompts,A person with 3 eyes.,complex_composition,3 eyes
+gemini_prompts,A hand holding a galaxy.,complex_composition,hand holding a galaxy
+gemini_prompts,A zipper on a banana.,attribute_binding,zipper on a banana
+gemini_prompts,A zipper on a banana.,complex_composition,zipper on a banana
+gemini_prompts,A door in the floor.,spatial_relation,door in the floor
+gemini_prompts,A window looking out to space.,spatial_relation,looking out to space
+gemini_prompts,A window looking out to space.,complex_composition,looking out to space
+gemini_prompts,A tree made of circuit boards.,attribute_binding,tree made of circuit boards
+gemini_prompts,A brain in a jar.,spatial_relation,brain in a jar
+gemini_prompts,A heart made of stone.,attribute_binding,heart made of stone
+gemini_prompts,A skeleton dancing.,complex_composition,skeleton dancing
+gemini_prompts,A ghost in a mirror.,spatial_relation,ghost in a mirror
+gemini_prompts,A ghost in a mirror.,attribute_binding,ghost in a mirror
+gemini_prompts,A robot crying.,complex_composition,robot crying
+gemini_prompts,A computer screen displaying a blue screen of death.,text_rendering,displaying a blue screen of death
+gemini_prompts,A computer screen displaying a blue screen of death.,complex_composition,displaying a blue screen of death

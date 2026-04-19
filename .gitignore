@@ -1,0 +1,52 @@
+# Archive — kept locally, not pushed
+_archive/
+
+# Paper manuscript (not for public release yet)
+*.pdf
+
+# Raw video recordings (use GIFs in media/ instead)
+media/*.mp4
+
+# Large COCO dataset files
+captions_train2017.json
+captions_val2017.json
+
+# Stanford CoreNLP (from original DAAM, not needed)
+stanford-corenlp-4.5.4/
+stanford-corenlp-4.5.4.zip
+
+# Model weights
+*.pt
+*.bin
+*.safetensors
+
+# Generated images (large, reproducible via scripts)
+rdaam/data/generated_images/
+rdaam/data/labels/
+
+# Application logs
+rdaam/logdir/
+
+# Python packaging artifacts
+rdaam/rdaam.egg-info/
+*.egg-info/
+dist/
+build/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Gradio cache
+.gradio/
+
+# VS Code
+.vscode/
+
+# Environment
+.env
+*.log
